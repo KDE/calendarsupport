@@ -209,7 +209,11 @@ if(BUILD_TESTING)
 endif()
 
 ecm_qt_install_logging_categories(EXPORT CALENDARSUPPORT FILE calendarsupport.categories DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR})
-ecm_generate_qdoc(KPim6CalendarSupport calendarsupport.qdocconf)
+ecm_generate_qdoc(KPim6CalendarSupport calendarsupport.qdocconf
+    HEADERS
+        ${CALENDARSUPPORT_FILES}
+        calendarsupport_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6CalendarSupport
     PACKAGE_NAME "KPim6CalendarSupport"
