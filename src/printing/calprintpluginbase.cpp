@@ -19,6 +19,7 @@
 #include <KConfig>
 #include <KConfigGroup>
 #include <KWordWrap>
+#include <kconfig_version.h>
 
 #include <KLocalizedString>
 #include <QAbstractTextDocumentLayout>
@@ -187,7 +188,11 @@ void CalPrintPluginBase::doLoadConfig()
 {
     if (mConfig) {
         KConfigGroup const group(mConfig, groupName());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        mConfig->syncNow();
+#else
         mConfig->sync();
+#endif
         QDateTime const dt = QDateTime::currentDateTime();
         mFromDate = group.readEntry("FromDate", dt).date();
         mToDate = group.readEntry("ToDate", dt).date();
@@ -215,7 +220,11 @@ void CalPrintPluginBase::doSaveConfig()
         group.writeEntry("Note Lines", mShowNoteLines);
         group.writeEntry("Exclude confidential", mExcludeConfidential);
         group.writeEntry("Exclude private", mExcludePrivate);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        mConfig->syncNow();
+#else
         mConfig->sync();
+#endif
     } else {
         qCDebug(CALENDARSUPPORT_LOG) << "No config available in saveConfig!!!!";
     }
