@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:05+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2004-02-25 13:53+0000\n"
 "Last-Translator: KD at KGyfieithu <kyfieithu@dotmon.com>\n"
 "Language-Team: Cymraeg <cy@li.org>\n"
@@ -2081,8 +2081,8 @@ msgstr "Cyfarfod"
 msgid "Tags: "
 msgstr ""
 
-#: printing/calprintdefaultplugins.cpp:728 printing/calprintpluginbase.cpp:923
-#: printing/calprintpluginbase.cpp:1063 printing/calprintpluginbase.cpp:1120
+#: printing/calprintdefaultplugins.cpp:728 printing/calprintpluginbase.cpp:932
+#: printing/calprintpluginbase.cpp:1072 printing/calprintpluginbase.cpp:1129
 #, fuzzy, kde-format
 #| msgctxt "monthname year"
 #| msgid "%1 %2"
@@ -2090,8 +2090,8 @@ msgctxt "summary, location"
 msgid "%1, %2"
 msgstr "%1 %2"
 
-#: printing/calprintdefaultplugins.cpp:731 printing/calprintpluginbase.cpp:942
-#: printing/calprintpluginbase.cpp:1066
+#: printing/calprintdefaultplugins.cpp:731 printing/calprintpluginbase.cpp:951
+#: printing/calprintpluginbase.cpp:1075
 #, fuzzy, kde-format
 #| msgctxt "monthname year"
 #| msgid "%1 %2"
@@ -2192,7 +2192,7 @@ msgid "To-do list"
 msgstr "Rhestr I'w-Wneud"
 
 #: printing/calprintdefaultplugins.cpp:1616
-#: printing/calprintpluginbase.cpp:1721 templates/todo.html:191
+#: printing/calprintpluginbase.cpp:1730 templates/todo.html:191
 #, kde-format
 msgid "%1%"
 msgstr "%1%"
@@ -2660,32 +2660,32 @@ msgstr ""
 msgid "Print week &numbers"
 msgstr "Argra&ffu rhifau wythnos"
 
-#: printing/calprintpluginbase.cpp:150
+#: printing/calprintpluginbase.cpp:151
 #, fuzzy, kde-format
 #| msgid "This printing style does not have any configuration options."
 msgctxt "@label:textbox"
 msgid "This printing style does not have any configuration options."
 msgstr "Nid oes dewisiadau ffurfweddu gan yr arddull argraffu yma."
 
-#: printing/calprintpluginbase.cpp:306
+#: printing/calprintpluginbase.cpp:315
 #, fuzzy, kde-format
 msgctxt "@item:intext delimiter for joining holiday names"
 msgid ","
 msgstr ","
 
-#: printing/calprintpluginbase.cpp:318
+#: printing/calprintpluginbase.cpp:327
 #, kde-format
 msgid "Holiday"
 msgstr "Gŵyl"
 
-#: printing/calprintpluginbase.cpp:616
+#: printing/calprintpluginbase.cpp:625
 #, fuzzy, kde-format
 #| msgid "Undo (%1)"
 msgctxt "print date: formatted-datetime"
 msgid "printed: %1"
 msgstr "Datwneud (%1)"
 
-#: printing/calprintpluginbase.cpp:928
+#: printing/calprintpluginbase.cpp:937
 #, fuzzy, kde-format
 #| msgctxt "weekday month date"
 #| msgid "%1 %2 %3"
@@ -2693,7 +2693,7 @@ msgctxt "starttime - endtime summary"
 msgid "%1-%2 %3"
 msgstr "%1 %2 %3"
 
-#: printing/calprintpluginbase.cpp:934
+#: printing/calprintpluginbase.cpp:943
 #, fuzzy, kde-format
 #| msgctxt "weekday month date"
 #| msgid "%1 %2 %3"
@@ -2701,36 +2701,36 @@ msgctxt "starttime - endtime summary, location"
 msgid "%1-%2 %3, %4"
 msgstr "%1 %2 %3"
 
-#: printing/calprintpluginbase.cpp:1001
+#: printing/calprintpluginbase.cpp:1010
 #, fuzzy, kde-format
 msgctxt "weekday, shortmonthname daynumber"
 msgid "%1, %2 %3"
 msgstr "%1 - %2"
 
-#: printing/calprintpluginbase.cpp:1127
+#: printing/calprintpluginbase.cpp:1136
 #, fuzzy, kde-format
 msgctxt "to-do summary (Due: datetime)"
 msgid "%1 (Due: %2)"
 msgstr "Disgwyliedig:"
 
-#: printing/calprintpluginbase.cpp:1132
+#: printing/calprintpluginbase.cpp:1141
 #, fuzzy, kde-format
 msgctxt "to-do summary (Due: date)"
 msgid "%1 (Due: %2)"
 msgstr "Disgwyliedig:"
 
-#: printing/calprintpluginbase.cpp:1139
+#: printing/calprintpluginbase.cpp:1148
 #, kde-format
 msgid "To-do: %1"
 msgstr "I'w-Wneud: %1"
 
-#: printing/calprintpluginbase.cpp:1871
+#: printing/calprintpluginbase.cpp:1880
 #, fuzzy, kde-format
 msgctxt "Date range: Month dayStart - dayEnd"
 msgid "%1 %2–%3"
 msgstr "%1 - %2"
 
-#: printing/calprintpluginbase.cpp:1877
+#: printing/calprintpluginbase.cpp:1886
 #, fuzzy, kde-format
 msgctxt "Date range: monthStart dayStart - monthEnd dayEnd"
 msgid "%1 %2–%3 %4"

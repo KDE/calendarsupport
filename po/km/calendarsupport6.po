@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-kcal\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:05+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2012-12-25 15:13+0700\n"
 "Last-Translator: sutha <sutha@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros>\n"
@@ -2261,15 +2261,15 @@ msgstr "ការ​កំណត់ ៖"
 msgid "Tags: "
 msgstr ""
 
-#: printing/calprintdefaultplugins.cpp:728 printing/calprintpluginbase.cpp:923
-#: printing/calprintpluginbase.cpp:1063 printing/calprintpluginbase.cpp:1120
+#: printing/calprintdefaultplugins.cpp:728 printing/calprintpluginbase.cpp:932
+#: printing/calprintpluginbase.cpp:1072 printing/calprintpluginbase.cpp:1129
 #, kde-format
 msgctxt "summary, location"
 msgid "%1, %2"
 msgstr "%1, %2"
 
-#: printing/calprintdefaultplugins.cpp:731 printing/calprintpluginbase.cpp:942
-#: printing/calprintpluginbase.cpp:1066
+#: printing/calprintdefaultplugins.cpp:731 printing/calprintpluginbase.cpp:951
+#: printing/calprintpluginbase.cpp:1075
 #, fuzzy, kde-format
 #| msgctxt "summary, location"
 #| msgid "%1, %2"
@@ -2385,7 +2385,7 @@ msgid "To-do list"
 msgstr "ត្រូវ​ធ្វើ​"
 
 #: printing/calprintdefaultplugins.cpp:1616
-#: printing/calprintpluginbase.cpp:1721 templates/todo.html:191
+#: printing/calprintpluginbase.cpp:1730 templates/todo.html:191
 #, kde-format
 msgid "%1%"
 msgstr "%1%"
@@ -2909,20 +2909,20 @@ msgstr "ធីក​ជម្រើស​នេះ ដើម្បី​បោ�
 msgid "Print week &numbers"
 msgstr "បោះពុម្ព​លេខ​សប្ដាហ៍"
 
-#: printing/calprintpluginbase.cpp:150
+#: printing/calprintpluginbase.cpp:151
 #, fuzzy, kde-format
 #| msgid "This printing style does not have any configuration options."
 msgctxt "@label:textbox"
 msgid "This printing style does not have any configuration options."
 msgstr "រចនាប័ទ្ម​បោះពុម្ព​នេះ​មិនមាន​ជម្រើស​កំណត់​រចនាសម្ព័ន្ធ​ណា​មួយ​ឡើយ ។"
 
-#: printing/calprintpluginbase.cpp:306
+#: printing/calprintpluginbase.cpp:315
 #, kde-format
 msgctxt "@item:intext delimiter for joining holiday names"
 msgid ","
 msgstr ","
 
-#: printing/calprintpluginbase.cpp:318
+#: printing/calprintpluginbase.cpp:327
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "incidence category: official or unofficial observance of religious/"
@@ -2932,25 +2932,25 @@ msgstr ","
 msgid "Holiday"
 msgstr "ថ្ងៃ​ឈប់​សម្រាក​"
 
-#: printing/calprintpluginbase.cpp:616
+#: printing/calprintpluginbase.cpp:625
 #, kde-format
 msgctxt "print date: formatted-datetime"
 msgid "printed: %1"
 msgstr "បាន​បោះពុម្ព ៖ %1"
 
-#: printing/calprintpluginbase.cpp:928
+#: printing/calprintpluginbase.cpp:937
 #, kde-format
 msgctxt "starttime - endtime summary"
 msgid "%1-%2 %3"
 msgstr "%1-%2 %3"
 
-#: printing/calprintpluginbase.cpp:934
+#: printing/calprintpluginbase.cpp:943
 #, kde-format
 msgctxt "starttime - endtime summary, location"
 msgid "%1-%2 %3, %4"
 msgstr "%1-%2 %3, %4"
 
-#: printing/calprintpluginbase.cpp:1001
+#: printing/calprintpluginbase.cpp:1010
 #, fuzzy, kde-format
 #| msgctxt "%1 is folder owner name, %2 is folder name, %3 is folder contents"
 #| msgid "%1's %2 Kolab %3"
@@ -2958,26 +2958,26 @@ msgctxt "weekday, shortmonthname daynumber"
 msgid "%1, %2 %3"
 msgstr "%2 Kolab %3 របស់ %1"
 
-#: printing/calprintpluginbase.cpp:1127
+#: printing/calprintpluginbase.cpp:1136
 #, kde-format
 msgctxt "to-do summary (Due: datetime)"
 msgid "%1 (Due: %2)"
 msgstr "%1 (ដល់​កំណត់​ ៖​ %2)​"
 
-#: printing/calprintpluginbase.cpp:1132
+#: printing/calprintpluginbase.cpp:1141
 #, kde-format
 msgctxt "to-do summary (Due: date)"
 msgid "%1 (Due: %2)"
 msgstr "%1 (ដល់​កំណត់​ ៖​ %2)​"
 
-#: printing/calprintpluginbase.cpp:1139
+#: printing/calprintpluginbase.cpp:1148
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "&To-dos"
 msgid "To-do: %1"
 msgstr "ត្រូវ​ធ្វើ​"
 
-#: printing/calprintpluginbase.cpp:1871
+#: printing/calprintpluginbase.cpp:1880
 #, fuzzy, kde-format
 #| msgctxt "%1 is folder owner name, %2 is folder name, %3 is folder contents"
 #| msgid "%1's %2 Kolab %3"
@@ -2985,7 +2985,7 @@ msgctxt "Date range: Month dayStart - dayEnd"
 msgid "%1 %2–%3"
 msgstr "%2 Kolab %3 របស់ %1"
 
-#: printing/calprintpluginbase.cpp:1877
+#: printing/calprintpluginbase.cpp:1886
 #, fuzzy, kde-format
 #| msgctxt "%1 is folder owner name, %2 is folder name, %3 is folder contents"
 #| msgid "%1's %2 Kolab %3"

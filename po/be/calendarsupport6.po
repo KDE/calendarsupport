@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:05+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2008-01-01 23:20+0200\n"
 "Last-Translator: Darafei Praliaskouski <komzpa@gmail.com>\n"
 "Language-Team: Belarusian (Official spelling) <i18n@mova.org>\n"
@@ -2151,16 +2151,16 @@ msgstr "&Настаўленні"
 msgid "Tags: "
 msgstr ""
 
-#: printing/calprintdefaultplugins.cpp:728 printing/calprintpluginbase.cpp:923
-#: printing/calprintpluginbase.cpp:1063 printing/calprintpluginbase.cpp:1120
+#: printing/calprintdefaultplugins.cpp:728 printing/calprintpluginbase.cpp:932
+#: printing/calprintpluginbase.cpp:1072 printing/calprintpluginbase.cpp:1129
 #, fuzzy, kde-format
 #| msgid "%1 - %2"
 msgctxt "summary, location"
 msgid "%1, %2"
 msgstr "%1 %2"
 
-#: printing/calprintdefaultplugins.cpp:731 printing/calprintpluginbase.cpp:942
-#: printing/calprintpluginbase.cpp:1066
+#: printing/calprintdefaultplugins.cpp:731 printing/calprintpluginbase.cpp:951
+#: printing/calprintpluginbase.cpp:1075
 #, fuzzy, kde-format
 #| msgid "%1 - %2"
 msgctxt "summary, categories"
@@ -2259,7 +2259,7 @@ msgid "To-do list"
 msgstr "Сьпіс заданьняў"
 
 #: printing/calprintdefaultplugins.cpp:1616
-#: printing/calprintpluginbase.cpp:1721 templates/todo.html:191
+#: printing/calprintpluginbase.cpp:1730 templates/todo.html:191
 #, fuzzy, kde-format
 msgid "%1%"
 msgstr "%1%"
@@ -2739,77 +2739,77 @@ msgstr "Паказваць нумары тыдняў злева кожнага �
 msgid "Print week &numbers"
 msgstr "Друкаваць нумары тыдняў"
 
-#: printing/calprintpluginbase.cpp:150
+#: printing/calprintpluginbase.cpp:151
 #, fuzzy, kde-format
 msgctxt "@label:textbox"
 msgid "This printing style does not have any configuration options."
 msgstr "Гэты шаблон друку не мае ніякіх налад."
 
-#: printing/calprintpluginbase.cpp:306
+#: printing/calprintpluginbase.cpp:315
 #, fuzzy, kde-format
 #| msgid ", "
 msgctxt "@item:intext delimiter for joining holiday names"
 msgid ","
 msgstr ","
 
-#: printing/calprintpluginbase.cpp:318
+#: printing/calprintpluginbase.cpp:327
 #, kde-format
 msgid "Holiday"
 msgstr "Свята"
 
-#: printing/calprintpluginbase.cpp:616
+#: printing/calprintpluginbase.cpp:625
 #, fuzzy, kde-format
 #| msgid "Undo (%1)"
 msgctxt "print date: formatted-datetime"
 msgid "printed: %1"
 msgstr "Вярнуць: %1"
 
-#: printing/calprintpluginbase.cpp:928
+#: printing/calprintpluginbase.cpp:937
 #, fuzzy, kde-format
 #| msgid "%1 - %2"
 msgctxt "starttime - endtime summary"
 msgid "%1-%2 %3"
 msgstr "%1 - %2"
 
-#: printing/calprintpluginbase.cpp:934
+#: printing/calprintpluginbase.cpp:943
 #, fuzzy, kde-format
 #| msgid "%1 - %2"
 msgctxt "starttime - endtime summary, location"
 msgid "%1-%2 %3, %4"
 msgstr "%1 - %2"
 
-#: printing/calprintpluginbase.cpp:1001
+#: printing/calprintpluginbase.cpp:1010
 #, fuzzy, kde-format
 #| msgid "%1 - %2"
 msgctxt "weekday, shortmonthname daynumber"
 msgid "%1, %2 %3"
 msgstr "%1 - %2"
 
-#: printing/calprintpluginbase.cpp:1127
+#: printing/calprintpluginbase.cpp:1136
 #, fuzzy, kde-format
 msgctxt "to-do summary (Due: datetime)"
 msgid "%1 (Due: %2)"
 msgstr "  (завяршэнні: %1)"
 
-#: printing/calprintpluginbase.cpp:1132
+#: printing/calprintpluginbase.cpp:1141
 #, fuzzy, kde-format
 msgctxt "to-do summary (Due: date)"
 msgid "%1 (Due: %2)"
 msgstr "  (завяршэнні: %1)"
 
-#: printing/calprintpluginbase.cpp:1139
+#: printing/calprintpluginbase.cpp:1148
 #, kde-format
 msgid "To-do: %1"
 msgstr "Заданьне: %1"
 
-#: printing/calprintpluginbase.cpp:1871
+#: printing/calprintpluginbase.cpp:1880
 #, fuzzy, kde-format
 #| msgid "%1 - %2"
 msgctxt "Date range: Month dayStart - dayEnd"
 msgid "%1 %2–%3"
 msgstr "%1 - %2"
 
-#: printing/calprintpluginbase.cpp:1877
+#: printing/calprintpluginbase.cpp:1886
 #, fuzzy, kde-format
 #| msgid "%1 - %2"
 msgctxt "Date range: monthStart dayStart - monthEnd dayEnd"
