@@ -59,10 +59,6 @@ class CALENDARSUPPORT_EXPORT IncidenceViewer : public QWidget, public Akonadi::I
 
 public:
     /*!
-     * \class CalendarSupport::IncidenceViewer
-     * \inmodule CalendarSupport
-     * \inheaderfile CalendarSupport/IncidenceViewer
-     *
      * Creates a new incidence viewer.
      *
      * *param

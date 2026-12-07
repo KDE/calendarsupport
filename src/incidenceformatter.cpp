@@ -79,7 +79,7 @@ static QString renderTemplate(const QString &templateName, const QVariantHash &d
  *  General helpers
  *******************/
 
-/*!
+/*
   Returns a reminder string list computed for the specified Incidence.
   Each item of the returning QStringList corresponds to a string
   representation of a reminder belonging to this incidence.
@@ -89,7 +89,7 @@ static QString renderTemplate(const QString &templateName, const QVariantHash &d
 */
 static QStringList reminderStringList(const KCalendarCore::Incidence::Ptr &incidence, bool shortfmt = true);
 
-/*!
+/*
   Returns a duration string computed for the specified Incidence.
   \param incidence a pointer to the Incidence
   \return the duration string

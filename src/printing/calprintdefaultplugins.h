@@ -77,9 +77,9 @@ public:
     /*!
      */
     QWidget *createConfigWidget(QWidget *) override;
+    /* cppcheck-suppress uselessOverride */
     /*!
      */
-    /* cppcheck-suppress uselessOverride */
     [[nodiscard]] QPageLayout::Orientation defaultOrientation() const override
     {
         return QPageLayout::Portrait;
@@ -103,11 +103,21 @@ public:
     void doSaveConfig() override;
 
 protected:
+    /*!
+     */
     int printCaptionAndText(QPainter &p, QRect box, const QString &caption, const QString &text, const QFont &captionFont, const QFont &textFont);
 
+    /*!
+     */
     bool mShowOptions = false;
+    /*!
+     */
     bool mShowSubitemsNotes = false;
+    /*!
+     */
     bool mShowAttendees = false;
+    /*!
+     */
     bool mShowAttachments = false;
 };
 
@@ -151,13 +161,34 @@ protected:
     */
     void drawTimeTable(QPainter &p, QDate fromDate, QDate toDate, QRect box);
 
-    QTime mStartTime, mEndTime; /*!< Earliest and latest times of day to print. */
-    bool mSingleLineLimit = false; /*!< Should all fields be printed on the same line? */
-    bool mIncludeTodos = false; /*!< Should to-dos be printed? */
-    bool mIncludeDescription = false; /*!< Should incidence descriptions be printed? */
-    bool mIncludeCategories = false; /*!< Should incidence tags be printed? */
-    bool mIncludeAllEvents = false; /*!< If events occur outside the start/end times, should the times be adjusted? */
-    bool mExcludeTime = false; /*!< Should incidence times of day be printed? */
+    /*!
+     * Earliest and latest times of day to print.
+     */
+    QTime mStartTime, mEndTime;
+    /*!
+     * Should all fields be printed on the same line?
+     */
+    bool mSingleLineLimit = false;
+    /*!
+     * Should to-dos be printed?
+     */
+    bool mIncludeTodos = false;
+    /*!
+     * Should incidence descriptions be printed?
+     */
+    bool mIncludeDescription = false;
+    /*!
+     * Should incidence tags be printed?
+     */
+    bool mIncludeCategories = false;
+    /*!
+     * If events occur outside the start/end times, should the times be adjusted?
+     */
+    bool mIncludeAllEvents = false;
+    /*!
+     * Should incidence times of day be printed?
+     */
+    bool mExcludeTime = false;
 };
 
 class CalPrintDay : public CalPrintTimetable

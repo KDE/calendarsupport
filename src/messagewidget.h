@@ -35,15 +35,13 @@ public:
      * Destroys the MessageWidget.
      */
     ~MessageWidget() override;
+
+protected:
     /*!
      * Handles events for watched objects.
      * \param watched The object being watched.
      * \param event The event to handle.
      * \return true if the event was handled, false otherwise.
-     */
-
-protected:
-    /*!
      */
     [[nodiscard]] bool eventFilter(QObject *watched, QEvent *event) override;
     /*!

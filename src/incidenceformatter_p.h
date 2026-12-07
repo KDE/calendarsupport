@@ -15,9 +15,9 @@
 namespace CalendarSupport
 {
 /*!
- \class CalendarSupport::IncidenceFormatter
+ \namespace CalendarSupport::IncidenceFormatter
  \inmodule CalendarSupport
- \inheaderfile CalendarSupport/IncidenceFormatter
+ \inheaderfile incidenceformatter_p.h
 
   \brief
   Provides methods to format Incidences in various ways for display purposes.

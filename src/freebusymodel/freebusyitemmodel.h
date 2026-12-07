@@ -17,6 +17,7 @@
 
 namespace CalendarSupport
 {
+class FreeBusyItemModelPrivate;
 /*!
  * \class CalendarSupport::FreeBusyItemModel
  * \inmodule CalendarSupport
@@ -27,12 +28,6 @@ namespace CalendarSupport
  * The top level parent nodes represent the freebusy items, and
  * the 2nd-level child nodes represent the FreeBusyPeriods of the parent
  * freebusy item.
- */
-class FreeBusyItemModelPrivate;
-/*!
- * \class CalendarSupport::FreeBusyItemModel
- * \inmodule CalendarSupport
- * \inheaderfile CalendarSupport/FreeBusyItemModel
  */
 class CALENDARSUPPORT_EXPORT FreeBusyItemModel : public QAbstractItemModel
 {

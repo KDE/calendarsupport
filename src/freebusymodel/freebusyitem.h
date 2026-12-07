@@ -27,6 +27,9 @@ namespace CalendarSupport
 class CALENDARSUPPORT_EXPORT FreeBusyItem
 {
 public:
+    /*!
+     * \typealias CalendarSupport::FreeBusyItem::Ptr
+     */
     using Ptr = QSharedPointer<FreeBusyItem>;
 
     /*!
