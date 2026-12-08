@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-08 01:01+0000\n"
 "PO-Revision-Date: 2026-11-22 13:31+0200\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -2281,42 +2281,42 @@ msgstr "Drukāt &ierakstu"
 msgid "Prints an incidence on one page"
 msgstr "Izdrukā ierakstu vienā lapā"
 
-#: printing/calprintdefaultplugins.h:175
+#: printing/calprintdefaultplugins.h:206
 #, kde-format
 msgid "Print da&y"
 msgstr "Drukāt dien&u"
 
-#: printing/calprintdefaultplugins.h:180
+#: printing/calprintdefaultplugins.h:211
 #, kde-format
 msgid "Prints all events of a single day on one page"
 msgstr "Vienā lapā drukā visus vienas dienas notikumus"
 
-#: printing/calprintdefaultplugins.h:234
+#: printing/calprintdefaultplugins.h:265
 #, kde-format
 msgid "Print &week"
 msgstr "Drukāt &nedēļu"
 
-#: printing/calprintdefaultplugins.h:239
+#: printing/calprintdefaultplugins.h:270
 #, kde-format
 msgid "Prints all events of one week on one page"
 msgstr "Vienā lapā drukā visus vienas nedēļas notikumus"
 
-#: printing/calprintdefaultplugins.h:300
+#: printing/calprintdefaultplugins.h:331
 #, kde-format
 msgid "Print mont&h"
 msgstr "Drukāt &mēnesi"
 
-#: printing/calprintdefaultplugins.h:305
+#: printing/calprintdefaultplugins.h:336
 #, kde-format
 msgid "Prints all events of one month on one page"
 msgstr "Vienā lapā drukā visus viena mēneša notikumus"
 
-#: printing/calprintdefaultplugins.h:355
+#: printing/calprintdefaultplugins.h:386
 #, kde-format
 msgid "Print to-&dos"
 msgstr "Drukāt &uzdevumus"
 
-#: printing/calprintdefaultplugins.h:360
+#: printing/calprintdefaultplugins.h:391
 #, kde-format
 msgid "Prints all to-dos in a (tree-like) list"
 msgstr "Drukāt (kokveida) sarakstu ar visiem uzdevumiem"

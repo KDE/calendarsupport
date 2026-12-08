@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calendarsupport\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-08 01:01+0000\n"
 "PO-Revision-Date: 2024-12-20 22:01+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -2294,42 +2294,42 @@ msgstr "मुद्रण & घटना"
 msgid "Prints an incidence on one page"
 msgstr "एकस्मिन् पृष्ठे एकं घटनां मुद्रयति"
 
-#: printing/calprintdefaultplugins.h:175
+#: printing/calprintdefaultplugins.h:206
 #, kde-format
 msgid "Print da&y"
 msgstr "प्रिंट da&y"
 
-#: printing/calprintdefaultplugins.h:180
+#: printing/calprintdefaultplugins.h:211
 #, kde-format
 msgid "Prints all events of a single day on one page"
 msgstr "एकस्य दिवसस्य सर्वाणि घटनानि एकस्मिन् पृष्ठे मुद्रयति"
 
-#: printing/calprintdefaultplugins.h:234
+#: printing/calprintdefaultplugins.h:265
 #, kde-format
 msgid "Print &week"
 msgstr "मुद्रण &सप्ताह"
 
-#: printing/calprintdefaultplugins.h:239
+#: printing/calprintdefaultplugins.h:270
 #, kde-format
 msgid "Prints all events of one week on one page"
 msgstr "एकसप्ताहस्य सर्वाणि घटनानि एकस्मिन् पृष्ठे मुद्रयति"
 
-#: printing/calprintdefaultplugins.h:300
+#: printing/calprintdefaultplugins.h:331
 #, kde-format
 msgid "Print mont&h"
 msgstr "मुद्रण मास&ह"
 
-#: printing/calprintdefaultplugins.h:305
+#: printing/calprintdefaultplugins.h:336
 #, kde-format
 msgid "Prints all events of one month on one page"
 msgstr "एकमासस्य सर्वाणि घटनानि एकस्मिन् पृष्ठे मुद्रयति"
 
-#: printing/calprintdefaultplugins.h:355
+#: printing/calprintdefaultplugins.h:386
 #, kde-format
 msgid "Print to-&dos"
 msgstr "मुद्रणं to-&dos"
 
-#: printing/calprintdefaultplugins.h:360
+#: printing/calprintdefaultplugins.h:391
 #, kde-format
 msgid "Prints all to-dos in a (tree-like) list"
 msgstr "सर्वाणि कार्याणि (वृक्षसदृशे) सूचीयां मुद्रयति"

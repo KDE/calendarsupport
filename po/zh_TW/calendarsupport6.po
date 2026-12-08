@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-kcal\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-08 01:01+0000\n"
 "PO-Revision-Date: 2026-09-15 14:16+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -2220,42 +2220,42 @@ msgstr "列印事件(&I)"
 msgid "Prints an incidence on one page"
 msgstr "將事件列印在一頁上"
 
-#: printing/calprintdefaultplugins.h:175
+#: printing/calprintdefaultplugins.h:206
 #, kde-format
 msgid "Print da&y"
 msgstr "列印天(&Y)"
 
-#: printing/calprintdefaultplugins.h:180
+#: printing/calprintdefaultplugins.h:211
 #, kde-format
 msgid "Prints all events of a single day on one page"
 msgstr "將每一天的事件列印在單獨一頁上"
 
-#: printing/calprintdefaultplugins.h:234
+#: printing/calprintdefaultplugins.h:265
 #, kde-format
 msgid "Print &week"
 msgstr "列印週(&W)"
 
-#: printing/calprintdefaultplugins.h:239
+#: printing/calprintdefaultplugins.h:270
 #, kde-format
 msgid "Prints all events of one week on one page"
 msgstr "將每一週的事件列印在單獨一頁上"
 
-#: printing/calprintdefaultplugins.h:300
+#: printing/calprintdefaultplugins.h:331
 #, kde-format
 msgid "Print mont&h"
 msgstr "列印月(&H)"
 
-#: printing/calprintdefaultplugins.h:305
+#: printing/calprintdefaultplugins.h:336
 #, kde-format
 msgid "Prints all events of one month on one page"
 msgstr "將每一個月的事件列印在單獨一頁上"
 
-#: printing/calprintdefaultplugins.h:355
+#: printing/calprintdefaultplugins.h:386
 #, kde-format
 msgid "Print to-&dos"
 msgstr "列印待辦事項(&D)"
 
-#: printing/calprintdefaultplugins.h:360
+#: printing/calprintdefaultplugins.h:391
 #, kde-format
 msgid "Prints all to-dos in a (tree-like) list"
 msgstr "列印所有的待辦事項清單（樹狀圖）"

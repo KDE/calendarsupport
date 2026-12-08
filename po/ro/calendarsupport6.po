@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-08 01:01+0000\n"
 "PO-Revision-Date: 2013-02-16 10:59+0200\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -2270,46 +2270,46 @@ msgstr "&Tipărește..."
 msgid "Prints an incidence on one page"
 msgstr ""
 
-#: printing/calprintdefaultplugins.h:175
+#: printing/calprintdefaultplugins.h:206
 #, fuzzy, kde-format
 msgid "Print da&y"
 msgstr "iCalendar"
 
-#: printing/calprintdefaultplugins.h:180
+#: printing/calprintdefaultplugins.h:211
 #, kde-format
 msgid "Prints all events of a single day on one page"
 msgstr ""
 
-#: printing/calprintdefaultplugins.h:234
+#: printing/calprintdefaultplugins.h:265
 #, fuzzy, kde-format
 #| msgid "In weeks"
 msgid "Print &week"
 msgstr "În săptămâni"
 
-#: printing/calprintdefaultplugins.h:239
+#: printing/calprintdefaultplugins.h:270
 #, kde-format
 msgid "Prints all events of one week on one page"
 msgstr ""
 
-#: printing/calprintdefaultplugins.h:300
+#: printing/calprintdefaultplugins.h:331
 #, fuzzy, kde-format
 #| msgid "In months"
 msgid "Print mont&h"
 msgstr "În luni"
 
-#: printing/calprintdefaultplugins.h:305
+#: printing/calprintdefaultplugins.h:336
 #, kde-format
 msgid "Prints all events of one month on one page"
 msgstr ""
 
-#: printing/calprintdefaultplugins.h:355
+#: printing/calprintdefaultplugins.h:386
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Archive &Events"
 msgid "Print to-&dos"
 msgstr "Arhivează &evenimente"
 
-#: printing/calprintdefaultplugins.h:360
+#: printing/calprintdefaultplugins.h:391
 #, kde-format
 msgid "Prints all to-dos in a (tree-like) list"
 msgstr ""

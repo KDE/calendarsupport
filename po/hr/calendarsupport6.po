@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer 0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-08 01:01+0000\n"
 "PO-Revision-Date: 2011-02-27 12:20+0100\n"
 "Last-Translator: Marko Dimjasevic <marko@dimjasevic.net>\n"
 "Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>\n"
@@ -2204,42 +2204,42 @@ msgstr "Štampaj nedelju"
 msgid "Prints an incidence on one page"
 msgstr "Štampa sve događaje za jednu nedelju na jednoj stranici"
 
-#: printing/calprintdefaultplugins.h:175
+#: printing/calprintdefaultplugins.h:206
 #, fuzzy, kde-format
 msgid "Print da&y"
 msgstr "Štampaj dan"
 
-#: printing/calprintdefaultplugins.h:180
+#: printing/calprintdefaultplugins.h:211
 #, fuzzy, kde-format
 msgid "Prints all events of a single day on one page"
 msgstr "Štampa sve događaje za jedan dan na jednoj stranici"
 
-#: printing/calprintdefaultplugins.h:234
+#: printing/calprintdefaultplugins.h:265
 #, fuzzy, kde-format
 msgid "Print &week"
 msgstr "Štampaj nedelju"
 
-#: printing/calprintdefaultplugins.h:239
+#: printing/calprintdefaultplugins.h:270
 #, fuzzy, kde-format
 msgid "Prints all events of one week on one page"
 msgstr "Štampa sve događaje za jednu nedelju na jednoj stranici"
 
-#: printing/calprintdefaultplugins.h:300
+#: printing/calprintdefaultplugins.h:331
 #, fuzzy, kde-format
 msgid "Print mont&h"
 msgstr "Štampaj mjesec"
 
-#: printing/calprintdefaultplugins.h:305
+#: printing/calprintdefaultplugins.h:336
 #, fuzzy, kde-format
 msgid "Prints all events of one month on one page"
 msgstr "Štampa sve događaje za jedan mjesec na jednoj stranici"
 
-#: printing/calprintdefaultplugins.h:355
+#: printing/calprintdefaultplugins.h:386
 #, fuzzy, kde-format
 msgid "Print to-&dos"
 msgstr "Štampaj „za uraditi“ popis"
 
-#: printing/calprintdefaultplugins.h:360
+#: printing/calprintdefaultplugins.h:391
 #, fuzzy, kde-format
 msgid "Prints all to-dos in a (tree-like) list"
 msgstr "Štampa sve stavke „za uraditi“ liste u obliku stabla."

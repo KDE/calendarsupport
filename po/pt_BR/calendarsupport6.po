@@ -13,8 +13,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calendarsupport\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
-"PO-Revision-Date: 2026-10-26 08:55-0300\n"
+"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"PO-Revision-Date: 2026-12-07 19:24-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgid "Anonymous"
@@ -813,7 +813,7 @@ msgstr "%1 (%2)"
 #: kcalprefs.kcfg:9
 #, kde-format
 msgid "Use email settings from System Settings"
-msgstr "Usar as configurações de e-mail das Configurações do Sistema"
+msgstr "Usar as configurações de e-mail das Configurações do sistema"
 
 #. i18n: ectx: whatsthis, entry (EmailControlCenter), group (Personal Settings)
 #: kcalprefs.kcfg:10
@@ -824,7 +824,7 @@ msgid ""
 "your full name and e-mail."
 msgstr ""
 "Marque esta opção para usar a configuração de e-mail padrão do KDE, que é "
-"definida no módulo \"Usuários\"das Configurações do Sistema. Desmarque esta "
+"definida no módulo \"Usuários\"das Configurações do sistema. Desmarque esta "
 "opção, para ser capaz de especificar o seu nome completo e e-mail."
 
 #. i18n: ectx: label, entry (EventSecrecyPolicy), group (Personal Settings)
@@ -2277,42 +2277,42 @@ msgstr "Imprimir &incidência"
 msgid "Prints an incidence on one page"
 msgstr "Imprime uma incidência em uma página"
 
-#: printing/calprintdefaultplugins.h:175
+#: printing/calprintdefaultplugins.h:206
 #, kde-format
 msgid "Print da&y"
 msgstr "Imprimir &dia"
 
-#: printing/calprintdefaultplugins.h:180
+#: printing/calprintdefaultplugins.h:211
 #, kde-format
 msgid "Prints all events of a single day on one page"
 msgstr "Imprime todos os eventos de um dia em uma página"
 
-#: printing/calprintdefaultplugins.h:234
+#: printing/calprintdefaultplugins.h:265
 #, kde-format
 msgid "Print &week"
 msgstr "Imprimir &semana"
 
-#: printing/calprintdefaultplugins.h:239
+#: printing/calprintdefaultplugins.h:270
 #, kde-format
 msgid "Prints all events of one week on one page"
 msgstr "Imprime todos os eventos de uma semana em uma página"
 
-#: printing/calprintdefaultplugins.h:300
+#: printing/calprintdefaultplugins.h:331
 #, kde-format
 msgid "Print mont&h"
 msgstr "Imprimir &mês"
 
-#: printing/calprintdefaultplugins.h:305
+#: printing/calprintdefaultplugins.h:336
 #, kde-format
 msgid "Prints all events of one month on one page"
 msgstr "Imprime todos os eventos de um mês em uma página"
 
-#: printing/calprintdefaultplugins.h:355
+#: printing/calprintdefaultplugins.h:386
 #, kde-format
 msgid "Print to-&dos"
 msgstr "Imprimir &tarefas"
 
-#: printing/calprintdefaultplugins.h:360
+#: printing/calprintdefaultplugins.h:391
 #, kde-format
 msgid "Prints all to-dos in a (tree-like) list"
 msgstr "Imprimir todas as tarefas em uma lista em forma de árvore"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-08 01:01+0000\n"
 "PO-Revision-Date: 2007-09-17 14:45+0545\n"
 "Last-Translator: Nabin Gautam <nabin@mpp.org.np>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -2436,42 +2436,42 @@ msgstr "घटना मुद्रण गर्नुहोस्"
 msgid "Prints an incidence on one page"
 msgstr "एउटा पृष्ठमा घटना मुद्रण गर्छ"
 
-#: printing/calprintdefaultplugins.h:175
+#: printing/calprintdefaultplugins.h:206
 #, kde-format
 msgid "Print da&y"
 msgstr "दिन मुद्रण गर्नुहोस्"
 
-#: printing/calprintdefaultplugins.h:180
+#: printing/calprintdefaultplugins.h:211
 #, kde-format
 msgid "Prints all events of a single day on one page"
 msgstr "एक पृष्ठमा एक दिनका सबै घटना मुद्रण गर्छ"
 
-#: printing/calprintdefaultplugins.h:234
+#: printing/calprintdefaultplugins.h:265
 #, kde-format
 msgid "Print &week"
 msgstr "हप्ता मुद्रण गर्नुहोस्"
 
-#: printing/calprintdefaultplugins.h:239
+#: printing/calprintdefaultplugins.h:270
 #, kde-format
 msgid "Prints all events of one week on one page"
 msgstr "एक पृष्ठमा एक हप्ताका सबै घटना मुद्रण गर्छ"
 
-#: printing/calprintdefaultplugins.h:300
+#: printing/calprintdefaultplugins.h:331
 #, kde-format
 msgid "Print mont&h"
 msgstr "महिना मुद्रण गर्नुहोस्"
 
-#: printing/calprintdefaultplugins.h:305
+#: printing/calprintdefaultplugins.h:336
 #, kde-format
 msgid "Prints all events of one month on one page"
 msgstr "एक पृष्ठमा एक महिनाका सबै घटना मुद्रण गर्छ"
 
-#: printing/calprintdefaultplugins.h:355
+#: printing/calprintdefaultplugins.h:386
 #, kde-format
 msgid "Print to-&dos"
 msgstr "गर्नुपर्ने कार्य मुद्रण गर्नुहोस्"
 
-#: printing/calprintdefaultplugins.h:360
+#: printing/calprintdefaultplugins.h:391
 #, kde-format
 msgid "Prints all to-dos in a (tree-like) list"
 msgstr "(ट्री जस्तो) सूचीमा गर्नुपर्ने सबै कार्य मुद्रण गर्छ"

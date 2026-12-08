@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-kcal\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-08 01:01+0000\n"
 "PO-Revision-Date: 2012-12-25 15:13+0700\n"
 "Last-Translator: sutha <sutha@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros>\n"
@@ -2435,45 +2435,45 @@ msgstr "បោះពុម្ព​ឧប្បត្តិហេតុ"
 msgid "Prints an incidence on one page"
 msgstr "បោះពុម្ព​ឧប្បត្តិហេតុ​នៅ​លើ​ទំព័រ​មួយ"
 
-#: printing/calprintdefaultplugins.h:175
+#: printing/calprintdefaultplugins.h:206
 #, kde-format
 msgid "Print da&y"
 msgstr "បោះពុម្ព​ថ្ងៃ"
 
-#: printing/calprintdefaultplugins.h:180
+#: printing/calprintdefaultplugins.h:211
 #, kde-format
 msgid "Prints all events of a single day on one page"
 msgstr "បោះពុម្ព​ព្រឹត្តិការណ៍​ទាំង​អស់ក្នុង​មួយថ្ងៃ លើ​មួយ​ទំព័រ"
 
-#: printing/calprintdefaultplugins.h:234
+#: printing/calprintdefaultplugins.h:265
 #, fuzzy, kde-format
 #| msgid "In weeks"
 msgid "Print &week"
 msgstr "នៅ​​សប្ដាហ៍​"
 
-#: printing/calprintdefaultplugins.h:239
+#: printing/calprintdefaultplugins.h:270
 #, kde-format
 msgid "Prints all events of one week on one page"
 msgstr "បោះពុម្ព​ព្រឹត្តិការណ៍​ទាំង​អស់ក្នុង​មួយសប្ដាហ៍ លើ​មួយ​ទំព័រ"
 
-#: printing/calprintdefaultplugins.h:300
+#: printing/calprintdefaultplugins.h:331
 #, fuzzy, kde-format
 #| msgid "In months"
 msgid "Print mont&h"
 msgstr "នៅ​ខែ​"
 
-#: printing/calprintdefaultplugins.h:305
+#: printing/calprintdefaultplugins.h:336
 #, kde-format
 msgid "Prints all events of one month on one page"
 msgstr "បោះពុម្ព​ព្រឹត្តិការណ៍​ទាំង​អស់ក្នុង​មួយខែ លើ​មួយ​ទំព័រ"
 
-#: printing/calprintdefaultplugins.h:355
+#: printing/calprintdefaultplugins.h:386
 #, fuzzy, kde-format
 #| msgid "Archive to-dos"
 msgid "Print to-&dos"
 msgstr "កិច្ចការ​ត្រូវ​ធ្វើ​ទុក​ក្នុង​ប័ណ្ណ​សារ​"
 
-#: printing/calprintdefaultplugins.h:360
+#: printing/calprintdefaultplugins.h:391
 #, kde-format
 msgid "Prints all to-dos in a (tree-like) list"
 msgstr "បោះពុម្ព​ការងារ​ត្រូវ​ធ្វើ​ទាំង​អស់​ក្នុង​បញ្ជី​មួយ (ដូច​មែកធាង)"

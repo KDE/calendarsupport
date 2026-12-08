@@ -12,8 +12,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
-"PO-Revision-Date: 2026-11-23 18:10+0300\n"
+"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"PO-Revision-Date: 2026-12-07 17:31+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -2281,42 +2281,42 @@ msgstr "Olayı &yazdır"
 msgid "Prints an incidence on one page"
 msgstr "Bir sayfaya tek bir haftaya ait tüm olayları yazdırır"
 
-#: printing/calprintdefaultplugins.h:175
+#: printing/calprintdefaultplugins.h:206
 #, kde-format
 msgid "Print da&y"
 msgstr "&Günü yazdır"
 
-#: printing/calprintdefaultplugins.h:180
+#: printing/calprintdefaultplugins.h:211
 #, kde-format
 msgid "Prints all events of a single day on one page"
 msgstr "Bir sayfaya tek bir güne ait tüm etkinlikleri yazdırır"
 
-#: printing/calprintdefaultplugins.h:234
+#: printing/calprintdefaultplugins.h:265
 #, kde-format
 msgid "Print &week"
 msgstr "&Haftayı yazdır"
 
-#: printing/calprintdefaultplugins.h:239
+#: printing/calprintdefaultplugins.h:270
 #, kde-format
 msgid "Prints all events of one week on one page"
 msgstr "Bir sayfaya tek bir haftaya ait tüm etkinlikleri yazdırır"
 
-#: printing/calprintdefaultplugins.h:300
+#: printing/calprintdefaultplugins.h:331
 #, kde-format
 msgid "Print mont&h"
 msgstr "Ay&ı yazdır"
 
-#: printing/calprintdefaultplugins.h:305
+#: printing/calprintdefaultplugins.h:336
 #, kde-format
 msgid "Prints all events of one month on one page"
 msgstr "Bir sayfaya tek bir aya ait tüm etkinlikleri yazdırır"
 
-#: printing/calprintdefaultplugins.h:355
+#: printing/calprintdefaultplugins.h:386
 #, kde-format
 msgid "Print to-&dos"
 msgstr "Yapıla&cakları yazdır"
 
-#: printing/calprintdefaultplugins.h:360
+#: printing/calprintdefaultplugins.h:391
 #, kde-format
 msgid "Prints all to-dos in a (tree-like) list"
 msgstr "Tüm yapılacakları bir liste halinde (ağaç görünümü gibi) yazdır"
@@ -3297,7 +3297,7 @@ msgstr "Anımsatıcılı olay"
 
 #: templates/incidence_header.html:18
 msgid "Incidence is read only"
-msgstr "Olay saltokunur"
+msgstr "Olay salt okunur"
 
 #: templates/journal.html:5
 msgid "Journal"
@@ -3384,7 +3384,7 @@ msgstr "Haklar:"
 #, kde-format
 msgctxt "the calendar is read-only"
 msgid "read-only"
-msgstr "saltokunur"
+msgstr "salt okunur"
 
 #: utils.cpp:393
 #, kde-format
