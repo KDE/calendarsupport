@@ -451,7 +451,7 @@ void CalPrintIncidence::print(QPainter &p, int width, int height)
             KCalendarCore::Todo::List relations;
             const auto incidences = mCalendar->incidences();
             for (const auto &incidence : incidences) {
-                auto todo = incidence.dynamicCast<KCalendarCore::Todo>();
+                auto const todo = incidence.dynamicCast<KCalendarCore::Todo>();
                 if (!todo) {
                     continue;
                 }
@@ -977,7 +977,7 @@ void CalPrintDay::print(QPainter &p, int width, int height)
     daysBox.setTop(headerBox.bottom() + padding());
     daysBox.setBottom(height);
 
-    auto local = QLocale::system();
+    auto const local = QLocale::system();
 
     switch (mDayPrintType) {
     case Filofax:
@@ -1115,7 +1115,7 @@ void CalPrintWeek::doLoadConfig()
     CalPrintTimetable::doLoadConfig();
     if (mConfig) {
         KConfigGroup const grp(mConfig, groupName());
-        mWeekPrintType = (eWeekPrintType)(grp.readEntry("Print type", (int)Filofax));
+        mWeekPrintType = (eWeekPrintType)grp.readEntry("Print type", (int)Filofax);
     }
     setSettingsWidget();
 }
@@ -1196,7 +1196,7 @@ void CalPrintWeek::print(QPainter &p, int width, int height)
     toWeek = mToDate.addDays(6 - weekdayCol);
 
     curWeek = fromWeek.addDays(6);
-    auto local = QLocale::system();
+    auto const local = QLocale::system();
 
     QString line1;
     QString line2;

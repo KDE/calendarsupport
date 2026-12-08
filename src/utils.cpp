@@ -166,7 +166,7 @@ QDrag *CalendarSupport::createDrag(const Akonadi::Item::List &items, QObject *pa
 
 static bool itemMatches(const Akonadi::Item &item, const KCalendarCore::CalFilter *filter)
 {
-    assert(filter);
+    Q_ASSERT(filter);
     KCalendarCore::Incidence::Ptr const inc = Akonadi::CalendarUtils::incidence(item);
     if (!inc) {
         return false;
@@ -442,7 +442,7 @@ QList<QDate> CalendarSupport::workDays(QDate startDate, QDate endDate)
 {
     QList<QDate> result;
 
-    const int mask(~(KCalPrefs::instance()->mWorkWeekMask));
+    const int mask(~KCalPrefs::instance()->mWorkWeekMask);
     const int numDays = startDate.daysTo(endDate) + 1;
 
     result.reserve(numDays);

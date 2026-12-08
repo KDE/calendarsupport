@@ -62,9 +62,9 @@ void FreePeriodModelTest::testSplitByDay()
     const QDateTime startPeriod2(QDate(2010, 7, 25), QTime(0, 0, 0, 0), QTimeZone::utc());
 
     QModelIndex index = model->index(0, 0);
-    auto period1 = model->data(index, FreePeriodModel::PeriodRole).value<KCalendarCore::Period>();
+    auto const period1 = model->data(index, FreePeriodModel::PeriodRole).value<KCalendarCore::Period>();
     index = model->index(1, 0);
-    auto period2 = model->data(index, FreePeriodModel::PeriodRole).value<KCalendarCore::Period>();
+    auto const period2 = model->data(index, FreePeriodModel::PeriodRole).value<KCalendarCore::Period>();
 
     QCOMPARE(period1.start(), startDt);
     QCOMPARE(period1.end(), endPeriod1);

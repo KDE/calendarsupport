@@ -111,7 +111,7 @@ void CalPrintYear::setDateRange(const QDate &from, const QDate &to)
 
 void CalPrintYear::print(QPainter &p, int width, int height)
 {
-    auto locale = QLocale::system();
+    auto const locale = QLocale::system();
 
     QRect const headerBox(0, 0, width, headerHeight());
     QRect const footerBox(0, height - footerHeight(), width, footerHeight());

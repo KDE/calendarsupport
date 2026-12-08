@@ -126,11 +126,11 @@ void CalPrintJournal::drawJournal(const KCalendarCore::Journal::Ptr &journal, QP
 
     p.drawLine(x + 3, y, x + width - 6, y);
     y += 5;
-    if (!(journal->organizer().fullName().isEmpty())) {
+    if (!journal->organizer().fullName().isEmpty()) {
         drawTextLines(p, i18n("Person: %1", journal->organizer().fullName()), x, y, width, pageHeight, false);
         y += 7;
     }
-    if (!(journal->description().isEmpty())) {
+    if (!journal->description().isEmpty()) {
         drawTextLines(p, journal->description(), x, y, width, pageHeight, journal->descriptionIsRich());
         y += 7;
     }

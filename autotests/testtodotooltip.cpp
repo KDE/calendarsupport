@@ -150,8 +150,8 @@ void TestTodoToolTip::testNonrecurring()
     QFETCH(const QDateTime, dtDue);
     QFETCH(const QDate, asOfDate);
 
-    auto todo = makeToDo(allDay, !RECURS, dtStart, dtDue);
-    auto toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, asOfDate));
+    auto const todo = makeToDo(allDay, !RECURS, dtStart, dtDue);
+    auto const toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, asOfDate));
 
     QVERIFY(toolTip.contains(QRegularExpression(SUMMARY)));
     QVERIFY(toolTip.contains(field(CALENDAR, CAL_NAME))); // NOLINT(readability-suspicious-call-argument)
@@ -183,7 +183,7 @@ void TestTodoToolTip::testNonrecurring()
 // if they are incomplete, or a completion date otherwise.
 void TestTodoToolTip::testAlldayNonrecurringDone()
 {
-    auto todo = makeToDo(ALL_DAY, !RECURS, START_DT, DUE_DT);
+    auto const todo = makeToDo(ALL_DAY, !RECURS, START_DT, DUE_DT);
     todo->setCompleted(START_DT);
 
     auto toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, AS_OF_DATE));
@@ -199,7 +199,7 @@ void TestTodoToolTip::testAlldayNonrecurringDone()
 // if they are incomplete, or a completion date otherwise.
 void TestTodoToolTip::testTimedNonrecurringDone()
 {
-    auto todo = makeToDo(!ALL_DAY, !RECURS, START_DT, DUE_DT);
+    auto const todo = makeToDo(!ALL_DAY, !RECURS, START_DT, DUE_DT);
     todo->setCompleted(START_DT);
 
     auto toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, AS_OF_DATE));
@@ -283,8 +283,8 @@ void TestTodoToolTip::testRecurringOnDate()
     QFETCH(const int, daysOffset);
     QFETCH(const QString, dur);
 
-    auto todo = makeToDo(allDay, RECURS, dtStart, dtDue);
-    auto toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, asOfDate));
+    auto const todo = makeToDo(allDay, RECURS, dtStart, dtDue);
+    auto const toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, asOfDate));
     QVERIFY(toolTip.contains(QRegularExpression(SUMMARY)));
     QVERIFY(toolTip.contains(field(CALENDAR, CAL_NAME))); // NOLINT(readability-suspicious-call-argument)
     QVERIFY(toolTip.contains(field(PERCENT, pct)));
@@ -298,8 +298,8 @@ void TestTodoToolTip::testRecurringOnDate()
 // Tool tips for no particular date show the properties of the first uncompleted occurrence.
 void TestTodoToolTip::testAlldayRecurringNoDate()
 {
-    auto todo = makeToDo(ALL_DAY, RECURS, START_DT, DUE_DT);
-    auto toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, QDate()));
+    auto const todo = makeToDo(ALL_DAY, RECURS, START_DT, DUE_DT);
+    auto const toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, QDate()));
 
     QVERIFY(toolTip.contains(QRegularExpression(SUMMARY)));
     QVERIFY(toolTip.contains(field(CALENDAR, CAL_NAME))); // NOLINT(readability-suspicious-call-argument)
@@ -314,8 +314,8 @@ void TestTodoToolTip::testAlldayRecurringNoDate()
 // Tool tips for no particular date show the properties of the first uncompleted occurrence.
 void TestTodoToolTip::testTimedRecurringNoDate()
 {
-    auto todo = makeToDo(!ALL_DAY, RECURS, START_DT, DUE_DT);
-    auto toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, QDate()));
+    auto const todo = makeToDo(!ALL_DAY, RECURS, START_DT, DUE_DT);
+    auto const toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, QDate()));
 
     QVERIFY(toolTip.contains(QRegularExpression(SUMMARY)));
     QVERIFY(toolTip.contains(field(CALENDAR, CAL_NAME))); // NOLINT(readability-suspicious-call-argument)
@@ -331,8 +331,8 @@ void TestTodoToolTip::testTimedRecurringNoDate()
 // or "due" fields.
 void TestTodoToolTip::testAlldayRecurringNeverDue()
 {
-    auto todo = makeToDo(ALL_DAY, RECURS, START_DT, QDateTime());
-    auto toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, QDate()));
+    auto const todo = makeToDo(ALL_DAY, RECURS, START_DT, QDateTime());
+    auto const toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, QDate()));
 
     QVERIFY(toolTip.contains(QRegularExpression(SUMMARY)));
     QVERIFY(toolTip.contains(field(CALENDAR, CAL_NAME))); // NOLINT(readability-suspicious-call-argument)
@@ -348,8 +348,8 @@ void TestTodoToolTip::testAlldayRecurringNeverDue()
 // or "due" fields.
 void TestTodoToolTip::testTimedRecurringNeverDue()
 {
-    auto todo = makeToDo(!ALL_DAY, RECURS, START_DT, QDateTime());
-    auto toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, QDate()));
+    auto const todo = makeToDo(!ALL_DAY, RECURS, START_DT, QDateTime());
+    auto const toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, QDate()));
 
     QVERIFY(toolTip.contains(QRegularExpression(SUMMARY)));
     QVERIFY(toolTip.contains(field(CALENDAR, CAL_NAME))); // NOLINT(readability-suspicious-call-argument)
@@ -364,7 +364,7 @@ void TestTodoToolTip::testTimedRecurringNeverDue()
 // a percentage field after the last occurrence has been marked as complete.
 void TestTodoToolTip::testAlldayRecurringDone()
 {
-    auto todo = makeToDo(ALL_DAY, RECURS, START_DT, DUE_DT);
+    auto const todo = makeToDo(ALL_DAY, RECURS, START_DT, DUE_DT);
     todo->setCompleted(START_DT.addDays(14)); // Complete the second occurrence.
     todo->setCompleted(START_DT.addMonths(1)); // Complete the third occurrence.
 
@@ -381,7 +381,7 @@ void TestTodoToolTip::testAlldayRecurringDone()
 // a percentage field after the last occurrence has been marked as complete.
 void TestTodoToolTip::testTimedRecurringDone()
 {
-    auto todo = makeToDo(!ALL_DAY, RECURS, START_DT, DUE_DT);
+    auto const todo = makeToDo(!ALL_DAY, RECURS, START_DT, DUE_DT);
     todo->setCompleted(START_DT.addDays(14)); // Complete the second occurrence.
     todo->setCompleted(START_DT.addMonths(1)); // Complete the third occurrence.
 
@@ -397,7 +397,7 @@ void TestTodoToolTip::testTimedRecurringDone()
 // Tool tips should only contain a "priority" field if the priority is not zero.
 void TestTodoToolTip::testPriority()
 {
-    auto todo = makeToDo(!ALL_DAY, RECURS, START_DT, DUE_DT);
+    auto const todo = makeToDo(!ALL_DAY, RECURS, START_DT, DUE_DT);
 
     auto toolTip = plain(CalendarSupport::toolTipString(CAL_NAME, todo, AS_OF_DATE));
     QVERIFY(!toolTip.contains(field(PRIORITY)));
