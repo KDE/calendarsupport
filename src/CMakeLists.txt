@@ -119,6 +119,7 @@ target_link_libraries(
         KF6::Holidays
         KF6::Codecs
         KPim6::AkonadiCore
+        KPim6::AkonadiCalendarCore
         KF6::CalendarCore
         KF6::IconThemes
         KF6::TextTemplate
