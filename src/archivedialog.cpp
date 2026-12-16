@@ -57,6 +57,7 @@ ArchiveDialog::ArchiveDialog(const Akonadi::ETMCalendar::Ptr &cal, Akonadi::Inci
     auto topLayout = new QVBoxLayout(topFrame);
     topLayout->setContentsMargins(0, 0, 0, 0);
     auto descLabel = new QLabel(topFrame);
+    descLabel->setTextFormat(Qt::RichText);
     descLabel->setText(xi18nc("@info:whatsthis",
                               "Archiving saves old items into the given file and "
                               "then deletes them in the current calendar. If the archive file "
