@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-05-10 16:17+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -48,7 +48,7 @@ msgctxt "@action:button"
 msgid "&Archive"
 msgstr "&காப்பகப்படுத்து"
 
-#: archivedialog.cpp:61
+#: archivedialog.cpp:62
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -60,7 +60,7 @@ msgstr ""
 "தேர்ந்தெடுத்துள்ள கோப்பினுள் சேமிக்கும். காப்பகக் கோப்பு ஏற்கனவே இருந்தால் புதிய உருப்படிகள் "
 "அதில் சேர்க்கப்படும். (<link url=\"#\">மீட்டெடுப்பது எப்படி</link>"
 
-#: archivedialog.cpp:66
+#: archivedialog.cpp:67
 #, fuzzy, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -75,19 +75,19 @@ msgstr ""
 "like any other calendar. It is not saved in a special format, but as "
 "vCalendar.\">எப்படி மீள்சேமிப்பது</a>)"
 
-#: archivedialog.cpp:81
+#: archivedialog.cpp:82
 #, kde-format
 msgctxt "@option:radio"
 msgid "Archive now items older than:"
 msgstr "இதைவிட பழையவற்றை காப்பகப்படுத்து:"
 
-#: archivedialog.cpp:82
+#: archivedialog.cpp:83
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable one time archiving or purging of older items"
 msgstr ""
 
-#: archivedialog.cpp:84
+#: archivedialog.cpp:85
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -96,14 +96,14 @@ msgid ""
 "option is enabled; else the items will be purged and not saved."
 msgstr ""
 
-#: archivedialog.cpp:92
+#: archivedialog.cpp:93
 #, fuzzy, kde-format
 #| msgid "Sets the due time for this to-do."
 msgctxt "@info:tooltip"
 msgid "Set the one time archiving cut-off date"
 msgstr "இந்த செய்யவேண்டியதிற்கான முடிவு நேரத்தை அமைக்கிறது."
 
-#: archivedialog.cpp:94
+#: archivedialog.cpp:95
 #, fuzzy, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -114,19 +114,19 @@ msgstr ""
 "The date before which events should be archived. All older events will be "
 "saved and deleted, the newer (and events exactly on that date) will be kept."
 
-#: archivedialog.cpp:106
+#: archivedialog.cpp:107
 #, kde-format
 msgctxt "@option:radio"
 msgid "Automaticall&y archive items older than:"
 msgstr "இதைவிட பழையவற்றை தானாக காப்பகப்படுத்து:"
 
-#: archivedialog.cpp:107
+#: archivedialog.cpp:108
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable automatic archiving or purging of older items"
 msgstr "நாள்காட்டியை தானாக செயல்படுத்தியவாறு சேமி"
 
-#: archivedialog.cpp:109
+#: archivedialog.cpp:110
 #, fuzzy, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -138,13 +138,13 @@ msgstr ""
 "இதன் மூலம் நீங்கள் இந்த உரையாடல் பெட்டியை மீண்டும் பயன்படுத்த முடியாது, அமைப்புகளின் "
 "மாறுதல்களை தவிர."
 
-#: archivedialog.cpp:122
+#: archivedialog.cpp:123
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the archival age in days, weeks or months"
 msgstr ""
 
-#: archivedialog.cpp:124
+#: archivedialog.cpp:125
 #, fuzzy, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -154,55 +154,55 @@ msgstr ""
 "The age of the events to archive. All older events will be saved and "
 "deleted, the newer will be kept."
 
-#: archivedialog.cpp:129
+#: archivedialog.cpp:130
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the units for the automatic archive age"
 msgstr ""
 
-#: archivedialog.cpp:130
+#: archivedialog.cpp:131
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select the time units (days, weeks or months) for automatic archiving."
 msgstr ""
 
-#: archivedialog.cpp:132
+#: archivedialog.cpp:133
 #, kde-format
 msgctxt "@item:inlistbox expires in daily units"
 msgid "Day(s)"
 msgstr "நாள்"
 
-#: archivedialog.cpp:133
+#: archivedialog.cpp:134
 #, kde-format
 msgctxt "@item:inlistbox expiration in weekly units"
 msgid "Week(s)"
 msgstr "வாரம்"
 
-#: archivedialog.cpp:134
+#: archivedialog.cpp:135
 #, kde-format
 msgctxt "@item:inlistbox expiration in monthly units"
 msgid "Month(s)"
 msgstr "மாதம்"
 
-#: archivedialog.cpp:139
+#: archivedialog.cpp:140
 #, kde-format
 msgctxt "@label"
 msgid "Archive &file:"
 msgstr "காப்பகக் கோப்பு:"
 
-#: archivedialog.cpp:143
+#: archivedialog.cpp:144
 #, kde-format
 msgctxt "@label filter for KUrlRequester"
 msgid "iCalendar Files (*.ics)"
 msgstr "iCalendar கோப்புகள் (*.ics)"
 
-#: archivedialog.cpp:144
+#: archivedialog.cpp:145
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the location of the archive"
 msgstr "காப்பக்ககோப்பின் இருப்பிடத்தை அமைக்கலாம்"
 
-#: archivedialog.cpp:146
+#: archivedialog.cpp:147
 #, fuzzy, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -216,13 +216,13 @@ msgstr ""
 "நாள்காட்டியைப் போல முடியும். இது சிறந்த வடிவத்தில் சேமிக்கப்படவில்லை, இது vCalendar "
 "வடிவத்தை பயன்படுத்துகிறது. "
 
-#: archivedialog.cpp:155
+#: archivedialog.cpp:156
 #, kde-format
 msgctxt "@title:group"
 msgid "Type of Items to Archive"
 msgstr "காப்பகப்படுத்தவேண்டியவை"
 
-#: archivedialog.cpp:157
+#: archivedialog.cpp:158
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -231,20 +231,20 @@ msgid ""
 "finished before the date."
 msgstr ""
 
-#: archivedialog.cpp:165
+#: archivedialog.cpp:166
 #, kde-format
 msgctxt "@option:check"
 msgid "Archive &Events"
 msgstr "நிகழ்வுகளை காப்பகப்படுத்து"
 
-#: archivedialog.cpp:166
+#: archivedialog.cpp:167
 #, fuzzy, kde-format
 #| msgid "Archive events"
 msgctxt "@option:check"
 msgid "Archive or purge events"
 msgstr "காப்பு செய்திகள்"
 
-#: archivedialog.cpp:167
+#: archivedialog.cpp:168
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -252,20 +252,20 @@ msgid ""
 "above."
 msgstr ""
 
-#: archivedialog.cpp:170
+#: archivedialog.cpp:171
 #, kde-format
 msgctxt "@option:check"
 msgid "Archive Completed &To-dos"
 msgstr "முடிந்த செய்யவேண்டியவற்றை காப்பகப்படுத்து"
 
-#: archivedialog.cpp:171
+#: archivedialog.cpp:172
 #, fuzzy, kde-format
 #| msgid "Hide co&mpleted to-dos"
 msgctxt "@option:check"
 msgid "Archive or purge completed to-dos"
 msgstr "செய்து முடித்த செயல்களை மறை"
 
-#: archivedialog.cpp:173
+#: archivedialog.cpp:174
 #, fuzzy, kde-format
 #| msgid ""
 #| "Check this option if you want to have to-dos on the print, placed by "
@@ -276,19 +276,19 @@ msgid ""
 "given above."
 msgstr "முடிவு தேதிகளுடன் செய்யவேண்டியவைகளை அச்சடிக்க இந்த தேர்வை தேர்ந்தெடுக்கவும்."
 
-#: archivedialog.cpp:177
+#: archivedialog.cpp:178
 #, kde-format
 msgctxt "@option:check"
 msgid "&Delete only, do not save"
 msgstr "சேமிக்காமல் நீக்கு"
 
-#: archivedialog.cpp:178
+#: archivedialog.cpp:179
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Purge the old items without saving them"
 msgstr "பழையவற்றை சேமிக்காமல் நீக்கு"
 
-#: archivedialog.cpp:180
+#: archivedialog.cpp:181
 #, fuzzy, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -298,7 +298,7 @@ msgstr ""
 "பழைய முன்பதிவை சேமிக்காமல் அழிக்க இந்த விருப்பத்தை தேர்ந்தெடுக்கவும். இது பிறகு "
 "முன்பதிவை திரும்ப பெற முடியாது."
 
-#: archivedialog.cpp:241
+#: archivedialog.cpp:242
 #, kde-format
 msgctxt "@info"
 msgid "The archive file name is not valid."
@@ -1294,30 +1294,16 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, mDateRangeGroup)
-#: printing/calprintdayconfig_base.ui:24
-#: printing/calprintjournalconfig_base.ui:24
-#: printing/calprintmonthconfig_base.ui:24
-#: printing/calprintweekconfig_base.ui:24
+#: printing/calprintdayconfig_base.ui:27
+#: printing/calprintjournalconfig_base.ui:27
+#: printing/calprintmonthconfig_base.ui:27
+#: printing/calprintweekconfig_base.ui:27
 #, kde-format
 msgid "Date && Time Range"
 msgstr "தேதி && நேரம் அமை"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mFromDateLabel)
 #. i18n: ectx: property (toolTip), widget (KDateComboBox, mFromDate)
-#: printing/calprintdayconfig_base.ui:30 printing/calprintdayconfig_base.ui:49
-#: printing/calprintjournalconfig_base.ui:71
-#: printing/calprintjournalconfig_base.ui:90
-#: printing/calprinttodoconfig_base.ui:105
-#: printing/calprinttodoconfig_base.ui:127
-#: printing/calprintweekconfig_base.ui:30
-#: printing/calprintweekconfig_base.ui:49
-#, fuzzy, kde-format
-#| msgid "Sets the start date for this to-do"
-msgid "Starting date for the print"
-msgstr "இந்த செய்யவேண்டியதிற்கான ஆரம்ப தேதியை அமைக்கிறது."
-
-#. i18n: ectx: property (whatsThis), widget (QLabel, mFromDateLabel)
-#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mFromDate)
 #: printing/calprintdayconfig_base.ui:33 printing/calprintdayconfig_base.ui:52
 #: printing/calprintjournalconfig_base.ui:74
 #: printing/calprintjournalconfig_base.ui:93
@@ -1325,6 +1311,20 @@ msgstr "இந்த செய்யவேண்டியதிற்கான �
 #: printing/calprinttodoconfig_base.ui:130
 #: printing/calprintweekconfig_base.ui:33
 #: printing/calprintweekconfig_base.ui:52
+#, fuzzy, kde-format
+#| msgid "Sets the start date for this to-do"
+msgid "Starting date for the print"
+msgstr "இந்த செய்யவேண்டியதிற்கான ஆரம்ப தேதியை அமைக்கிறது."
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, mFromDateLabel)
+#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mFromDate)
+#: printing/calprintdayconfig_base.ui:36 printing/calprintdayconfig_base.ui:55
+#: printing/calprintjournalconfig_base.ui:77
+#: printing/calprintjournalconfig_base.ui:96
+#: printing/calprinttodoconfig_base.ui:111
+#: printing/calprinttodoconfig_base.ui:133
+#: printing/calprintweekconfig_base.ui:36
+#: printing/calprintweekconfig_base.ui:55
 #, fuzzy, kde-format
 #| msgid ""
 #| "If you want to print more days at once, you can define a range of dates "
@@ -1340,30 +1340,30 @@ msgstr ""
 "வரையறுக்க பயன்படும்."
 
 #. i18n: ectx: property (text), widget (QLabel, mFromDateLabel)
-#: printing/calprintdayconfig_base.ui:36
-#: printing/calprintjournalconfig_base.ui:77
-#: printing/calprinttodoconfig_base.ui:111
-#: printing/calprintweekconfig_base.ui:36
+#: printing/calprintdayconfig_base.ui:39
+#: printing/calprintjournalconfig_base.ui:80
+#: printing/calprinttodoconfig_base.ui:114
+#: printing/calprintweekconfig_base.ui:39
 #, kde-format
 msgid "&Start date:"
 msgstr "&துவக்க தேதி:"
 
 #. i18n: ectx: property (text), item, widget (KDateComboBox, mFromDate)
 #. i18n: ectx: property (text), item, widget (KDateComboBox, mToDate)
-#: printing/calprintdayconfig_base.ui:56 printing/calprintdayconfig_base.ui:136
-#: printing/calprinttodoconfig_base.ui:134
-#: printing/calprinttodoconfig_base.ui:171
-#: printing/calprintweekconfig_base.ui:56
-#: printing/calprintweekconfig_base.ui:136
+#: printing/calprintdayconfig_base.ui:59 printing/calprintdayconfig_base.ui:139
+#: printing/calprinttodoconfig_base.ui:137
+#: printing/calprinttodoconfig_base.ui:174
+#: printing/calprintweekconfig_base.ui:59
+#: printing/calprintweekconfig_base.ui:139
 #, kde-format
 msgid "2009-01-19"
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mFromTimeLabel)
 #. i18n: ectx: property (toolTip), widget (QTimeEdit, mFromTime)
-#: printing/calprintdayconfig_base.ui:64 printing/calprintdayconfig_base.ui:80
-#: printing/calprintweekconfig_base.ui:64
-#: printing/calprintweekconfig_base.ui:80
+#: printing/calprintdayconfig_base.ui:67 printing/calprintdayconfig_base.ui:83
+#: printing/calprintweekconfig_base.ui:67
+#: printing/calprintweekconfig_base.ui:83
 #, fuzzy, kde-format
 #| msgid "Sets the start date for this to-do"
 msgid "Starting time for the print"
@@ -1371,9 +1371,9 @@ msgstr "இந்த செய்யவேண்டியதிற்கான �
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mFromTimeLabel)
 #. i18n: ectx: property (whatsThis), widget (QTimeEdit, mFromTime)
-#: printing/calprintdayconfig_base.ui:67 printing/calprintdayconfig_base.ui:83
-#: printing/calprintweekconfig_base.ui:67
-#: printing/calprintweekconfig_base.ui:83
+#: printing/calprintdayconfig_base.ui:70 printing/calprintdayconfig_base.ui:86
+#: printing/calprintweekconfig_base.ui:70
+#: printing/calprintweekconfig_base.ui:86
 #, kde-format
 msgid ""
 "It is possible to print only those events which are inside a given time "
@@ -1384,37 +1384,22 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, mFromTimeLabel)
-#: printing/calprintdayconfig_base.ui:70 printing/calprintweekconfig_base.ui:70
+#: printing/calprintdayconfig_base.ui:73 printing/calprintweekconfig_base.ui:73
 #, kde-format
 msgid "Start &time:"
 msgstr "துவக்க &நேரம்:"
 
 #. i18n: ectx: property (displayFormat), widget (QTimeEdit, mFromTime)
 #. i18n: ectx: property (displayFormat), widget (QTimeEdit, mToTime)
-#: printing/calprintdayconfig_base.ui:86 printing/calprintdayconfig_base.ui:166
-#: printing/calprintweekconfig_base.ui:86
-#: printing/calprintweekconfig_base.ui:166
+#: printing/calprintdayconfig_base.ui:89 printing/calprintdayconfig_base.ui:169
+#: printing/calprintweekconfig_base.ui:89
+#: printing/calprintweekconfig_base.ui:169
 #, kde-format
 msgid "hh:mm"
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mToDateLabel)
 #. i18n: ectx: property (toolTip), widget (KDateComboBox, mToDate)
-#: printing/calprintdayconfig_base.ui:110
-#: printing/calprintdayconfig_base.ui:129
-#: printing/calprintjournalconfig_base.ui:100
-#: printing/calprintjournalconfig_base.ui:119
-#: printing/calprinttodoconfig_base.ui:142
-#: printing/calprinttodoconfig_base.ui:164
-#: printing/calprintweekconfig_base.ui:110
-#: printing/calprintweekconfig_base.ui:129
-#, fuzzy, kde-format
-#| msgid "Sets the start date for this to-do"
-msgid "Ending date for the print"
-msgstr "இந்த செய்யவேண்டியதிற்கான ஆரம்ப தேதியை அமைக்கிறது."
-
-#. i18n: ectx: property (whatsThis), widget (QLabel, mToDateLabel)
-#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mToDate)
 #: printing/calprintdayconfig_base.ui:113
 #: printing/calprintdayconfig_base.ui:132
 #: printing/calprintjournalconfig_base.ui:103
@@ -1423,6 +1408,21 @@ msgstr "இந்த செய்யவேண்டியதிற்கான �
 #: printing/calprinttodoconfig_base.ui:167
 #: printing/calprintweekconfig_base.ui:113
 #: printing/calprintweekconfig_base.ui:132
+#, fuzzy, kde-format
+#| msgid "Sets the start date for this to-do"
+msgid "Ending date for the print"
+msgstr "இந்த செய்யவேண்டியதிற்கான ஆரம்ப தேதியை அமைக்கிறது."
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, mToDateLabel)
+#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mToDate)
+#: printing/calprintdayconfig_base.ui:116
+#: printing/calprintdayconfig_base.ui:135
+#: printing/calprintjournalconfig_base.ui:106
+#: printing/calprintjournalconfig_base.ui:125
+#: printing/calprinttodoconfig_base.ui:148
+#: printing/calprinttodoconfig_base.ui:170
+#: printing/calprintweekconfig_base.ui:116
+#: printing/calprintweekconfig_base.ui:135
 #, kde-format
 msgid ""
 "If you want to print more days at once, you can define a range of dates with "
@@ -1434,20 +1434,20 @@ msgstr ""
 "வரையறுக்க பயன்படும்."
 
 #. i18n: ectx: property (text), widget (QLabel, mToDateLabel)
-#: printing/calprintdayconfig_base.ui:116
-#: printing/calprintjournalconfig_base.ui:106
-#: printing/calprinttodoconfig_base.ui:148
-#: printing/calprintweekconfig_base.ui:116
+#: printing/calprintdayconfig_base.ui:119
+#: printing/calprintjournalconfig_base.ui:109
+#: printing/calprinttodoconfig_base.ui:151
+#: printing/calprintweekconfig_base.ui:119
 #, kde-format
 msgid "&End date:"
 msgstr "&முடிவு தேதி:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mToTimeLabel)
 #. i18n: ectx: property (toolTip), widget (QTimeEdit, mToTime)
-#: printing/calprintdayconfig_base.ui:144
-#: printing/calprintdayconfig_base.ui:160
-#: printing/calprintweekconfig_base.ui:144
-#: printing/calprintweekconfig_base.ui:160
+#: printing/calprintdayconfig_base.ui:147
+#: printing/calprintdayconfig_base.ui:163
+#: printing/calprintweekconfig_base.ui:147
+#: printing/calprintweekconfig_base.ui:163
 #, fuzzy, kde-format
 #| msgid "Sets the start date for this to-do"
 msgid "Ending time for the print"
@@ -1455,10 +1455,10 @@ msgstr "இந்த செய்யவேண்டியதிற்கான �
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mToTimeLabel)
 #. i18n: ectx: property (whatsThis), widget (QTimeEdit, mToTime)
-#: printing/calprintdayconfig_base.ui:147
-#: printing/calprintdayconfig_base.ui:163
-#: printing/calprintweekconfig_base.ui:147
-#: printing/calprintweekconfig_base.ui:163
+#: printing/calprintdayconfig_base.ui:150
+#: printing/calprintdayconfig_base.ui:166
+#: printing/calprintweekconfig_base.ui:150
+#: printing/calprintweekconfig_base.ui:166
 #, kde-format
 msgid ""
 "It is possible to print only those events which are inside a given time "
@@ -1469,15 +1469,15 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, mToTimeLabel)
-#: printing/calprintdayconfig_base.ui:150
-#: printing/calprintweekconfig_base.ui:150
+#: printing/calprintdayconfig_base.ui:153
+#: printing/calprintweekconfig_base.ui:153
 #, kde-format
 msgid "End ti&me:"
 msgstr "நல்ல  தொடக்கம்"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeAllEvents)
-#: printing/calprintdayconfig_base.ui:190
-#: printing/calprintweekconfig_base.ui:190
+#: printing/calprintdayconfig_base.ui:193
+#: printing/calprintweekconfig_base.ui:193
 #, kde-format
 msgid ""
 "Check this option to automatically determine the required time range, so all "
@@ -1485,22 +1485,22 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeAllEvents)
-#: printing/calprintdayconfig_base.ui:193
-#: printing/calprintweekconfig_base.ui:193
+#: printing/calprintdayconfig_base.ui:196
+#: printing/calprintweekconfig_base.ui:196
 #, kde-format
 msgid "E&xtend time range to include all events"
 msgstr "எல்லா நிகழ்வுகளையும் சேர்க்க நேர வீச்சை நீட்டி"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mPrintType)
-#: printing/calprintdayconfig_base.ui:203
-#: printing/calprintweekconfig_base.ui:203
+#: printing/calprintdayconfig_base.ui:206
+#: printing/calprintweekconfig_base.ui:206
 #, fuzzy, kde-format
 msgid "Print Layout"
 msgstr "நாளை அச்சிடு"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeFilofax)
-#: printing/calprintdayconfig_base.ui:209
-#: printing/calprintweekconfig_base.ui:209
+#: printing/calprintdayconfig_base.ui:212
+#: printing/calprintweekconfig_base.ui:212
 #, kde-format
 msgid ""
 "The Filofax format prints the information for the days selected without a "
@@ -1508,28 +1508,28 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeFilofax)
-#: printing/calprintdayconfig_base.ui:212
+#: printing/calprintdayconfig_base.ui:215
 #, fuzzy, kde-format
 #| msgid "Prints all events of one month on one page"
 msgid "Print date &range as Filofax format, all on one page"
 msgstr "ஒரு மாதத்தின் அனைத்து வேலைகளையும் ஒரு பக்கத்தில் அச்சிடு"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeTimetable)
-#: printing/calprintdayconfig_base.ui:219
-#: printing/calprintweekconfig_base.ui:219
+#: printing/calprintdayconfig_base.ui:222
+#: printing/calprintweekconfig_base.ui:222
 #, kde-format
 msgid "The timetable print view has the times to the left of the page."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeTimetable)
-#: printing/calprintdayconfig_base.ui:222
+#: printing/calprintdayconfig_base.ui:225
 #, fuzzy, kde-format
 #| msgid "Print as &timetable view"
 msgid "Print as timeta&ble view, one page per day"
 msgstr "கால அட்டவனை காட்சியாக அச்சிடு"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeSingleTimetable)
-#: printing/calprintdayconfig_base.ui:229
+#: printing/calprintdayconfig_base.ui:232
 #, kde-format
 msgid ""
 "The timetable print view has the times to the left of the page. All days are "
@@ -1537,30 +1537,30 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeSingleTimetable)
-#: printing/calprintdayconfig_base.ui:232
+#: printing/calprintdayconfig_base.ui:235
 #, fuzzy, kde-format
 #| msgid "Print as &timetable view"
 msgid "Print as timetable view, all da&ys on a single page"
 msgstr "கால அட்டவனை காட்சியாக அச்சிடு"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mSecurity)
-#: printing/calprintdayconfig_base.ui:242
-#: printing/calprintjournalconfig_base.ui:144
-#: printing/calprintmonthconfig_base.ui:118
-#: printing/calprinttodoconfig_base.ui:194
-#: printing/calprintweekconfig_base.ui:242
-#: printing/calprintyearconfig_base.ui:70
+#: printing/calprintdayconfig_base.ui:245
+#: printing/calprintjournalconfig_base.ui:147
+#: printing/calprintmonthconfig_base.ui:121
+#: printing/calprinttodoconfig_base.ui:197
+#: printing/calprintweekconfig_base.ui:245
+#: printing/calprintyearconfig_base.ui:73
 #, kde-format
 msgid "Security Exclusions"
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mExcludeConfidential)
-#: printing/calprintdayconfig_base.ui:248
-#: printing/calprintjournalconfig_base.ui:150
-#: printing/calprintmonthconfig_base.ui:124
-#: printing/calprinttodoconfig_base.ui:200
-#: printing/calprintweekconfig_base.ui:248
-#: printing/calprintyearconfig_base.ui:76
+#: printing/calprintdayconfig_base.ui:251
+#: printing/calprintjournalconfig_base.ui:153
+#: printing/calprintmonthconfig_base.ui:127
+#: printing/calprinttodoconfig_base.ui:203
+#: printing/calprintweekconfig_base.ui:251
+#: printing/calprintyearconfig_base.ui:79
 #, kde-format
 msgid ""
 "Check this option to exclude items that have their Access level set to "
@@ -1568,24 +1568,24 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExcludeConfidential)
-#: printing/calprintdayconfig_base.ui:251
-#: printing/calprintjournalconfig_base.ui:153
-#: printing/calprintmonthconfig_base.ui:127
-#: printing/calprinttodoconfig_base.ui:203
-#: printing/calprintweekconfig_base.ui:251
-#: printing/calprintyearconfig_base.ui:79
+#: printing/calprintdayconfig_base.ui:254
+#: printing/calprintjournalconfig_base.ui:156
+#: printing/calprintmonthconfig_base.ui:130
+#: printing/calprinttodoconfig_base.ui:206
+#: printing/calprintweekconfig_base.ui:254
+#: printing/calprintyearconfig_base.ui:82
 #, fuzzy, kde-format
 #| msgid "Exclude holidays"
 msgid "Exclude c&onfidential"
 msgstr "விடுமுறைநாட்களை வெளியேற்று"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mExcludePrivate)
-#: printing/calprintdayconfig_base.ui:258
-#: printing/calprintjournalconfig_base.ui:160
-#: printing/calprintmonthconfig_base.ui:134
-#: printing/calprinttodoconfig_base.ui:210
-#: printing/calprintweekconfig_base.ui:258
-#: printing/calprintyearconfig_base.ui:86
+#: printing/calprintdayconfig_base.ui:261
+#: printing/calprintjournalconfig_base.ui:163
+#: printing/calprintmonthconfig_base.ui:137
+#: printing/calprinttodoconfig_base.ui:213
+#: printing/calprintweekconfig_base.ui:261
+#: printing/calprintyearconfig_base.ui:89
 #, kde-format
 msgid ""
 "Check this option to exclude items that have their Access level set to "
@@ -1593,12 +1593,12 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExcludePrivate)
-#: printing/calprintdayconfig_base.ui:261
-#: printing/calprintjournalconfig_base.ui:163
-#: printing/calprintmonthconfig_base.ui:137
-#: printing/calprinttodoconfig_base.ui:213
-#: printing/calprintweekconfig_base.ui:261
-#: printing/calprintyearconfig_base.ui:89
+#: printing/calprintdayconfig_base.ui:264
+#: printing/calprintjournalconfig_base.ui:166
+#: printing/calprintmonthconfig_base.ui:140
+#: printing/calprinttodoconfig_base.ui:216
+#: printing/calprintweekconfig_base.ui:264
+#: printing/calprintyearconfig_base.ui:92
 #, fuzzy, kde-format
 #| msgid "Exclude holidays"
 msgid "Exclude pri&vate"
@@ -1606,21 +1606,21 @@ msgstr "விடுமுறைநாட்களை வெளியேற்�
 
 #. i18n: ectx: property (title), widget (QGroupBox, mIncludeInfoGroup)
 #. i18n: ectx: property (title), widget (QGroupBox, includeInfoBox)
-#: printing/calprintdayconfig_base.ui:271
-#: printing/calprintincidenceconfig_base.ui:24
-#: printing/calprintmonthconfig_base.ui:147
-#: printing/calprinttodoconfig_base.ui:223
-#: printing/calprintweekconfig_base.ui:271
+#: printing/calprintdayconfig_base.ui:274
+#: printing/calprintincidenceconfig_base.ui:27
+#: printing/calprintmonthconfig_base.ui:150
+#: printing/calprinttodoconfig_base.ui:226
+#: printing/calprintweekconfig_base.ui:274
 #, kde-format
 msgid "Include Information"
 msgstr "தகவலைச் சேர்"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeDescription)
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mDescription)
-#: printing/calprintdayconfig_base.ui:277
-#: printing/calprintmonthconfig_base.ui:153
-#: printing/calprinttodoconfig_base.ui:232
-#: printing/calprintweekconfig_base.ui:277
+#: printing/calprintdayconfig_base.ui:280
+#: printing/calprintmonthconfig_base.ui:156
+#: printing/calprinttodoconfig_base.ui:235
+#: printing/calprintweekconfig_base.ui:280
 #, fuzzy, kde-format
 #| msgid "&Description"
 msgid "Print item descriptions"
@@ -1628,20 +1628,20 @@ msgstr "&விவரம்:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mIncludeDescription)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mDescription)
-#: printing/calprintdayconfig_base.ui:280
-#: printing/calprintmonthconfig_base.ui:156
-#: printing/calprinttodoconfig_base.ui:235
-#: printing/calprintweekconfig_base.ui:280
+#: printing/calprintdayconfig_base.ui:283
+#: printing/calprintmonthconfig_base.ui:159
+#: printing/calprinttodoconfig_base.ui:238
+#: printing/calprintweekconfig_base.ui:283
 #, fuzzy, kde-format
 msgid "Check this option if you want to see the item descriptions printed."
 msgstr "நொடிகளை மார்க்கஸ் பெயின் கோடில் காட்டு."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeDescription)
 #. i18n: ectx: property (text), widget (QCheckBox, mDescription)
-#: printing/calprintdayconfig_base.ui:283
-#: printing/calprintmonthconfig_base.ui:159
-#: printing/calprinttodoconfig_base.ui:238
-#: printing/calprintweekconfig_base.ui:283
+#: printing/calprintdayconfig_base.ui:286
+#: printing/calprintmonthconfig_base.ui:162
+#: printing/calprinttodoconfig_base.ui:241
+#: printing/calprintweekconfig_base.ui:286
 #, fuzzy, kde-format
 #| msgid "&Description"
 msgid "&Descriptions"
@@ -1649,10 +1649,10 @@ msgstr "&விவரம்:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeCategories)
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mCategories)
-#: printing/calprintdayconfig_base.ui:290
-#: printing/calprintmonthconfig_base.ui:166
-#: printing/calprinttodoconfig_base.ui:245
-#: printing/calprintweekconfig_base.ui:290
+#: printing/calprintdayconfig_base.ui:293
+#: printing/calprintmonthconfig_base.ui:169
+#: printing/calprinttodoconfig_base.ui:248
+#: printing/calprintweekconfig_base.ui:293
 #, fuzzy, kde-format
 #| msgid "Print list"
 msgid "Print item tags"
@@ -1660,37 +1660,37 @@ msgstr "பட்டியலை அச்சிடு"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mIncludeCategories)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mCategories)
-#: printing/calprintdayconfig_base.ui:293
-#: printing/calprintmonthconfig_base.ui:169
-#: printing/calprinttodoconfig_base.ui:248
-#: printing/calprintweekconfig_base.ui:293
+#: printing/calprintdayconfig_base.ui:296
+#: printing/calprintmonthconfig_base.ui:172
+#: printing/calprinttodoconfig_base.ui:251
+#: printing/calprintweekconfig_base.ui:296
 #, fuzzy, kde-format
 msgid "Check this option if you want to see the item tags printed."
 msgstr "நொடிகளை மார்க்கஸ் பெயின் கோடில் காட்டு."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeCategories)
 #. i18n: ectx: property (text), widget (QCheckBox, mCategories)
-#: printing/calprintdayconfig_base.ui:296
-#: printing/calprintmonthconfig_base.ui:172
-#: printing/calprinttodoconfig_base.ui:251
-#: printing/calprintweekconfig_base.ui:296
+#: printing/calprintdayconfig_base.ui:299
+#: printing/calprintmonthconfig_base.ui:175
+#: printing/calprinttodoconfig_base.ui:254
+#: printing/calprintweekconfig_base.ui:299
 #, kde-format
 msgid "Ta&gs"
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeTodos)
-#: printing/calprintdayconfig_base.ui:306
-#: printing/calprintmonthconfig_base.ui:182
-#: printing/calprintweekconfig_base.ui:306
+#: printing/calprintdayconfig_base.ui:309
+#: printing/calprintmonthconfig_base.ui:185
+#: printing/calprintweekconfig_base.ui:309
 #, fuzzy, kde-format
 #| msgid "Print only to-dos due in the &range:"
 msgid "Print to-dos due within the specified date range"
 msgstr "உருப்படி மட்டும், இன்னும் வீச்சில் இல்லை:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mIncludeTodos)
-#: printing/calprintdayconfig_base.ui:309
-#: printing/calprintmonthconfig_base.ui:185
-#: printing/calprintweekconfig_base.ui:309
+#: printing/calprintdayconfig_base.ui:312
+#: printing/calprintmonthconfig_base.ui:188
+#: printing/calprintweekconfig_base.ui:312
 #, fuzzy, kde-format
 #| msgid ""
 #| "Check this option if you want to have to-dos on the print, placed by "
@@ -1701,51 +1701,51 @@ msgid ""
 msgstr "முடிவு தேதிகளுடன் செய்யவேண்டியவைகளை அச்சடிக்க இந்த தேர்வை தேர்ந்தெடுக்கவும்."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeTodos)
-#: printing/calprintdayconfig_base.ui:312
-#: printing/calprintmonthconfig_base.ui:188
-#: printing/calprintweekconfig_base.ui:312
+#: printing/calprintdayconfig_base.ui:315
+#: printing/calprintmonthconfig_base.ui:191
+#: printing/calprintweekconfig_base.ui:315
 #, fuzzy, kde-format
 msgid "Include to-&dos that are due on the printed day(s)"
 msgstr "கொடுத்த நாட்களிள் செய்யாத பணிகளை விவரி."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mExcludeTime)
-#: printing/calprintdayconfig_base.ui:319
-#: printing/calprintweekconfig_base.ui:319
+#: printing/calprintdayconfig_base.ui:322
+#: printing/calprintweekconfig_base.ui:322
 #, fuzzy, kde-format
 msgid "Check this option to exclude the time in description box"
 msgstr "நொடிகளை மார்க்கஸ் பெயின் கோடில் காட்டு."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExcludeTime)
-#: printing/calprintdayconfig_base.ui:322
-#: printing/calprintweekconfig_base.ui:322
+#: printing/calprintdayconfig_base.ui:325
+#: printing/calprintweekconfig_base.ui:325
 #, kde-format
 msgid "Exclude t&ime from timetable detail display items"
 msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, mGeneralGroup)
-#: printing/calprintdayconfig_base.ui:332
-#: printing/calprintincidenceconfig_base.ui:88
-#: printing/calprintjournalconfig_base.ui:173
-#: printing/calprintmonthconfig_base.ui:224
-#: printing/calprinttodoconfig_base.ui:391
-#: printing/calprintweekconfig_base.ui:332
+#: printing/calprintdayconfig_base.ui:335
+#: printing/calprintincidenceconfig_base.ui:91
+#: printing/calprintjournalconfig_base.ui:176
+#: printing/calprintmonthconfig_base.ui:227
+#: printing/calprinttodoconfig_base.ui:394
+#: printing/calprintweekconfig_base.ui:335
 #, kde-format
 msgctxt "@title general print settings"
 msgid "General"
 msgstr "பொதுவானவை"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mSingleLineLimit)
-#: printing/calprintdayconfig_base.ui:338
-#: printing/calprintmonthconfig_base.ui:243
-#: printing/calprintweekconfig_base.ui:338
+#: printing/calprintdayconfig_base.ui:341
+#: printing/calprintmonthconfig_base.ui:246
+#: printing/calprintweekconfig_base.ui:341
 #, fuzzy, kde-format
 msgid "Print items on one line"
 msgstr "ஒரு வாரத்தின் அனைத்து வேலைகளையும் ஒரு பக்கத்தில் அச்சிடு"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mSingleLineLimit)
-#: printing/calprintdayconfig_base.ui:341
-#: printing/calprintmonthconfig_base.ui:246
-#: printing/calprintweekconfig_base.ui:341
+#: printing/calprintdayconfig_base.ui:344
+#: printing/calprintmonthconfig_base.ui:249
+#: printing/calprintweekconfig_base.ui:344
 #, kde-format
 msgid ""
 "Check this option to limit events to a single line, truncating as necessary "
@@ -1753,45 +1753,45 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mSingleLineLimit)
-#: printing/calprintdayconfig_base.ui:344
-#: printing/calprintmonthconfig_base.ui:249
-#: printing/calprintweekconfig_base.ui:344
+#: printing/calprintdayconfig_base.ui:347
+#: printing/calprintmonthconfig_base.ui:252
+#: printing/calprintweekconfig_base.ui:347
 #, kde-format
 msgid "Limit events in each day to a &single line"
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowNoteLines)
-#: printing/calprintdayconfig_base.ui:351
-#: printing/calprintincidenceconfig_base.ui:94
-#: printing/calprintmonthconfig_base.ui:256
-#: printing/calprintweekconfig_base.ui:351
+#: printing/calprintdayconfig_base.ui:354
+#: printing/calprintincidenceconfig_base.ui:97
+#: printing/calprintmonthconfig_base.ui:259
+#: printing/calprintweekconfig_base.ui:354
 #, fuzzy, kde-format
 msgid "Check this option to draw note lines in empty areas."
 msgstr "நொடிகளை மார்க்கஸ் பெயின் கோடில் காட்டு."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowNoteLines)
-#: printing/calprintdayconfig_base.ui:354
-#: printing/calprintweekconfig_base.ui:354
+#: printing/calprintdayconfig_base.ui:357
+#: printing/calprintweekconfig_base.ui:357
 #, fuzzy, kde-format
 #| msgid "S&how time as:"
 msgid "Show note &lines in Filofax layout"
 msgstr "& நேரத்தைக் காட்டு"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mColors)
-#: printing/calprintdayconfig_base.ui:361
-#: printing/calprintincidenceconfig_base.ui:107
-#: printing/calprintmonthconfig_base.ui:266
-#: printing/calprintweekconfig_base.ui:361
+#: printing/calprintdayconfig_base.ui:364
+#: printing/calprintincidenceconfig_base.ui:110
+#: printing/calprintmonthconfig_base.ui:269
+#: printing/calprintweekconfig_base.ui:364
 #, fuzzy, kde-format
 #| msgid "Working hours color"
 msgid "Print in color"
 msgstr "வேலைநேர நிறங்கள்"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mColors)
-#: printing/calprintdayconfig_base.ui:364
-#: printing/calprintincidenceconfig_base.ui:110
-#: printing/calprintmonthconfig_base.ui:269
-#: printing/calprintweekconfig_base.ui:364
+#: printing/calprintdayconfig_base.ui:367
+#: printing/calprintincidenceconfig_base.ui:113
+#: printing/calprintmonthconfig_base.ui:272
+#: printing/calprintweekconfig_base.ui:367
 #, kde-format
 msgid ""
 "If you want to use colors to distinguish certain tags in the printed output, "
@@ -1799,27 +1799,15 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mColors)
-#: printing/calprintdayconfig_base.ui:367
-#: printing/calprintincidenceconfig_base.ui:113
-#: printing/calprintmonthconfig_base.ui:272
-#: printing/calprintweekconfig_base.ui:367
+#: printing/calprintdayconfig_base.ui:370
+#: printing/calprintincidenceconfig_base.ui:116
+#: printing/calprintmonthconfig_base.ui:275
+#: printing/calprintweekconfig_base.ui:370
 #, kde-format
 msgid "&Use colors"
 msgstr "&வண்ணங்களைப் பயன்படுத்து"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mPrintFooter)
-#: printing/calprintdayconfig_base.ui:374
-#: printing/calprintincidenceconfig_base.ui:120
-#: printing/calprintjournalconfig_base.ui:179
-#: printing/calprintmonthconfig_base.ui:279
-#: printing/calprinttodoconfig_base.ui:417
-#: printing/calprintweekconfig_base.ui:374
-#: printing/calprintyearconfig_base.ui:178
-#, fuzzy, kde-format
-msgid "Print a datetime footer on each page"
-msgstr "ஒரு வாரத்தின் அனைத்து வேலைகளையும் ஒரு பக்கத்தில் அச்சிடு"
-
-#. i18n: ectx: property (whatsThis), widget (QCheckBox, mPrintFooter)
 #: printing/calprintdayconfig_base.ui:377
 #: printing/calprintincidenceconfig_base.ui:123
 #: printing/calprintjournalconfig_base.ui:182
@@ -1828,12 +1816,10 @@ msgstr "ஒரு வாரத்தின் அனைத்து வேலை
 #: printing/calprintweekconfig_base.ui:377
 #: printing/calprintyearconfig_base.ui:181
 #, fuzzy, kde-format
-msgid ""
-"Check this box if you want to print a small footer on each page that "
-"contains the date of the print."
-msgstr "நொடிகளை மார்க்கஸ் பெயின் கோடில் காட்டு."
+msgid "Print a datetime footer on each page"
+msgstr "ஒரு வாரத்தின் அனைத்து வேலைகளையும் ஒரு பக்கத்தில் அச்சிடு"
 
-#. i18n: ectx: property (text), widget (QCheckBox, mPrintFooter)
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, mPrintFooter)
 #: printing/calprintdayconfig_base.ui:380
 #: printing/calprintincidenceconfig_base.ui:126
 #: printing/calprintjournalconfig_base.ui:185
@@ -1841,6 +1827,20 @@ msgstr "நொடிகளை மார்க்கஸ் பெயின் க
 #: printing/calprinttodoconfig_base.ui:423
 #: printing/calprintweekconfig_base.ui:380
 #: printing/calprintyearconfig_base.ui:184
+#, fuzzy, kde-format
+msgid ""
+"Check this box if you want to print a small footer on each page that "
+"contains the date of the print."
+msgstr "நொடிகளை மார்க்கஸ் பெயின் கோடில் காட்டு."
+
+#. i18n: ectx: property (text), widget (QCheckBox, mPrintFooter)
+#: printing/calprintdayconfig_base.ui:383
+#: printing/calprintincidenceconfig_base.ui:129
+#: printing/calprintjournalconfig_base.ui:188
+#: printing/calprintmonthconfig_base.ui:288
+#: printing/calprinttodoconfig_base.ui:426
+#: printing/calprintweekconfig_base.ui:383
+#: printing/calprintyearconfig_base.ui:187
 #, fuzzy, kde-format
 msgid "Print &Footer"
 msgstr "வாரத்தை அச்சிடு"
@@ -2436,13 +2436,13 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowDetails)
-#: printing/calprintincidenceconfig_base.ui:33
+#: printing/calprintincidenceconfig_base.ui:36
 #, fuzzy, kde-format
 msgid "Print incidence details"
 msgstr "வாரத்தை அச்சிடு"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowDetails)
-#: printing/calprintincidenceconfig_base.ui:36
+#: printing/calprintincidenceconfig_base.ui:39
 #, fuzzy, kde-format
 msgid ""
 "Check this box if you want to print more details for the incidence, "
@@ -2450,59 +2450,59 @@ msgid ""
 msgstr "நொடிகளை மார்க்கஸ் பெயின் கோடில் காட்டு."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowDetails)
-#: printing/calprintincidenceconfig_base.ui:39
+#: printing/calprintincidenceconfig_base.ui:42
 #, kde-format
 msgid "Detai&ls (visiblility, secrecy, etc.)"
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowAttendees)
-#: printing/calprintincidenceconfig_base.ui:46
+#: printing/calprintincidenceconfig_base.ui:49
 #, fuzzy, kde-format
 msgid "Print the attendees"
 msgstr "1 நிமிடம்"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowAttendees)
-#: printing/calprintincidenceconfig_base.ui:49
+#: printing/calprintincidenceconfig_base.ui:52
 #, fuzzy, kde-format
 msgid ""
 "Check this box if you want the attendees list included on the print-out."
 msgstr "நொடிகளை மார்க்கஸ் பெயின் கோடில் காட்டு."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowAttendees)
-#: printing/calprintincidenceconfig_base.ui:52
+#: printing/calprintincidenceconfig_base.ui:55
 #, fuzzy, kde-format
 msgid "&Attendees"
 msgstr "வருகையாளர்"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowSubitemsNotes)
-#: printing/calprintincidenceconfig_base.ui:59
+#: printing/calprintincidenceconfig_base.ui:62
 #, fuzzy, kde-format
 #| msgid "Print week &numbers"
 msgid "Print the notes"
 msgstr "வாரத்தையும் & எண்களையும் அச்சிடு"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowSubitemsNotes)
-#: printing/calprintincidenceconfig_base.ui:62
+#: printing/calprintincidenceconfig_base.ui:65
 #, fuzzy, kde-format
 msgid ""
 "Check this box if you want the incidence notes included on the print-out."
 msgstr "நொடிகளை மார்க்கஸ் பெயின் கோடில் காட்டு."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowSubitemsNotes)
-#: printing/calprintincidenceconfig_base.ui:65
+#: printing/calprintincidenceconfig_base.ui:68
 #, fuzzy, kde-format
 #| msgid "No filter"
 msgid "&Notes, subitems"
 msgstr "அலங்காரம் இல்லை"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowAttachments)
-#: printing/calprintincidenceconfig_base.ui:72
+#: printing/calprintincidenceconfig_base.ui:75
 #, fuzzy, kde-format
 msgid "Print the attachments"
 msgstr "இணைப்பை சேர்"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowAttachments)
-#: printing/calprintincidenceconfig_base.ui:75
+#: printing/calprintincidenceconfig_base.ui:78
 #, fuzzy, kde-format
 msgid ""
 "Check this box if you want the attachment information included on the print-"
@@ -2510,13 +2510,13 @@ msgid ""
 msgstr "நொடிகளை மார்க்கஸ் பெயின் கோடில் காட்டு."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowAttachments)
-#: printing/calprintincidenceconfig_base.ui:78
+#: printing/calprintincidenceconfig_base.ui:81
 #, kde-format
 msgid "Attach&ments"
 msgstr "இணைப்புகள்"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowNoteLines)
-#: printing/calprintincidenceconfig_base.ui:97
+#: printing/calprintincidenceconfig_base.ui:100
 #, kde-format
 msgid ""
 "Check this box if you want to draw note lines in the empty area of the "
@@ -2524,8 +2524,8 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowNoteLines)
-#: printing/calprintincidenceconfig_base.ui:100
-#: printing/calprintmonthconfig_base.ui:259
+#: printing/calprintincidenceconfig_base.ui:103
+#: printing/calprintmonthconfig_base.ui:262
 #, fuzzy, kde-format
 #| msgid "S&how time as:"
 msgid "Show note &lines"
@@ -2546,13 +2546,13 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, mAllJournals)
-#: printing/calprintjournalconfig_base.ui:30
+#: printing/calprintjournalconfig_base.ui:33
 #, fuzzy, kde-format
 msgid "&All journal entries"
 msgstr "இதழ் உள்ளீடு"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mRangeJournals)
-#: printing/calprintjournalconfig_base.ui:43
+#: printing/calprintjournalconfig_base.ui:46
 #, kde-format
 msgid "Date &range:"
 msgstr "நாட்கள் வீச்சு:"
@@ -2573,8 +2573,8 @@ msgstr ""
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mFromDateLabel)
 #. i18n: ectx: property (whatsThis), widget (QComboBox, mFromMonth)
-#: printing/calprintmonthconfig_base.ui:30
-#: printing/calprintmonthconfig_base.ui:46
+#: printing/calprintmonthconfig_base.ui:33
+#: printing/calprintmonthconfig_base.ui:49
 #, fuzzy, kde-format
 #| msgid ""
 #| "When you want to print more months at once, you can define a month range. "
@@ -2590,28 +2590,28 @@ msgstr ""
 "மாதம்</i>விருப்பத்தேர்வை பயன்படுத்தி இந்த விகிதத்தில் முதல் மாதத்தை வரரயறுக்கலாம்."
 
 #. i18n: ectx: property (text), widget (QLabel, mFromDateLabel)
-#: printing/calprintmonthconfig_base.ui:33
+#: printing/calprintmonthconfig_base.ui:36
 #, fuzzy, kde-format
 #| msgid "&Start month:"
 msgid "Sta&rt month:"
 msgstr "பிறந்த மாதம்"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, mFromMonth)
-#: printing/calprintmonthconfig_base.ui:43
+#: printing/calprintmonthconfig_base.ui:46
 #, fuzzy, kde-format
 #| msgid "Sets the start date for this to-do"
 msgid "Starting month for printing"
 msgstr "இந்த செய்யவேண்டியதிற்கான ஆரம்ப தேதியை அமைக்கிறது."
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, mFromYear)
-#: printing/calprintmonthconfig_base.ui:53
+#: printing/calprintmonthconfig_base.ui:56
 #, fuzzy, kde-format
 #| msgid "Sets the start date for this to-do"
 msgid "Starting year for printing"
 msgstr "இந்த செய்யவேண்டியதிற்கான ஆரம்ப தேதியை அமைக்கிறது."
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, mFromYear)
-#: printing/calprintmonthconfig_base.ui:56
+#: printing/calprintmonthconfig_base.ui:59
 #, fuzzy, kde-format
 msgid ""
 "When you want to print more years at once, you can define a year range. This "
@@ -2624,8 +2624,8 @@ msgstr ""
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mToDateLabel)
 #. i18n: ectx: property (whatsThis), widget (QComboBox, mToMonth)
-#: printing/calprintmonthconfig_base.ui:69
-#: printing/calprintmonthconfig_base.ui:85
+#: printing/calprintmonthconfig_base.ui:72
+#: printing/calprintmonthconfig_base.ui:88
 #, kde-format
 msgid ""
 "When you want to print more months at once, you can define a month range. "
@@ -2637,28 +2637,28 @@ msgstr ""
 "மாதம்</i>விருப்பத்தேர்வை பயன்படுத்தி இந்த விகிதத்தில் முதல் மாதத்தை வரரயறுக்கலாம்."
 
 #. i18n: ectx: property (text), widget (QLabel, mToDateLabel)
-#: printing/calprintmonthconfig_base.ui:72
+#: printing/calprintmonthconfig_base.ui:75
 #, fuzzy, kde-format
 #| msgid "End &on:"
 msgid "&End month:"
 msgstr "&முடித்தவர்"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, mToMonth)
-#: printing/calprintmonthconfig_base.ui:82
+#: printing/calprintmonthconfig_base.ui:85
 #, fuzzy, kde-format
 #| msgid "Sets the start date for this to-do"
 msgid "Ending month for the print"
 msgstr "இந்த செய்யவேண்டியதிற்கான ஆரம்ப தேதியை அமைக்கிறது."
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, mToYear)
-#: printing/calprintmonthconfig_base.ui:92
+#: printing/calprintmonthconfig_base.ui:95
 #, fuzzy, kde-format
 #| msgid "Sets the start date for this to-do"
 msgid "Ending year for the print"
 msgstr "இந்த செய்யவேண்டியதிற்கான ஆரம்ப தேதியை அமைக்கிறது."
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, mToYear)
-#: printing/calprintmonthconfig_base.ui:95
+#: printing/calprintmonthconfig_base.ui:98
 #, fuzzy, kde-format
 #| msgid ""
 #| "When you want to print more months at once, you can define a month range. "
@@ -2674,13 +2674,13 @@ msgstr ""
 "மாதம்</i>விருப்பத்தேர்வை பயன்படுத்தி இந்த விகிதத்தில் முதல் மாதத்தை வரரயறுக்கலாம்."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mRecurDaily)
-#: printing/calprintmonthconfig_base.ui:195
+#: printing/calprintmonthconfig_base.ui:198
 #, fuzzy, kde-format
 msgid "Print daily recurring items"
 msgstr "நிகழ்வுகளின் காட்சியை மறை"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mRecurDaily)
-#: printing/calprintmonthconfig_base.ui:198
+#: printing/calprintmonthconfig_base.ui:201
 #, kde-format
 msgid ""
 "With this option it is possible to leave out the daily recurring to-dos and "
@@ -2689,19 +2689,19 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mRecurDaily)
-#: printing/calprintmonthconfig_base.ui:201
+#: printing/calprintmonthconfig_base.ui:204
 #, fuzzy, kde-format
 msgid "Include daily re&curring to-dos and events"
 msgstr "நிகழ்வுகளின் காட்சியை மறை"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mRecurWeekly)
-#: printing/calprintmonthconfig_base.ui:208
+#: printing/calprintmonthconfig_base.ui:211
 #, fuzzy, kde-format
 msgid "Print weekly recurring items"
 msgstr "நிகழ்வுகளின் காட்சியை மறை"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mRecurWeekly)
-#: printing/calprintmonthconfig_base.ui:211
+#: printing/calprintmonthconfig_base.ui:214
 #, kde-format
 msgid ""
 "Similar to \"Print daily recurring to-dos and events\". Weekly to-dos and "
@@ -2709,26 +2709,26 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mRecurWeekly)
-#: printing/calprintmonthconfig_base.ui:214
+#: printing/calprintmonthconfig_base.ui:217
 #, fuzzy, kde-format
 msgid "Include weekl&y recurring to-dos and events"
 msgstr "நிகழ்வுகளின் காட்சியை மறை"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mWeekNumbers)
-#: printing/calprintmonthconfig_base.ui:230
+#: printing/calprintmonthconfig_base.ui:233
 #, fuzzy, kde-format
 #| msgid "Print week &numbers"
 msgid "Print week numbers"
 msgstr "வாரத்தையும் & எண்களையும் அச்சிடு"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mWeekNumbers)
-#: printing/calprintmonthconfig_base.ui:233
+#: printing/calprintmonthconfig_base.ui:236
 #, kde-format
 msgid "Enable this to print week numbers at the left of each row."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mWeekNumbers)
-#: printing/calprintmonthconfig_base.ui:236
+#: printing/calprintmonthconfig_base.ui:239
 #, kde-format
 msgid "Print week &numbers"
 msgstr "வாரத்தையும் &எண்களையும் அச்சிடு"
@@ -2829,85 +2829,85 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mTitleLabel)
 #. i18n: ectx: property (toolTip), widget (QLineEdit, mTitle)
-#: printing/calprinttodoconfig_base.ui:26
-#: printing/calprinttodoconfig_base.ui:42
+#: printing/calprinttodoconfig_base.ui:29
+#: printing/calprinttodoconfig_base.ui:45
 #, fuzzy, kde-format
 msgid "Name for this to-do list"
 msgstr "துவங்கியபிறகு"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mTitleLabel)
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, mTitle)
-#: printing/calprinttodoconfig_base.ui:29
-#: printing/calprinttodoconfig_base.ui:45
+#: printing/calprinttodoconfig_base.ui:32
+#: printing/calprinttodoconfig_base.ui:48
 #, kde-format
 msgid ""
 "Enter a name for this to-do list that will be put at the top of the print-out"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, mTitleLabel)
-#: printing/calprinttodoconfig_base.ui:32
+#: printing/calprinttodoconfig_base.ui:35
 #, kde-format
 msgid "&Title:"
 msgstr "&தலைப்பு:"
 
 #. i18n: ectx: property (text), widget (QLineEdit, mTitle)
-#: printing/calprinttodoconfig_base.ui:48
+#: printing/calprinttodoconfig_base.ui:51
 #, kde-format
 msgid "To-do List"
 msgstr "செயல் பட்டியல்"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mPrintType)
-#: printing/calprinttodoconfig_base.ui:57
+#: printing/calprinttodoconfig_base.ui:60
 #, kde-format
 msgid "To-dos to Print"
 msgstr "விவரங்களின் அச்சிடு"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintAll)
-#: printing/calprinttodoconfig_base.ui:63
+#: printing/calprinttodoconfig_base.ui:66
 #, kde-format
 msgid "Print &all to-dos"
 msgstr "எல்லா விவரங்களையும் அச்சு செய்"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintUnfinished)
-#: printing/calprinttodoconfig_base.ui:73
+#: printing/calprinttodoconfig_base.ui:76
 #, fuzzy, kde-format
 #| msgid "Print &unfinished to-dos only"
 msgid "Print &uncompleted to-dos only"
 msgstr "முடிக்கப்படாத பொருட்களை மட்டும் அச்சடிக்க"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintDueRange)
-#: printing/calprinttodoconfig_base.ui:80
+#: printing/calprinttodoconfig_base.ui:83
 #, kde-format
 msgid "Print only to-dos due in the &range:"
 msgstr "உருப்படி மட்டும், இன்னும் வீச்சில் இல்லை:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mPriority)
-#: printing/calprinttodoconfig_base.ui:258
+#: printing/calprinttodoconfig_base.ui:261
 #, fuzzy, kde-format
 #| msgid "&Description"
 msgid "Print item priorities"
 msgstr "&விவரம்:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mPriority)
-#: printing/calprinttodoconfig_base.ui:261
+#: printing/calprinttodoconfig_base.ui:264
 #, fuzzy, kde-format
 msgid "Check this option if you want to see the item priorities printed."
 msgstr "நொடிகளை மார்க்கஸ் பெயின் கோடில் காட்டு."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mPriority)
-#: printing/calprinttodoconfig_base.ui:264
+#: printing/calprinttodoconfig_base.ui:267
 #, kde-format
 msgid "&Priority"
 msgstr "&முன்னுரிமை"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mStartDate)
-#: printing/calprinttodoconfig_base.ui:274
+#: printing/calprinttodoconfig_base.ui:277
 #, fuzzy, kde-format
 msgid "Print item start dates"
 msgstr "துவக்க தேதி"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mStartDate)
-#: printing/calprinttodoconfig_base.ui:277
+#: printing/calprinttodoconfig_base.ui:280
 #, fuzzy, kde-format
 msgid ""
 "Check this option if you want to see the item start dates (when work can "
@@ -2915,41 +2915,41 @@ msgid ""
 msgstr "நொடிகளை மார்க்கஸ் பெயின் கோடில் காட்டு."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mStartDate)
-#: printing/calprinttodoconfig_base.ui:280
+#: printing/calprinttodoconfig_base.ui:283
 #, fuzzy, kde-format
 #| msgid "&Start date:"
 msgid "&Start date"
 msgstr "&துவக்க தேதி:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mDueDate)
-#: printing/calprinttodoconfig_base.ui:287
+#: printing/calprinttodoconfig_base.ui:290
 #, fuzzy, kde-format
 #| msgid "&Description"
 msgid "Print item due dates"
 msgstr "&விவரம்:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mDueDate)
-#: printing/calprinttodoconfig_base.ui:290
+#: printing/calprinttodoconfig_base.ui:293
 #, fuzzy, kde-format
 msgid "Check this option if you want to see the item due dates printed."
 msgstr "நொடிகளை மார்க்கஸ் பெயின் கோடில் காட்டு."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mDueDate)
-#: printing/calprinttodoconfig_base.ui:293
+#: printing/calprinttodoconfig_base.ui:296
 #, fuzzy, kde-format
 #| msgid "Due date"
 msgid "Du&e date"
 msgstr "முடியும் தேதி"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mPercentComplete)
-#: printing/calprinttodoconfig_base.ui:303
+#: printing/calprinttodoconfig_base.ui:306
 #, fuzzy, kde-format
 #| msgid "&Description"
 msgid "Print item completion percentage"
 msgstr "&விவரம்:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mPercentComplete)
-#: printing/calprinttodoconfig_base.ui:306
+#: printing/calprinttodoconfig_base.ui:309
 #, fuzzy, kde-format
 msgid ""
 "Check this option if you want to see the item completion percentage printed "
@@ -2957,39 +2957,39 @@ msgid ""
 msgstr "நொடிகளை மார்க்கஸ் பெயின் கோடில் காட்டு."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mPercentComplete)
-#: printing/calprinttodoconfig_base.ui:309
+#: printing/calprinttodoconfig_base.ui:312
 #, fuzzy, kde-format
 #| msgid "Per&centage completed"
 msgid "Percentage co&mpleted"
 msgstr "விகிதம் முடிக்கப்பட்டது"
 
 #. i18n: ectx: property (title), widget (QGroupBox, sortingOptionsBox)
-#: printing/calprinttodoconfig_base.ui:328
+#: printing/calprinttodoconfig_base.ui:331
 #, fuzzy, kde-format
 #| msgid "Other Options"
 msgid "Sorting Options"
 msgstr "மற்ற விருப்பத்தேர்வுகள்"
 
 #. i18n: ectx: property (text), widget (QLabel, sortFieldLabel)
-#: printing/calprinttodoconfig_base.ui:339
+#: printing/calprinttodoconfig_base.ui:342
 #, kde-format
 msgid "Sort field:"
 msgstr "புலத்தை வரிசைப்படுத்து:"
 
 #. i18n: ectx: property (text), widget (QLabel, sortDirectionLabel)
-#: printing/calprinttodoconfig_base.ui:366
+#: printing/calprinttodoconfig_base.ui:369
 #, kde-format
 msgid "Sort direction:"
 msgstr "திசையை வரிசைப்படுத்து:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mConnectSubTodos)
-#: printing/calprinttodoconfig_base.ui:397
+#: printing/calprinttodoconfig_base.ui:400
 #, kde-format
 msgid "Co&nnect sub-to-dos with its parent"
 msgstr "தாயுடன் உப பணிகளை சேர்க்கவும்."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mStrikeOutCompleted)
-#: printing/calprinttodoconfig_base.ui:407
+#: printing/calprinttodoconfig_base.ui:410
 #, fuzzy, kde-format
 #| msgid "Strike &out completed to-do summaries"
 msgid "Stri&ke out completed to-do summaries"
@@ -3010,21 +3010,21 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeFilofax)
-#: printing/calprintweekconfig_base.ui:212
+#: printing/calprintweekconfig_base.ui:215
 #, fuzzy, kde-format
 #| msgid "Prints all events of one month on one page"
 msgid "Print date &range as Filofax format, one week per page"
 msgstr "ஒரு மாதத்தின் அனைத்து வேலைகளையும் ஒரு பக்கத்தில் அச்சிடு"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeTimetable)
-#: printing/calprintweekconfig_base.ui:222
+#: printing/calprintweekconfig_base.ui:225
 #, fuzzy, kde-format
 #| msgid "Print as &timetable view"
 msgid "Print as timeta&ble view, one week per page"
 msgstr "கால அட்டவனை காட்சியாக அச்சிடு"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeSplitWeek)
-#: printing/calprintweekconfig_base.ui:229
+#: printing/calprintweekconfig_base.ui:232
 #, kde-format
 msgid ""
 "The split week view has the times to the left of the page, with two pages "
@@ -3032,7 +3032,7 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeSplitWeek)
-#: printing/calprintweekconfig_base.ui:232
+#: printing/calprintweekconfig_base.ui:235
 #, fuzzy, kde-format
 #| msgid "Print as split week view"
 msgid "Print as split wee&k view"
@@ -3047,53 +3047,53 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, mDateRangeGroup)
-#: printing/calprintyearconfig_base.ui:21
+#: printing/calprintyearconfig_base.ui:24
 #, kde-format
 msgid "Date Range"
 msgstr "நாட்கள் வீச்சு"
 
 #. i18n: ectx: property (text), widget (QLabel, mYearLabel)
-#: printing/calprintyearconfig_base.ui:32
+#: printing/calprintyearconfig_base.ui:35
 #, kde-format
 msgid "&Year:"
 msgstr "&ஆண்டு:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mGeneralGroup)
-#: printing/calprintyearconfig_base.ui:99
+#: printing/calprintyearconfig_base.ui:102
 #, kde-format
 msgid "General"
 msgstr "பொதுவானவை"
 
 #. i18n: ectx: property (text), widget (QLabel, mPagesLabel)
-#: printing/calprintyearconfig_base.ui:105
+#: printing/calprintyearconfig_base.ui:108
 #, kde-format
 msgid "Num&ber of pages:"
 msgstr "&பக்கங்களின் எண்ணிக்கை:"
 
 #. i18n: ectx: property (text), widget (QLabel, mSubDaysLabel)
-#: printing/calprintyearconfig_base.ui:121
+#: printing/calprintyearconfig_base.ui:124
 #, fuzzy, kde-format
 msgid "Show &sub-day events as:"
 msgstr "& நேரத்தைக் காட்டு"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, mSubDays)
 #. i18n: ectx: property (text), item, widget (QComboBox, mHolidays)
-#: printing/calprintyearconfig_base.ui:138
-#: printing/calprintyearconfig_base.ui:165
+#: printing/calprintyearconfig_base.ui:141
+#: printing/calprintyearconfig_base.ui:168
 #, kde-format
 msgid "Text"
 msgstr "உரை"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, mSubDays)
 #. i18n: ectx: property (text), item, widget (QComboBox, mHolidays)
-#: printing/calprintyearconfig_base.ui:143
-#: printing/calprintyearconfig_base.ui:170
+#: printing/calprintyearconfig_base.ui:146
+#: printing/calprintyearconfig_base.ui:173
 #, fuzzy, kde-format
 msgid "Time Boxes"
 msgstr "நேரப்பகுதி"
 
 #. i18n: ectx: property (text), widget (QLabel, mHolidaysLabel)
-#: printing/calprintyearconfig_base.ui:151
+#: printing/calprintyearconfig_base.ui:154
 #, fuzzy, kde-format
 msgid "Show &holidays as:"
 msgstr "& நேரத்தைக் காட்டு"

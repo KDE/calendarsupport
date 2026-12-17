@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2007-09-17 14:45+0545\n"
 "Last-Translator: Nabin Gautam <nabin@mpp.org.np>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -40,7 +40,7 @@ msgctxt "@action:button"
 msgid "&Archive"
 msgstr "सङ्ग्रह"
 
-#: archivedialog.cpp:61
+#: archivedialog.cpp:62
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "Archiving saves old items into the given file and then deletes them in "
@@ -62,7 +62,7 @@ msgstr ""
 "calendar. It is not saved in a special format, but as vCalendar.\">कसरी "
 "पूर्वावस्थामा ल्याउने</a>)"
 
-#: archivedialog.cpp:66
+#: archivedialog.cpp:67
 #, fuzzy, kde-format
 #| msgid ""
 #| "Archiving saves old items into the given file and then deletes them in "
@@ -84,20 +84,20 @@ msgstr ""
 "calendar. It is not saved in a special format, but as vCalendar.\">कसरी "
 "पूर्वावस्थामा ल्याउने</a>)"
 
-#: archivedialog.cpp:81
+#: archivedialog.cpp:82
 #, fuzzy, kde-format
 #| msgid "Archive now items older than:"
 msgctxt "@option:radio"
 msgid "Archive now items older than:"
 msgstr "यो भन्दा पुराना वस्तु अहिले सङ्ग्रह गर्नुहोस्:"
 
-#: archivedialog.cpp:82
+#: archivedialog.cpp:83
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable one time archiving or purging of older items"
 msgstr ""
 
-#: archivedialog.cpp:84
+#: archivedialog.cpp:85
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -106,14 +106,14 @@ msgid ""
 "option is enabled; else the items will be purged and not saved."
 msgstr ""
 
-#: archivedialog.cpp:92
+#: archivedialog.cpp:93
 #, fuzzy, kde-format
 #| msgid "Sets the due time for this to-do."
 msgctxt "@info:tooltip"
 msgid "Set the one time archiving cut-off date"
 msgstr "यस गर्नुपर्ने कार्यका लागि म्याद समाप्त हुने समय सेट गर्छ ।"
 
-#: archivedialog.cpp:94
+#: archivedialog.cpp:95
 #, fuzzy, kde-format
 #| msgid ""
 #| "The date before which items should be archived. All older events and to-"
@@ -128,21 +128,21 @@ msgstr ""
 "यो वस्तुभन्दा पहिलेको मिति सङ्ग्रह गरिएको हुनुपर्छ । सबै पुराना घटना र गर्नुपर्ने कार्य बचत "
 "गरिन्छन् र मेटिन्छन्, नयाँ (र त्यहि दिनका घटना) लाई राखिन्छ ।"
 
-#: archivedialog.cpp:106
+#: archivedialog.cpp:107
 #, fuzzy, kde-format
 #| msgid "Automaticall&y archive items older than:"
 msgctxt "@option:radio"
 msgid "Automaticall&y archive items older than:"
 msgstr "यो भन्दा पुराना वस्तु स्वत: सङ्ग्रह गर्नुहोस्:"
 
-#: archivedialog.cpp:107
+#: archivedialog.cpp:108
 #, fuzzy, kde-format
 #| msgid "Enable automatic saving of manually opened calendar files"
 msgctxt "@info:tooltip"
 msgid "Enable automatic archiving or purging of older items"
 msgstr "हातैले खोलेका क्यालेन्डर फाइलको स्वचालित बचत सक्षम पार्नुहोस्"
 
-#: archivedialog.cpp:109
+#: archivedialog.cpp:110
 #, fuzzy, kde-format
 #| msgid ""
 #| "If this feature is enabled, KOrganizer will regularly check if events and "
@@ -158,13 +158,13 @@ msgstr ""
 "गर्नेछ, यसको अर्थ तपाईँलाई, सेटिङ परिवर्तन गर्नु वाहेक, यो संवाद बाकस फेरि प्रयोग गर्न "
 "आवश्यक हुदैन ।"
 
-#: archivedialog.cpp:122
+#: archivedialog.cpp:123
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the archival age in days, weeks or months"
 msgstr ""
 
-#: archivedialog.cpp:124
+#: archivedialog.cpp:125
 #, fuzzy, kde-format
 #| msgid ""
 #| "The age of the events and to-dos to archive. All older items will be "
@@ -177,61 +177,61 @@ msgstr ""
 "सङ्ग्रह गरिने घटना र गर्नुपर्ने कार्यको उमेर । सबै पुराना वस्तु बचत गरिन्छन् र मेटिन्छन्, "
 "नयाँलाई राखिन्छन् ।"
 
-#: archivedialog.cpp:129
+#: archivedialog.cpp:130
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the units for the automatic archive age"
 msgstr ""
 
-#: archivedialog.cpp:130
+#: archivedialog.cpp:131
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select the time units (days, weeks or months) for automatic archiving."
 msgstr ""
 
-#: archivedialog.cpp:132
+#: archivedialog.cpp:133
 #, fuzzy, kde-format
 #| msgid "Day(s)"
 msgctxt "@item:inlistbox expires in daily units"
 msgid "Day(s)"
 msgstr "दिन"
 
-#: archivedialog.cpp:133
+#: archivedialog.cpp:134
 #, fuzzy, kde-format
 #| msgid "Week(s)"
 msgctxt "@item:inlistbox expiration in weekly units"
 msgid "Week(s)"
 msgstr "हप्ता"
 
-#: archivedialog.cpp:134
+#: archivedialog.cpp:135
 #, fuzzy, kde-format
 #| msgid "Month(s)"
 msgctxt "@item:inlistbox expiration in monthly units"
 msgid "Month(s)"
 msgstr "महिना"
 
-#: archivedialog.cpp:139
+#: archivedialog.cpp:140
 #, fuzzy, kde-format
 #| msgid "Archive &file:"
 msgctxt "@label"
 msgid "Archive &file:"
 msgstr "सङ्ग्रह फाइल:"
 
-#: archivedialog.cpp:143
+#: archivedialog.cpp:144
 #, fuzzy, kde-format
 #| msgid "*.ics|iCalendar Files"
 msgctxt "@label filter for KUrlRequester"
 msgid "iCalendar Files (*.ics)"
 msgstr "*.ics|आई क्यालेन्डर फाइल"
 
-#: archivedialog.cpp:144
+#: archivedialog.cpp:145
 #, fuzzy, kde-format
 #| msgid "Export to HTML with every save"
 msgctxt "@info:tooltip"
 msgid "Set the location of the archive"
 msgstr "प्रत्येक बचत गर्दा HTML मा निर्यात गर्नुहोस्"
 
-#: archivedialog.cpp:146
+#: archivedialog.cpp:147
 #, fuzzy, kde-format
 #| msgid ""
 #| "The path of the archive. The events and to-dos will be added to the "
@@ -251,14 +251,14 @@ msgstr ""
 "लोड गर्न वा गाभ्न सक्नुहुन्छ । यो विशेष ढाँचामा बचत गरिदैन, यसले आई क्यालेन्डर ढाँचा प्रयोग "
 "गर्छ । "
 
-#: archivedialog.cpp:155
+#: archivedialog.cpp:156
 #, fuzzy, kde-format
 #| msgid "Type of Items to Archive"
 msgctxt "@title:group"
 msgid "Type of Items to Archive"
 msgstr "सङ्ग्रह गरिने वस्तुको प्रकार"
 
-#: archivedialog.cpp:157
+#: archivedialog.cpp:158
 #, fuzzy, kde-format
 #| msgid ""
 #| "Here you can select which items should be archived. Events are archived "
@@ -274,21 +274,21 @@ msgstr ""
 "अन्त्य भएमा तिनीहरू सङ्ग्रह गरिन्छन्; मितिभन्दा पहिला समाप्त भएका गर्नुपर्ने कार्य सङ्ग्रह "
 "गरिन्छन् ।"
 
-#: archivedialog.cpp:165
+#: archivedialog.cpp:166
 #, fuzzy, kde-format
 #| msgid "Archive events"
 msgctxt "@option:check"
 msgid "Archive &Events"
 msgstr "घटना सङ्ग्रह गर्नुहोस्"
 
-#: archivedialog.cpp:166
+#: archivedialog.cpp:167
 #, fuzzy, kde-format
 #| msgid "Archive events"
 msgctxt "@option:check"
 msgid "Archive or purge events"
 msgstr "घटना सङ्ग्रह गर्नुहोस्"
 
-#: archivedialog.cpp:167
+#: archivedialog.cpp:168
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -296,7 +296,7 @@ msgid ""
 "above."
 msgstr ""
 
-#: archivedialog.cpp:170
+#: archivedialog.cpp:171
 #, fuzzy, kde-format
 #| msgctxt "delete completed to-dos"
 #| msgid "Pur&ge Completed To-dos"
@@ -304,14 +304,14 @@ msgctxt "@option:check"
 msgid "Archive Completed &To-dos"
 msgstr "समाप्त भएको गर्नुपर्ने कार्य शुद्धीकरण गर्नुहोस्"
 
-#: archivedialog.cpp:171
+#: archivedialog.cpp:172
 #, fuzzy, kde-format
 #| msgid "Hide co&mpleted to-dos"
 msgctxt "@option:check"
 msgid "Archive or purge completed to-dos"
 msgstr "समाप्त भएका गर्नुपर्ने कार्य लुकाउनुहोस्"
 
-#: archivedialog.cpp:173
+#: archivedialog.cpp:174
 #, fuzzy, kde-format
 #| msgid ""
 #| "Check this option if you want to have to-dos on the print, placed by "
@@ -324,20 +324,20 @@ msgstr ""
 "यदि तपाईँ मुद्रण, गर्नुपर्ने कार्यको म्याद समाप्त हुने मिति अनुरूप राखिएका रूपमा चाहनुहुन्छ भने "
 "यो विकल्प जाँच गर्नुहोस् ।"
 
-#: archivedialog.cpp:177
+#: archivedialog.cpp:178
 #, fuzzy, kde-format
 #| msgid "&Delete only, do not save"
 msgctxt "@option:check"
 msgid "&Delete only, do not save"
 msgstr "मट्नुहोस् मात्र, बचत नगर्नुहोस्"
 
-#: archivedialog.cpp:178
+#: archivedialog.cpp:179
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Purge the old items without saving them"
 msgstr ""
 
-#: archivedialog.cpp:180
+#: archivedialog.cpp:181
 #, fuzzy, kde-format
 #| msgid ""
 #| "Select this option to delete old events and to-dos without saving them. "
@@ -350,7 +350,7 @@ msgstr ""
 "पुराना घटना र गर्नुपर्ने कार्य बचत नगरि मेट्न यो विकल्प चयन गर्नुहोस् । घटना पछि पुन: "
 "प्राप्त गर्न सम्भव छैन ।"
 
-#: archivedialog.cpp:241
+#: archivedialog.cpp:242
 #, fuzzy, kde-format
 #| msgid "The archive file name is not valid.\n"
 msgctxt "@info"
@@ -1412,30 +1412,16 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, mDateRangeGroup)
-#: printing/calprintdayconfig_base.ui:24
-#: printing/calprintjournalconfig_base.ui:24
-#: printing/calprintmonthconfig_base.ui:24
-#: printing/calprintweekconfig_base.ui:24
+#: printing/calprintdayconfig_base.ui:27
+#: printing/calprintjournalconfig_base.ui:27
+#: printing/calprintmonthconfig_base.ui:27
+#: printing/calprintweekconfig_base.ui:27
 #, kde-format
 msgid "Date && Time Range"
 msgstr "मिति र समय दायरा"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mFromDateLabel)
 #. i18n: ectx: property (toolTip), widget (KDateComboBox, mFromDate)
-#: printing/calprintdayconfig_base.ui:30 printing/calprintdayconfig_base.ui:49
-#: printing/calprintjournalconfig_base.ui:71
-#: printing/calprintjournalconfig_base.ui:90
-#: printing/calprinttodoconfig_base.ui:105
-#: printing/calprinttodoconfig_base.ui:127
-#: printing/calprintweekconfig_base.ui:30
-#: printing/calprintweekconfig_base.ui:49
-#, fuzzy, kde-format
-#| msgid "Sets the start date for this to-do"
-msgid "Starting date for the print"
-msgstr "यो गर्नुपर्ने कार्यका लागि सुरु मिति सेट गर्छ"
-
-#. i18n: ectx: property (whatsThis), widget (QLabel, mFromDateLabel)
-#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mFromDate)
 #: printing/calprintdayconfig_base.ui:33 printing/calprintdayconfig_base.ui:52
 #: printing/calprintjournalconfig_base.ui:74
 #: printing/calprintjournalconfig_base.ui:93
@@ -1443,6 +1429,20 @@ msgstr "यो गर्नुपर्ने कार्यका लागि
 #: printing/calprinttodoconfig_base.ui:130
 #: printing/calprintweekconfig_base.ui:33
 #: printing/calprintweekconfig_base.ui:52
+#, fuzzy, kde-format
+#| msgid "Sets the start date for this to-do"
+msgid "Starting date for the print"
+msgstr "यो गर्नुपर्ने कार्यका लागि सुरु मिति सेट गर्छ"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, mFromDateLabel)
+#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mFromDate)
+#: printing/calprintdayconfig_base.ui:36 printing/calprintdayconfig_base.ui:55
+#: printing/calprintjournalconfig_base.ui:77
+#: printing/calprintjournalconfig_base.ui:96
+#: printing/calprinttodoconfig_base.ui:111
+#: printing/calprinttodoconfig_base.ui:133
+#: printing/calprintweekconfig_base.ui:36
+#: printing/calprintweekconfig_base.ui:55
 #, kde-format
 msgid ""
 "If you want to print more days at once, you can define a range of dates with "
@@ -1454,21 +1454,21 @@ msgstr ""
 "गर्न प्रयोग गरिन्छ ।"
 
 #. i18n: ectx: property (text), widget (QLabel, mFromDateLabel)
-#: printing/calprintdayconfig_base.ui:36
-#: printing/calprintjournalconfig_base.ui:77
-#: printing/calprinttodoconfig_base.ui:111
-#: printing/calprintweekconfig_base.ui:36
+#: printing/calprintdayconfig_base.ui:39
+#: printing/calprintjournalconfig_base.ui:80
+#: printing/calprinttodoconfig_base.ui:114
+#: printing/calprintweekconfig_base.ui:39
 #, kde-format
 msgid "&Start date:"
 msgstr "सुरुआत मिति:"
 
 #. i18n: ectx: property (text), item, widget (KDateComboBox, mFromDate)
 #. i18n: ectx: property (text), item, widget (KDateComboBox, mToDate)
-#: printing/calprintdayconfig_base.ui:56 printing/calprintdayconfig_base.ui:136
-#: printing/calprinttodoconfig_base.ui:134
-#: printing/calprinttodoconfig_base.ui:171
-#: printing/calprintweekconfig_base.ui:56
-#: printing/calprintweekconfig_base.ui:136
+#: printing/calprintdayconfig_base.ui:59 printing/calprintdayconfig_base.ui:139
+#: printing/calprinttodoconfig_base.ui:137
+#: printing/calprinttodoconfig_base.ui:174
+#: printing/calprintweekconfig_base.ui:59
+#: printing/calprintweekconfig_base.ui:139
 #, fuzzy, kde-format
 #| msgid "2006-09-28"
 msgid "2009-01-19"
@@ -1476,9 +1476,9 @@ msgstr "२००६-०९-२८"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mFromTimeLabel)
 #. i18n: ectx: property (toolTip), widget (QTimeEdit, mFromTime)
-#: printing/calprintdayconfig_base.ui:64 printing/calprintdayconfig_base.ui:80
-#: printing/calprintweekconfig_base.ui:64
-#: printing/calprintweekconfig_base.ui:80
+#: printing/calprintdayconfig_base.ui:67 printing/calprintdayconfig_base.ui:83
+#: printing/calprintweekconfig_base.ui:67
+#: printing/calprintweekconfig_base.ui:83
 #, fuzzy, kde-format
 #| msgid "Sets the start date for this to-do"
 msgid "Starting time for the print"
@@ -1486,9 +1486,9 @@ msgstr "यो गर्नुपर्ने कार्यका लागि
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mFromTimeLabel)
 #. i18n: ectx: property (whatsThis), widget (QTimeEdit, mFromTime)
-#: printing/calprintdayconfig_base.ui:67 printing/calprintdayconfig_base.ui:83
-#: printing/calprintweekconfig_base.ui:67
-#: printing/calprintweekconfig_base.ui:83
+#: printing/calprintdayconfig_base.ui:70 printing/calprintdayconfig_base.ui:86
+#: printing/calprintweekconfig_base.ui:70
+#: printing/calprintweekconfig_base.ui:86
 #, fuzzy, kde-format
 #| msgid ""
 #| "It is possible to print only those events which are inside a given "
@@ -1509,37 +1509,22 @@ msgstr ""
 "विस्तार गर्नुहोस्</i> जाँच गरेमा यी सेटिङ स्वचालित रूपमा परिमार्जन गर्न सक्नुहुन्छ ।"
 
 #. i18n: ectx: property (text), widget (QLabel, mFromTimeLabel)
-#: printing/calprintdayconfig_base.ui:70 printing/calprintweekconfig_base.ui:70
+#: printing/calprintdayconfig_base.ui:73 printing/calprintweekconfig_base.ui:73
 #, kde-format
 msgid "Start &time:"
 msgstr "सुरुआत समय:"
 
 #. i18n: ectx: property (displayFormat), widget (QTimeEdit, mFromTime)
 #. i18n: ectx: property (displayFormat), widget (QTimeEdit, mToTime)
-#: printing/calprintdayconfig_base.ui:86 printing/calprintdayconfig_base.ui:166
-#: printing/calprintweekconfig_base.ui:86
-#: printing/calprintweekconfig_base.ui:166
+#: printing/calprintdayconfig_base.ui:89 printing/calprintdayconfig_base.ui:169
+#: printing/calprintweekconfig_base.ui:89
+#: printing/calprintweekconfig_base.ui:169
 #, kde-format
 msgid "hh:mm"
 msgstr "hh:mm"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mToDateLabel)
 #. i18n: ectx: property (toolTip), widget (KDateComboBox, mToDate)
-#: printing/calprintdayconfig_base.ui:110
-#: printing/calprintdayconfig_base.ui:129
-#: printing/calprintjournalconfig_base.ui:100
-#: printing/calprintjournalconfig_base.ui:119
-#: printing/calprinttodoconfig_base.ui:142
-#: printing/calprinttodoconfig_base.ui:164
-#: printing/calprintweekconfig_base.ui:110
-#: printing/calprintweekconfig_base.ui:129
-#, fuzzy, kde-format
-#| msgid "Sets the start date for this to-do"
-msgid "Ending date for the print"
-msgstr "यो गर्नुपर्ने कार्यका लागि सुरु मिति सेट गर्छ"
-
-#. i18n: ectx: property (whatsThis), widget (QLabel, mToDateLabel)
-#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mToDate)
 #: printing/calprintdayconfig_base.ui:113
 #: printing/calprintdayconfig_base.ui:132
 #: printing/calprintjournalconfig_base.ui:103
@@ -1548,6 +1533,21 @@ msgstr "यो गर्नुपर्ने कार्यका लागि
 #: printing/calprinttodoconfig_base.ui:167
 #: printing/calprintweekconfig_base.ui:113
 #: printing/calprintweekconfig_base.ui:132
+#, fuzzy, kde-format
+#| msgid "Sets the start date for this to-do"
+msgid "Ending date for the print"
+msgstr "यो गर्नुपर्ने कार्यका लागि सुरु मिति सेट गर्छ"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, mToDateLabel)
+#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mToDate)
+#: printing/calprintdayconfig_base.ui:116
+#: printing/calprintdayconfig_base.ui:135
+#: printing/calprintjournalconfig_base.ui:106
+#: printing/calprintjournalconfig_base.ui:125
+#: printing/calprinttodoconfig_base.ui:148
+#: printing/calprinttodoconfig_base.ui:170
+#: printing/calprintweekconfig_base.ui:116
+#: printing/calprintweekconfig_base.ui:135
 #, kde-format
 msgid ""
 "If you want to print more days at once, you can define a range of dates with "
@@ -1559,20 +1559,20 @@ msgstr ""
 "प्रयोग गरिन्छ ।"
 
 #. i18n: ectx: property (text), widget (QLabel, mToDateLabel)
-#: printing/calprintdayconfig_base.ui:116
-#: printing/calprintjournalconfig_base.ui:106
-#: printing/calprinttodoconfig_base.ui:148
-#: printing/calprintweekconfig_base.ui:116
+#: printing/calprintdayconfig_base.ui:119
+#: printing/calprintjournalconfig_base.ui:109
+#: printing/calprinttodoconfig_base.ui:151
+#: printing/calprintweekconfig_base.ui:119
 #, kde-format
 msgid "&End date:"
 msgstr "अन्त्य मिति:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mToTimeLabel)
 #. i18n: ectx: property (toolTip), widget (QTimeEdit, mToTime)
-#: printing/calprintdayconfig_base.ui:144
-#: printing/calprintdayconfig_base.ui:160
-#: printing/calprintweekconfig_base.ui:144
-#: printing/calprintweekconfig_base.ui:160
+#: printing/calprintdayconfig_base.ui:147
+#: printing/calprintdayconfig_base.ui:163
+#: printing/calprintweekconfig_base.ui:147
+#: printing/calprintweekconfig_base.ui:163
 #, fuzzy, kde-format
 #| msgid "Sets the start date for this to-do"
 msgid "Ending time for the print"
@@ -1580,10 +1580,10 @@ msgstr "यो गर्नुपर्ने कार्यका लागि
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mToTimeLabel)
 #. i18n: ectx: property (whatsThis), widget (QTimeEdit, mToTime)
-#: printing/calprintdayconfig_base.ui:147
-#: printing/calprintdayconfig_base.ui:163
-#: printing/calprintweekconfig_base.ui:147
-#: printing/calprintweekconfig_base.ui:163
+#: printing/calprintdayconfig_base.ui:150
+#: printing/calprintdayconfig_base.ui:166
+#: printing/calprintweekconfig_base.ui:150
+#: printing/calprintweekconfig_base.ui:166
 #, fuzzy, kde-format
 #| msgid ""
 #| "It is possible to print only those events which are inside a given "
@@ -1604,15 +1604,15 @@ msgstr ""
 "विस्तार गर्नुहोस्</i> जाँच गरेमा यी सेटिङ स्वचालित रूपमा परिमार्जन गर्न सक्नुहुन्छ ।"
 
 #. i18n: ectx: property (text), widget (QLabel, mToTimeLabel)
-#: printing/calprintdayconfig_base.ui:150
-#: printing/calprintweekconfig_base.ui:150
+#: printing/calprintdayconfig_base.ui:153
+#: printing/calprintweekconfig_base.ui:153
 #, kde-format
 msgid "End ti&me:"
 msgstr "अन्त्य समय:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeAllEvents)
-#: printing/calprintdayconfig_base.ui:190
-#: printing/calprintweekconfig_base.ui:190
+#: printing/calprintdayconfig_base.ui:193
+#: printing/calprintweekconfig_base.ui:193
 #, kde-format
 msgid ""
 "Check this option to automatically determine the required time range, so all "
@@ -1621,22 +1621,22 @@ msgstr ""
 "सबै घटना देखिने गरि, आवश्यक समय दायरा स्वत: निर्धारण गर्न यो विकल्प जाँच गर्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeAllEvents)
-#: printing/calprintdayconfig_base.ui:193
-#: printing/calprintweekconfig_base.ui:193
+#: printing/calprintdayconfig_base.ui:196
+#: printing/calprintweekconfig_base.ui:196
 #, kde-format
 msgid "E&xtend time range to include all events"
 msgstr "सबै घटना समावेश गर्न समय दायरा विस्तार गर्नुहोस्"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mPrintType)
-#: printing/calprintdayconfig_base.ui:203
-#: printing/calprintweekconfig_base.ui:203
+#: printing/calprintdayconfig_base.ui:206
+#: printing/calprintweekconfig_base.ui:206
 #, kde-format
 msgid "Print Layout"
 msgstr "मुद्रण सजावट"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeFilofax)
-#: printing/calprintdayconfig_base.ui:209
-#: printing/calprintweekconfig_base.ui:209
+#: printing/calprintdayconfig_base.ui:212
+#: printing/calprintweekconfig_base.ui:212
 #, kde-format
 msgid ""
 "The Filofax format prints the information for the days selected without a "
@@ -1644,28 +1644,28 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeFilofax)
-#: printing/calprintdayconfig_base.ui:212
+#: printing/calprintdayconfig_base.ui:215
 #, fuzzy, kde-format
 #| msgid "Prints all events of one month on one page"
 msgid "Print date &range as Filofax format, all on one page"
 msgstr "एक पृष्ठमा एक महिनाका सबै घटना मुद्रण गर्छ"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeTimetable)
-#: printing/calprintdayconfig_base.ui:219
-#: printing/calprintweekconfig_base.ui:219
+#: printing/calprintdayconfig_base.ui:222
+#: printing/calprintweekconfig_base.ui:222
 #, kde-format
 msgid "The timetable print view has the times to the left of the page."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeTimetable)
-#: printing/calprintdayconfig_base.ui:222
+#: printing/calprintdayconfig_base.ui:225
 #, fuzzy, kde-format
 #| msgid "Print as &timetable view"
 msgid "Print as timeta&ble view, one page per day"
 msgstr "समयतालिका दृश्यका रूपमा मुद्रण गर्नुहोस्"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeSingleTimetable)
-#: printing/calprintdayconfig_base.ui:229
+#: printing/calprintdayconfig_base.ui:232
 #, kde-format
 msgid ""
 "The timetable print view has the times to the left of the page. All days are "
@@ -1673,30 +1673,30 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeSingleTimetable)
-#: printing/calprintdayconfig_base.ui:232
+#: printing/calprintdayconfig_base.ui:235
 #, fuzzy, kde-format
 #| msgid "Print as &timetable view"
 msgid "Print as timetable view, all da&ys on a single page"
 msgstr "समयतालिका दृश्यका रूपमा मुद्रण गर्नुहोस्"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mSecurity)
-#: printing/calprintdayconfig_base.ui:242
-#: printing/calprintjournalconfig_base.ui:144
-#: printing/calprintmonthconfig_base.ui:118
-#: printing/calprinttodoconfig_base.ui:194
-#: printing/calprintweekconfig_base.ui:242
-#: printing/calprintyearconfig_base.ui:70
+#: printing/calprintdayconfig_base.ui:245
+#: printing/calprintjournalconfig_base.ui:147
+#: printing/calprintmonthconfig_base.ui:121
+#: printing/calprinttodoconfig_base.ui:197
+#: printing/calprintweekconfig_base.ui:245
+#: printing/calprintyearconfig_base.ui:73
 #, kde-format
 msgid "Security Exclusions"
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mExcludeConfidential)
-#: printing/calprintdayconfig_base.ui:248
-#: printing/calprintjournalconfig_base.ui:150
-#: printing/calprintmonthconfig_base.ui:124
-#: printing/calprinttodoconfig_base.ui:200
-#: printing/calprintweekconfig_base.ui:248
-#: printing/calprintyearconfig_base.ui:76
+#: printing/calprintdayconfig_base.ui:251
+#: printing/calprintjournalconfig_base.ui:153
+#: printing/calprintmonthconfig_base.ui:127
+#: printing/calprinttodoconfig_base.ui:203
+#: printing/calprintweekconfig_base.ui:251
+#: printing/calprintyearconfig_base.ui:79
 #, kde-format
 msgid ""
 "Check this option to exclude items that have their Access level set to "
@@ -1704,24 +1704,24 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExcludeConfidential)
-#: printing/calprintdayconfig_base.ui:251
-#: printing/calprintjournalconfig_base.ui:153
-#: printing/calprintmonthconfig_base.ui:127
-#: printing/calprinttodoconfig_base.ui:203
-#: printing/calprintweekconfig_base.ui:251
-#: printing/calprintyearconfig_base.ui:79
+#: printing/calprintdayconfig_base.ui:254
+#: printing/calprintjournalconfig_base.ui:156
+#: printing/calprintmonthconfig_base.ui:130
+#: printing/calprinttodoconfig_base.ui:206
+#: printing/calprintweekconfig_base.ui:254
+#: printing/calprintyearconfig_base.ui:82
 #, fuzzy, kde-format
 #| msgid "Exclude holidays"
 msgid "Exclude c&onfidential"
 msgstr "बिदा हटाउनुहोस्"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mExcludePrivate)
-#: printing/calprintdayconfig_base.ui:258
-#: printing/calprintjournalconfig_base.ui:160
-#: printing/calprintmonthconfig_base.ui:134
-#: printing/calprinttodoconfig_base.ui:210
-#: printing/calprintweekconfig_base.ui:258
-#: printing/calprintyearconfig_base.ui:86
+#: printing/calprintdayconfig_base.ui:261
+#: printing/calprintjournalconfig_base.ui:163
+#: printing/calprintmonthconfig_base.ui:137
+#: printing/calprinttodoconfig_base.ui:213
+#: printing/calprintweekconfig_base.ui:261
+#: printing/calprintyearconfig_base.ui:89
 #, kde-format
 msgid ""
 "Check this option to exclude items that have their Access level set to "
@@ -1729,12 +1729,12 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExcludePrivate)
-#: printing/calprintdayconfig_base.ui:261
-#: printing/calprintjournalconfig_base.ui:163
-#: printing/calprintmonthconfig_base.ui:137
-#: printing/calprinttodoconfig_base.ui:213
-#: printing/calprintweekconfig_base.ui:261
-#: printing/calprintyearconfig_base.ui:89
+#: printing/calprintdayconfig_base.ui:264
+#: printing/calprintjournalconfig_base.ui:166
+#: printing/calprintmonthconfig_base.ui:140
+#: printing/calprinttodoconfig_base.ui:216
+#: printing/calprintweekconfig_base.ui:264
+#: printing/calprintyearconfig_base.ui:92
 #, fuzzy, kde-format
 #| msgid "Exclude holidays"
 msgid "Exclude pri&vate"
@@ -1742,21 +1742,21 @@ msgstr "बिदा हटाउनुहोस्"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mIncludeInfoGroup)
 #. i18n: ectx: property (title), widget (QGroupBox, includeInfoBox)
-#: printing/calprintdayconfig_base.ui:271
-#: printing/calprintincidenceconfig_base.ui:24
-#: printing/calprintmonthconfig_base.ui:147
-#: printing/calprinttodoconfig_base.ui:223
-#: printing/calprintweekconfig_base.ui:271
+#: printing/calprintdayconfig_base.ui:274
+#: printing/calprintincidenceconfig_base.ui:27
+#: printing/calprintmonthconfig_base.ui:150
+#: printing/calprinttodoconfig_base.ui:226
+#: printing/calprintweekconfig_base.ui:274
 #, kde-format
 msgid "Include Information"
 msgstr "जानकारी समावेश गर्नुहोस्"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeDescription)
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mDescription)
-#: printing/calprintdayconfig_base.ui:277
-#: printing/calprintmonthconfig_base.ui:153
-#: printing/calprinttodoconfig_base.ui:232
-#: printing/calprintweekconfig_base.ui:277
+#: printing/calprintdayconfig_base.ui:280
+#: printing/calprintmonthconfig_base.ui:156
+#: printing/calprinttodoconfig_base.ui:235
+#: printing/calprintweekconfig_base.ui:280
 #, fuzzy, kde-format
 #| msgid "&Description"
 msgid "Print item descriptions"
@@ -1764,10 +1764,10 @@ msgstr "वर्णन"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mIncludeDescription)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mDescription)
-#: printing/calprintdayconfig_base.ui:280
-#: printing/calprintmonthconfig_base.ui:156
-#: printing/calprinttodoconfig_base.ui:235
-#: printing/calprintweekconfig_base.ui:280
+#: printing/calprintdayconfig_base.ui:283
+#: printing/calprintmonthconfig_base.ui:159
+#: printing/calprinttodoconfig_base.ui:238
+#: printing/calprintweekconfig_base.ui:283
 #, fuzzy, kde-format
 #| msgid "Check this box if you want to show seconds on the current-time line."
 msgid "Check this option if you want to see the item descriptions printed."
@@ -1775,10 +1775,10 @@ msgstr "तपाईँ हालको समय लाईनमा सेक�
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeDescription)
 #. i18n: ectx: property (text), widget (QCheckBox, mDescription)
-#: printing/calprintdayconfig_base.ui:283
-#: printing/calprintmonthconfig_base.ui:159
-#: printing/calprinttodoconfig_base.ui:238
-#: printing/calprintweekconfig_base.ui:283
+#: printing/calprintdayconfig_base.ui:286
+#: printing/calprintmonthconfig_base.ui:162
+#: printing/calprinttodoconfig_base.ui:241
+#: printing/calprintweekconfig_base.ui:286
 #, fuzzy, kde-format
 #| msgid "&Description"
 msgid "&Descriptions"
@@ -1786,10 +1786,10 @@ msgstr "वर्णन"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeCategories)
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mCategories)
-#: printing/calprintdayconfig_base.ui:290
-#: printing/calprintmonthconfig_base.ui:166
-#: printing/calprinttodoconfig_base.ui:245
-#: printing/calprintweekconfig_base.ui:290
+#: printing/calprintdayconfig_base.ui:293
+#: printing/calprintmonthconfig_base.ui:169
+#: printing/calprinttodoconfig_base.ui:248
+#: printing/calprintweekconfig_base.ui:293
 #, fuzzy, kde-format
 #| msgid "Print list"
 msgid "Print item tags"
@@ -1797,10 +1797,10 @@ msgstr "मुद्रण सूची"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mIncludeCategories)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mCategories)
-#: printing/calprintdayconfig_base.ui:293
-#: printing/calprintmonthconfig_base.ui:169
-#: printing/calprinttodoconfig_base.ui:248
-#: printing/calprintweekconfig_base.ui:293
+#: printing/calprintdayconfig_base.ui:296
+#: printing/calprintmonthconfig_base.ui:172
+#: printing/calprinttodoconfig_base.ui:251
+#: printing/calprintweekconfig_base.ui:296
 #, fuzzy, kde-format
 #| msgid "Check this box if you want to show seconds on the current-time line."
 msgid "Check this option if you want to see the item tags printed."
@@ -1808,27 +1808,27 @@ msgstr "तपाईँ हालको समय लाईनमा सेक�
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeCategories)
 #. i18n: ectx: property (text), widget (QCheckBox, mCategories)
-#: printing/calprintdayconfig_base.ui:296
-#: printing/calprintmonthconfig_base.ui:172
-#: printing/calprinttodoconfig_base.ui:251
-#: printing/calprintweekconfig_base.ui:296
+#: printing/calprintdayconfig_base.ui:299
+#: printing/calprintmonthconfig_base.ui:175
+#: printing/calprinttodoconfig_base.ui:254
+#: printing/calprintweekconfig_base.ui:299
 #, kde-format
 msgid "Ta&gs"
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeTodos)
-#: printing/calprintdayconfig_base.ui:306
-#: printing/calprintmonthconfig_base.ui:182
-#: printing/calprintweekconfig_base.ui:306
+#: printing/calprintdayconfig_base.ui:309
+#: printing/calprintmonthconfig_base.ui:185
+#: printing/calprintweekconfig_base.ui:309
 #, fuzzy, kde-format
 #| msgid "Print only to-dos due in the &range:"
 msgid "Print to-dos due within the specified date range"
 msgstr "दायरामा म्याद समाप्त भएका गर्नुपर्ने कार्य मात्र मुद्रण गर्नुहोस्:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mIncludeTodos)
-#: printing/calprintdayconfig_base.ui:309
-#: printing/calprintmonthconfig_base.ui:185
-#: printing/calprintweekconfig_base.ui:309
+#: printing/calprintdayconfig_base.ui:312
+#: printing/calprintmonthconfig_base.ui:188
+#: printing/calprintweekconfig_base.ui:312
 #, kde-format
 msgid ""
 "You should check this option if you want to print to-dos which are due on "
@@ -1838,35 +1838,35 @@ msgstr ""
 "मुद्रण गर्न चाहनुहुन्छ भने यो विकल्प जाँच गर्नुपर्छ ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeTodos)
-#: printing/calprintdayconfig_base.ui:312
-#: printing/calprintmonthconfig_base.ui:188
-#: printing/calprintweekconfig_base.ui:312
+#: printing/calprintdayconfig_base.ui:315
+#: printing/calprintmonthconfig_base.ui:191
+#: printing/calprintweekconfig_base.ui:315
 #, kde-format
 msgid "Include to-&dos that are due on the printed day(s)"
 msgstr "मुद्रित दिन मा म्याद समाप्त हुने गर्नुपर्ने कार्य समावेश गर्नुहोस्"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mExcludeTime)
-#: printing/calprintdayconfig_base.ui:319
-#: printing/calprintweekconfig_base.ui:319
+#: printing/calprintdayconfig_base.ui:322
+#: printing/calprintweekconfig_base.ui:322
 #, fuzzy, kde-format
 #| msgid "Check this box if you want to show seconds on the current-time line."
 msgid "Check this option to exclude the time in description box"
 msgstr "तपाईँ हालको समय लाईनमा सेकेन्ड देखाउन चाहनुहुन्छ भने यो बाकस जाँच गर्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExcludeTime)
-#: printing/calprintdayconfig_base.ui:322
-#: printing/calprintweekconfig_base.ui:322
+#: printing/calprintdayconfig_base.ui:325
+#: printing/calprintweekconfig_base.ui:325
 #, kde-format
 msgid "Exclude t&ime from timetable detail display items"
 msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, mGeneralGroup)
-#: printing/calprintdayconfig_base.ui:332
-#: printing/calprintincidenceconfig_base.ui:88
-#: printing/calprintjournalconfig_base.ui:173
-#: printing/calprintmonthconfig_base.ui:224
-#: printing/calprinttodoconfig_base.ui:391
-#: printing/calprintweekconfig_base.ui:332
+#: printing/calprintdayconfig_base.ui:335
+#: printing/calprintincidenceconfig_base.ui:91
+#: printing/calprintjournalconfig_base.ui:176
+#: printing/calprintmonthconfig_base.ui:227
+#: printing/calprinttodoconfig_base.ui:394
+#: printing/calprintweekconfig_base.ui:335
 #, fuzzy, kde-format
 #| msgid "General"
 msgctxt "@title general print settings"
@@ -1874,18 +1874,18 @@ msgid "General"
 msgstr "साधारण"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mSingleLineLimit)
-#: printing/calprintdayconfig_base.ui:338
-#: printing/calprintmonthconfig_base.ui:243
-#: printing/calprintweekconfig_base.ui:338
+#: printing/calprintdayconfig_base.ui:341
+#: printing/calprintmonthconfig_base.ui:246
+#: printing/calprintweekconfig_base.ui:341
 #, fuzzy, kde-format
 #| msgid "Prints an incidence on one page"
 msgid "Print items on one line"
 msgstr "एउटा पृष्ठमा घटना मुद्रण गर्छ"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mSingleLineLimit)
-#: printing/calprintdayconfig_base.ui:341
-#: printing/calprintmonthconfig_base.ui:246
-#: printing/calprintweekconfig_base.ui:341
+#: printing/calprintdayconfig_base.ui:344
+#: printing/calprintmonthconfig_base.ui:249
+#: printing/calprintweekconfig_base.ui:344
 #, kde-format
 msgid ""
 "Check this option to limit events to a single line, truncating as necessary "
@@ -1893,46 +1893,46 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mSingleLineLimit)
-#: printing/calprintdayconfig_base.ui:344
-#: printing/calprintmonthconfig_base.ui:249
-#: printing/calprintweekconfig_base.ui:344
+#: printing/calprintdayconfig_base.ui:347
+#: printing/calprintmonthconfig_base.ui:252
+#: printing/calprintweekconfig_base.ui:347
 #, kde-format
 msgid "Limit events in each day to a &single line"
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowNoteLines)
-#: printing/calprintdayconfig_base.ui:351
-#: printing/calprintincidenceconfig_base.ui:94
-#: printing/calprintmonthconfig_base.ui:256
-#: printing/calprintweekconfig_base.ui:351
+#: printing/calprintdayconfig_base.ui:354
+#: printing/calprintincidenceconfig_base.ui:97
+#: printing/calprintmonthconfig_base.ui:259
+#: printing/calprintweekconfig_base.ui:354
 #, fuzzy, kde-format
 #| msgid "Check this box if you want to show seconds on the current-time line."
 msgid "Check this option to draw note lines in empty areas."
 msgstr "तपाईँ हालको समय लाईनमा सेकेन्ड देखाउन चाहनुहुन्छ भने यो बाकस जाँच गर्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowNoteLines)
-#: printing/calprintdayconfig_base.ui:354
-#: printing/calprintweekconfig_base.ui:354
+#: printing/calprintdayconfig_base.ui:357
+#: printing/calprintweekconfig_base.ui:357
 #, fuzzy, kde-format
 #| msgid "S&how time as:"
 msgid "Show note &lines in Filofax layout"
 msgstr "यस रूपमा समय देखाउनुहोस्:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mColors)
-#: printing/calprintdayconfig_base.ui:361
-#: printing/calprintincidenceconfig_base.ui:107
-#: printing/calprintmonthconfig_base.ui:266
-#: printing/calprintweekconfig_base.ui:361
+#: printing/calprintdayconfig_base.ui:364
+#: printing/calprintincidenceconfig_base.ui:110
+#: printing/calprintmonthconfig_base.ui:269
+#: printing/calprintweekconfig_base.ui:364
 #, fuzzy, kde-format
 #| msgid "Printing error"
 msgid "Print in color"
 msgstr "मुद्रण त्रुटि"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mColors)
-#: printing/calprintdayconfig_base.ui:364
-#: printing/calprintincidenceconfig_base.ui:110
-#: printing/calprintmonthconfig_base.ui:269
-#: printing/calprintweekconfig_base.ui:364
+#: printing/calprintdayconfig_base.ui:367
+#: printing/calprintincidenceconfig_base.ui:113
+#: printing/calprintmonthconfig_base.ui:272
+#: printing/calprintweekconfig_base.ui:367
 #, fuzzy, kde-format
 #| msgid ""
 #| "If you want to use colors to distinguish certain categories on the print, "
@@ -1945,28 +1945,15 @@ msgstr ""
 "गर्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mColors)
-#: printing/calprintdayconfig_base.ui:367
-#: printing/calprintincidenceconfig_base.ui:113
-#: printing/calprintmonthconfig_base.ui:272
-#: printing/calprintweekconfig_base.ui:367
+#: printing/calprintdayconfig_base.ui:370
+#: printing/calprintincidenceconfig_base.ui:116
+#: printing/calprintmonthconfig_base.ui:275
+#: printing/calprintweekconfig_base.ui:370
 #, kde-format
 msgid "&Use colors"
 msgstr "रङ प्रयोग गर्नुहोस्"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mPrintFooter)
-#: printing/calprintdayconfig_base.ui:374
-#: printing/calprintincidenceconfig_base.ui:120
-#: printing/calprintjournalconfig_base.ui:179
-#: printing/calprintmonthconfig_base.ui:279
-#: printing/calprinttodoconfig_base.ui:417
-#: printing/calprintweekconfig_base.ui:374
-#: printing/calprintyearconfig_base.ui:178
-#, fuzzy, kde-format
-#| msgid "Prints an incidence on one page"
-msgid "Print a datetime footer on each page"
-msgstr "एउटा पृष्ठमा घटना मुद्रण गर्छ"
-
-#. i18n: ectx: property (whatsThis), widget (QCheckBox, mPrintFooter)
 #: printing/calprintdayconfig_base.ui:377
 #: printing/calprintincidenceconfig_base.ui:123
 #: printing/calprintjournalconfig_base.ui:182
@@ -1975,13 +1962,11 @@ msgstr "एउटा पृष्ठमा घटना मुद्रण ग�
 #: printing/calprintweekconfig_base.ui:377
 #: printing/calprintyearconfig_base.ui:181
 #, fuzzy, kde-format
-#| msgid "Check this box if you want to show seconds on the current-time line."
-msgid ""
-"Check this box if you want to print a small footer on each page that "
-"contains the date of the print."
-msgstr "तपाईँ हालको समय लाईनमा सेकेन्ड देखाउन चाहनुहुन्छ भने यो बाकस जाँच गर्नुहोस् ।"
+#| msgid "Prints an incidence on one page"
+msgid "Print a datetime footer on each page"
+msgstr "एउटा पृष्ठमा घटना मुद्रण गर्छ"
 
-#. i18n: ectx: property (text), widget (QCheckBox, mPrintFooter)
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, mPrintFooter)
 #: printing/calprintdayconfig_base.ui:380
 #: printing/calprintincidenceconfig_base.ui:126
 #: printing/calprintjournalconfig_base.ui:185
@@ -1989,6 +1974,21 @@ msgstr "तपाईँ हालको समय लाईनमा सेक�
 #: printing/calprinttodoconfig_base.ui:423
 #: printing/calprintweekconfig_base.ui:380
 #: printing/calprintyearconfig_base.ui:184
+#, fuzzy, kde-format
+#| msgid "Check this box if you want to show seconds on the current-time line."
+msgid ""
+"Check this box if you want to print a small footer on each page that "
+"contains the date of the print."
+msgstr "तपाईँ हालको समय लाईनमा सेकेन्ड देखाउन चाहनुहुन्छ भने यो बाकस जाँच गर्नुहोस् ।"
+
+#. i18n: ectx: property (text), widget (QCheckBox, mPrintFooter)
+#: printing/calprintdayconfig_base.ui:383
+#: printing/calprintincidenceconfig_base.ui:129
+#: printing/calprintjournalconfig_base.ui:188
+#: printing/calprintmonthconfig_base.ui:288
+#: printing/calprinttodoconfig_base.ui:426
+#: printing/calprintweekconfig_base.ui:383
+#: printing/calprintyearconfig_base.ui:187
 #, fuzzy, kde-format
 #| msgid "Print &Year"
 msgid "Print &Footer"
@@ -2593,14 +2593,14 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowDetails)
-#: printing/calprintincidenceconfig_base.ui:33
+#: printing/calprintincidenceconfig_base.ui:36
 #, fuzzy, kde-format
 #| msgid "Print &incidence"
 msgid "Print incidence details"
 msgstr "घटना मुद्रण गर्नुहोस्"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowDetails)
-#: printing/calprintincidenceconfig_base.ui:36
+#: printing/calprintincidenceconfig_base.ui:39
 #, fuzzy, kde-format
 #| msgid "Check this box if you want to show seconds on the current-time line."
 msgid ""
@@ -2609,13 +2609,13 @@ msgid ""
 msgstr "तपाईँ हालको समय लाईनमा सेकेन्ड देखाउन चाहनुहुन्छ भने यो बाकस जाँच गर्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowDetails)
-#: printing/calprintincidenceconfig_base.ui:39
+#: printing/calprintincidenceconfig_base.ui:42
 #, kde-format
 msgid "Detai&ls (visiblility, secrecy, etc.)"
 msgstr "विवरण (दृश्यात्मक, गुप्तता, इत्यादि)"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowAttendees)
-#: printing/calprintincidenceconfig_base.ui:46
+#: printing/calprintincidenceconfig_base.ui:49
 #, fuzzy, kde-format
 #| msgid "1 Attendee:"
 #| msgid_plural "%1 Attendees:"
@@ -2623,7 +2623,7 @@ msgid "Print the attendees"
 msgstr "1 सहभागी:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowAttendees)
-#: printing/calprintincidenceconfig_base.ui:49
+#: printing/calprintincidenceconfig_base.ui:52
 #, fuzzy, kde-format
 #| msgid "Check this box if you want to show seconds on the current-time line."
 msgid ""
@@ -2631,20 +2631,20 @@ msgid ""
 msgstr "तपाईँ हालको समय लाईनमा सेकेन्ड देखाउन चाहनुहुन्छ भने यो बाकस जाँच गर्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowAttendees)
-#: printing/calprintincidenceconfig_base.ui:52
+#: printing/calprintincidenceconfig_base.ui:55
 #, kde-format
 msgid "&Attendees"
 msgstr "सहभागी"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowSubitemsNotes)
-#: printing/calprintincidenceconfig_base.ui:59
+#: printing/calprintincidenceconfig_base.ui:62
 #, fuzzy, kde-format
 #| msgid "Print week &numbers"
 msgid "Print the notes"
 msgstr "हप्ता सङ्ख्या मुद्रण गर्नुहोस्"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowSubitemsNotes)
-#: printing/calprintincidenceconfig_base.ui:62
+#: printing/calprintincidenceconfig_base.ui:65
 #, fuzzy, kde-format
 #| msgid "Check this box if you want to show seconds on the current-time line."
 msgid ""
@@ -2652,21 +2652,21 @@ msgid ""
 msgstr "तपाईँ हालको समय लाईनमा सेकेन्ड देखाउन चाहनुहुन्छ भने यो बाकस जाँच गर्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowSubitemsNotes)
-#: printing/calprintincidenceconfig_base.ui:65
+#: printing/calprintincidenceconfig_base.ui:68
 #, fuzzy, kde-format
 #| msgid "&Notes, Subitems"
 msgid "&Notes, subitems"
 msgstr "टिपोट, सहायक वस्तुहरू"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowAttachments)
-#: printing/calprintincidenceconfig_base.ui:72
+#: printing/calprintincidenceconfig_base.ui:75
 #, fuzzy, kde-format
 #| msgid "New attachment"
 msgid "Print the attachments"
 msgstr "नयाँ सङ्लग्नता"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowAttachments)
-#: printing/calprintincidenceconfig_base.ui:75
+#: printing/calprintincidenceconfig_base.ui:78
 #, fuzzy, kde-format
 #| msgid "Check this box if you want to show seconds on the current-time line."
 msgid ""
@@ -2675,13 +2675,13 @@ msgid ""
 msgstr "तपाईँ हालको समय लाईनमा सेकेन्ड देखाउन चाहनुहुन्छ भने यो बाकस जाँच गर्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowAttachments)
-#: printing/calprintincidenceconfig_base.ui:78
+#: printing/calprintincidenceconfig_base.ui:81
 #, kde-format
 msgid "Attach&ments"
 msgstr "सङ्लग्नता"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowNoteLines)
-#: printing/calprintincidenceconfig_base.ui:97
+#: printing/calprintincidenceconfig_base.ui:100
 #, kde-format
 msgid ""
 "Check this box if you want to draw note lines in the empty area of the "
@@ -2689,8 +2689,8 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowNoteLines)
-#: printing/calprintincidenceconfig_base.ui:100
-#: printing/calprintmonthconfig_base.ui:259
+#: printing/calprintincidenceconfig_base.ui:103
+#: printing/calprintmonthconfig_base.ui:262
 #, fuzzy, kde-format
 #| msgid "S&how time as:"
 msgid "Show note &lines"
@@ -2711,13 +2711,13 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, mAllJournals)
-#: printing/calprintjournalconfig_base.ui:30
+#: printing/calprintjournalconfig_base.ui:33
 #, kde-format
 msgid "&All journal entries"
 msgstr "सबै जर्नल प्रविष्टि"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mRangeJournals)
-#: printing/calprintjournalconfig_base.ui:43
+#: printing/calprintjournalconfig_base.ui:46
 #, kde-format
 msgid "Date &range:"
 msgstr "मिति दायरा:"
@@ -2738,8 +2738,8 @@ msgstr ""
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mFromDateLabel)
 #. i18n: ectx: property (whatsThis), widget (QComboBox, mFromMonth)
-#: printing/calprintmonthconfig_base.ui:30
-#: printing/calprintmonthconfig_base.ui:46
+#: printing/calprintmonthconfig_base.ui:33
+#: printing/calprintmonthconfig_base.ui:49
 #, kde-format
 msgid ""
 "When you want to print more months at once, you can define a month range. "
@@ -2751,28 +2751,28 @@ msgstr ""
 "परिभाषित गर्न <i>अन्तिम महिना</i> विकल्प प्रयोग गर्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QLabel, mFromDateLabel)
-#: printing/calprintmonthconfig_base.ui:33
+#: printing/calprintmonthconfig_base.ui:36
 #, fuzzy, kde-format
 #| msgid "&Start month:"
 msgid "Sta&rt month:"
 msgstr "सुरु महिना:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, mFromMonth)
-#: printing/calprintmonthconfig_base.ui:43
+#: printing/calprintmonthconfig_base.ui:46
 #, fuzzy, kde-format
 #| msgid "Sets the start date for this to-do"
 msgid "Starting month for printing"
 msgstr "यो गर्नुपर्ने कार्यका लागि सुरु मिति सेट गर्छ"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, mFromYear)
-#: printing/calprintmonthconfig_base.ui:53
+#: printing/calprintmonthconfig_base.ui:56
 #, fuzzy, kde-format
 #| msgid "Sets the start date for this to-do"
 msgid "Starting year for printing"
 msgstr "यो गर्नुपर्ने कार्यका लागि सुरु मिति सेट गर्छ"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, mFromYear)
-#: printing/calprintmonthconfig_base.ui:56
+#: printing/calprintmonthconfig_base.ui:59
 #, fuzzy, kde-format
 #| msgid ""
 #| "When you want to print more months at once, you can define a month range. "
@@ -2789,8 +2789,8 @@ msgstr ""
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mToDateLabel)
 #. i18n: ectx: property (whatsThis), widget (QComboBox, mToMonth)
-#: printing/calprintmonthconfig_base.ui:69
-#: printing/calprintmonthconfig_base.ui:85
+#: printing/calprintmonthconfig_base.ui:72
+#: printing/calprintmonthconfig_base.ui:88
 #, kde-format
 msgid ""
 "When you want to print more months at once, you can define a month range. "
@@ -2802,27 +2802,27 @@ msgstr ""
 "महिना परिभाषित गर्न <i>सुरु महिना</i> विकल्प प्रयोग गर्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QLabel, mToDateLabel)
-#: printing/calprintmonthconfig_base.ui:72
+#: printing/calprintmonthconfig_base.ui:75
 #, kde-format
 msgid "&End month:"
 msgstr "अन्तिम महिना:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, mToMonth)
-#: printing/calprintmonthconfig_base.ui:82
+#: printing/calprintmonthconfig_base.ui:85
 #, fuzzy, kde-format
 #| msgid "Sets the start date for this to-do"
 msgid "Ending month for the print"
 msgstr "यो गर्नुपर्ने कार्यका लागि सुरु मिति सेट गर्छ"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, mToYear)
-#: printing/calprintmonthconfig_base.ui:92
+#: printing/calprintmonthconfig_base.ui:95
 #, fuzzy, kde-format
 #| msgid "Sets the start date for this to-do"
 msgid "Ending year for the print"
 msgstr "यो गर्नुपर्ने कार्यका लागि सुरु मिति सेट गर्छ"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, mToYear)
-#: printing/calprintmonthconfig_base.ui:95
+#: printing/calprintmonthconfig_base.ui:98
 #, fuzzy, kde-format
 #| msgid ""
 #| "When you want to print more months at once, you can define a month range. "
@@ -2838,14 +2838,14 @@ msgstr ""
 "महिना परिभाषित गर्न <i>सुरु महिना</i> विकल्प प्रयोग गर्नुहोस् ।"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mRecurDaily)
-#: printing/calprintmonthconfig_base.ui:195
+#: printing/calprintmonthconfig_base.ui:198
 #, fuzzy, kde-format
 #| msgid "Print daily re&curring to-dos and events"
 msgid "Print daily recurring items"
 msgstr "सधैँ दोहोरिने गर्नुपर्ने कार्य र घटना मुद्रण गर्नुहोस्"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mRecurDaily)
-#: printing/calprintmonthconfig_base.ui:198
+#: printing/calprintmonthconfig_base.ui:201
 #, kde-format
 msgid ""
 "With this option it is possible to leave out the daily recurring to-dos and "
@@ -2856,21 +2856,21 @@ msgstr ""
 "खाली स्थान लिन्छन् र महिना दृश्य अनावश्यक रूपमा जटिल बनाउछन् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mRecurDaily)
-#: printing/calprintmonthconfig_base.ui:201
+#: printing/calprintmonthconfig_base.ui:204
 #, fuzzy, kde-format
 #| msgid "Print daily re&curring to-dos and events"
 msgid "Include daily re&curring to-dos and events"
 msgstr "सधैँ दोहोरिने गर्नुपर्ने कार्य र घटना मुद्रण गर्नुहोस्"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mRecurWeekly)
-#: printing/calprintmonthconfig_base.ui:208
+#: printing/calprintmonthconfig_base.ui:211
 #, fuzzy, kde-format
 #| msgid "Print weekl&y recurring to-dos and events"
 msgid "Print weekly recurring items"
 msgstr "हप्तामा दोहोरिने गर्नुपर्ने कार्य र घटना मुद्रण गर्नुहोस्"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mRecurWeekly)
-#: printing/calprintmonthconfig_base.ui:211
+#: printing/calprintmonthconfig_base.ui:214
 #, kde-format
 msgid ""
 "Similar to \"Print daily recurring to-dos and events\". Weekly to-dos and "
@@ -2880,27 +2880,27 @@ msgstr ""
 "मुद्रण गर्दा साप्ताहिक रूपमा गर्नुपर्ने कार्य र घटना छोडिन्छन् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mRecurWeekly)
-#: printing/calprintmonthconfig_base.ui:214
+#: printing/calprintmonthconfig_base.ui:217
 #, fuzzy, kde-format
 #| msgid "Print weekl&y recurring to-dos and events"
 msgid "Include weekl&y recurring to-dos and events"
 msgstr "हप्तामा दोहोरिने गर्नुपर्ने कार्य र घटना मुद्रण गर्नुहोस्"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mWeekNumbers)
-#: printing/calprintmonthconfig_base.ui:230
+#: printing/calprintmonthconfig_base.ui:233
 #, fuzzy, kde-format
 #| msgid "Print week &numbers"
 msgid "Print week numbers"
 msgstr "हप्ता सङ्ख्या मुद्रण गर्नुहोस्"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mWeekNumbers)
-#: printing/calprintmonthconfig_base.ui:233
+#: printing/calprintmonthconfig_base.ui:236
 #, kde-format
 msgid "Enable this to print week numbers at the left of each row."
 msgstr "प्रत्येक पङ्क्तिको बायाँ हप्ता सङ्ख्या मुद्रण गर्न यसलाई सक्षम पार्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mWeekNumbers)
-#: printing/calprintmonthconfig_base.ui:236
+#: printing/calprintmonthconfig_base.ui:239
 #, kde-format
 msgid "Print week &numbers"
 msgstr "हप्ता सङ्ख्या मुद्रण गर्नुहोस्"
@@ -3007,8 +3007,8 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mTitleLabel)
 #. i18n: ectx: property (toolTip), widget (QLineEdit, mTitle)
-#: printing/calprinttodoconfig_base.ui:26
-#: printing/calprinttodoconfig_base.ui:42
+#: printing/calprinttodoconfig_base.ui:29
+#: printing/calprinttodoconfig_base.ui:45
 #, fuzzy, kde-format
 #| msgctxt "N days/hours/minutes before/after the start/end"
 #| msgid "%1 after the start"
@@ -3017,79 +3017,79 @@ msgstr "सुरु पछिका %1"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mTitleLabel)
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, mTitle)
-#: printing/calprinttodoconfig_base.ui:29
-#: printing/calprinttodoconfig_base.ui:45
+#: printing/calprinttodoconfig_base.ui:32
+#: printing/calprinttodoconfig_base.ui:48
 #, kde-format
 msgid ""
 "Enter a name for this to-do list that will be put at the top of the print-out"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, mTitleLabel)
-#: printing/calprinttodoconfig_base.ui:32
+#: printing/calprinttodoconfig_base.ui:35
 #, kde-format
 msgid "&Title:"
 msgstr "शीर्षक:"
 
 #. i18n: ectx: property (text), widget (QLineEdit, mTitle)
-#: printing/calprinttodoconfig_base.ui:48
+#: printing/calprinttodoconfig_base.ui:51
 #, kde-format
 msgid "To-do List"
 msgstr "गर्नुपर्ने कार्यको सूची"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mPrintType)
-#: printing/calprinttodoconfig_base.ui:57
+#: printing/calprinttodoconfig_base.ui:60
 #, kde-format
 msgid "To-dos to Print"
 msgstr "मुद्रण गर्न गर्नुपर्ने कार्य"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintAll)
-#: printing/calprinttodoconfig_base.ui:63
+#: printing/calprinttodoconfig_base.ui:66
 #, kde-format
 msgid "Print &all to-dos"
 msgstr "सबै गर्नुपर्ने कार्य मुद्रण गर्नुहोस्"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintUnfinished)
-#: printing/calprinttodoconfig_base.ui:73
+#: printing/calprinttodoconfig_base.ui:76
 #, fuzzy, kde-format
 #| msgid "Print &unfinished to-dos only"
 msgid "Print &uncompleted to-dos only"
 msgstr "समाप्त नभएका गर्नुपर्ने कार्य मात्र मुद्रण गर्नुहोस्"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintDueRange)
-#: printing/calprinttodoconfig_base.ui:80
+#: printing/calprinttodoconfig_base.ui:83
 #, kde-format
 msgid "Print only to-dos due in the &range:"
 msgstr "दायरामा म्याद समाप्त भएका गर्नुपर्ने कार्य मात्र मुद्रण गर्नुहोस्:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mPriority)
-#: printing/calprinttodoconfig_base.ui:258
+#: printing/calprinttodoconfig_base.ui:261
 #, fuzzy, kde-format
 #| msgid "&Description"
 msgid "Print item priorities"
 msgstr "वर्णन"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mPriority)
-#: printing/calprinttodoconfig_base.ui:261
+#: printing/calprinttodoconfig_base.ui:264
 #, fuzzy, kde-format
 #| msgid "Check this box if you want to show seconds on the current-time line."
 msgid "Check this option if you want to see the item priorities printed."
 msgstr "तपाईँ हालको समय लाईनमा सेकेन्ड देखाउन चाहनुहुन्छ भने यो बाकस जाँच गर्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mPriority)
-#: printing/calprinttodoconfig_base.ui:264
+#: printing/calprinttodoconfig_base.ui:267
 #, kde-format
 msgid "&Priority"
 msgstr "प्राथमिकता"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mStartDate)
-#: printing/calprinttodoconfig_base.ui:274
+#: printing/calprinttodoconfig_base.ui:277
 #, fuzzy, kde-format
 #| msgid "No start date"
 msgid "Print item start dates"
 msgstr "सुरु मिति छैन"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mStartDate)
-#: printing/calprinttodoconfig_base.ui:277
+#: printing/calprinttodoconfig_base.ui:280
 #, fuzzy, kde-format
 #| msgid "Check this box if you want to show seconds on the current-time line."
 msgid ""
@@ -3098,42 +3098,42 @@ msgid ""
 msgstr "तपाईँ हालको समय लाईनमा सेकेन्ड देखाउन चाहनुहुन्छ भने यो बाकस जाँच गर्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mStartDate)
-#: printing/calprinttodoconfig_base.ui:280
+#: printing/calprinttodoconfig_base.ui:283
 #, fuzzy, kde-format
 #| msgid "&Start date:"
 msgid "&Start date"
 msgstr "सुरुआत मिति:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mDueDate)
-#: printing/calprinttodoconfig_base.ui:287
+#: printing/calprinttodoconfig_base.ui:290
 #, fuzzy, kde-format
 #| msgid "&Description"
 msgid "Print item due dates"
 msgstr "वर्णन"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mDueDate)
-#: printing/calprinttodoconfig_base.ui:290
+#: printing/calprinttodoconfig_base.ui:293
 #, fuzzy, kde-format
 #| msgid "Check this box if you want to show seconds on the current-time line."
 msgid "Check this option if you want to see the item due dates printed."
 msgstr "तपाईँ हालको समय लाईनमा सेकेन्ड देखाउन चाहनुहुन्छ भने यो बाकस जाँच गर्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mDueDate)
-#: printing/calprinttodoconfig_base.ui:293
+#: printing/calprinttodoconfig_base.ui:296
 #, fuzzy, kde-format
 #| msgid "Due date"
 msgid "Du&e date"
 msgstr "म्याद समाप्त हुने मिति"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mPercentComplete)
-#: printing/calprinttodoconfig_base.ui:303
+#: printing/calprinttodoconfig_base.ui:306
 #, fuzzy, kde-format
 #| msgid "&Description"
 msgid "Print item completion percentage"
 msgstr "वर्णन"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mPercentComplete)
-#: printing/calprinttodoconfig_base.ui:306
+#: printing/calprinttodoconfig_base.ui:309
 #, fuzzy, kde-format
 #| msgid "Check this box if you want to show seconds on the current-time line."
 msgid ""
@@ -3142,38 +3142,38 @@ msgid ""
 msgstr "तपाईँ हालको समय लाईनमा सेकेन्ड देखाउन चाहनुहुन्छ भने यो बाकस जाँच गर्नुहोस् ।"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mPercentComplete)
-#: printing/calprinttodoconfig_base.ui:309
+#: printing/calprinttodoconfig_base.ui:312
 #, fuzzy, kde-format
 #| msgid "Per&centage completed"
 msgid "Percentage co&mpleted"
 msgstr "पूरा प्रतिशत"
 
 #. i18n: ectx: property (title), widget (QGroupBox, sortingOptionsBox)
-#: printing/calprinttodoconfig_base.ui:328
+#: printing/calprinttodoconfig_base.ui:331
 #, kde-format
 msgid "Sorting Options"
 msgstr "विकल्प क्रमबद्ध"
 
 #. i18n: ectx: property (text), widget (QLabel, sortFieldLabel)
-#: printing/calprinttodoconfig_base.ui:339
+#: printing/calprinttodoconfig_base.ui:342
 #, kde-format
 msgid "Sort field:"
 msgstr "फिल्ड क्रमबद्ध:"
 
 #. i18n: ectx: property (text), widget (QLabel, sortDirectionLabel)
-#: printing/calprinttodoconfig_base.ui:366
+#: printing/calprinttodoconfig_base.ui:369
 #, kde-format
 msgid "Sort direction:"
 msgstr "दिशा क्रमबद्ध:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mConnectSubTodos)
-#: printing/calprinttodoconfig_base.ui:397
+#: printing/calprinttodoconfig_base.ui:400
 #, kde-format
 msgid "Co&nnect sub-to-dos with its parent"
 msgstr "यसको प्रमूलसँग उप-कार्य जडान गर्नुहोस्"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mStrikeOutCompleted)
-#: printing/calprinttodoconfig_base.ui:407
+#: printing/calprinttodoconfig_base.ui:410
 #, fuzzy, kde-format
 #| msgid "Strike &out completed to-do summaries"
 msgid "Stri&ke out completed to-do summaries"
@@ -3194,21 +3194,21 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeFilofax)
-#: printing/calprintweekconfig_base.ui:212
+#: printing/calprintweekconfig_base.ui:215
 #, fuzzy, kde-format
 #| msgid "Prints all events of one month on one page"
 msgid "Print date &range as Filofax format, one week per page"
 msgstr "एक पृष्ठमा एक महिनाका सबै घटना मुद्रण गर्छ"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeTimetable)
-#: printing/calprintweekconfig_base.ui:222
+#: printing/calprintweekconfig_base.ui:225
 #, fuzzy, kde-format
 #| msgid "Print as &timetable view"
 msgid "Print as timeta&ble view, one week per page"
 msgstr "समयतालिका दृश्यका रूपमा मुद्रण गर्नुहोस्"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeSplitWeek)
-#: printing/calprintweekconfig_base.ui:229
+#: printing/calprintweekconfig_base.ui:232
 #, kde-format
 msgid ""
 "The split week view has the times to the left of the page, with two pages "
@@ -3216,7 +3216,7 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeSplitWeek)
-#: printing/calprintweekconfig_base.ui:232
+#: printing/calprintweekconfig_base.ui:235
 #, fuzzy, kde-format
 #| msgid "Print as split week view"
 msgid "Print as split wee&k view"
@@ -3231,34 +3231,34 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, mDateRangeGroup)
-#: printing/calprintyearconfig_base.ui:21
+#: printing/calprintyearconfig_base.ui:24
 #, kde-format
 msgid "Date Range"
 msgstr "मिति दायरा"
 
 #. i18n: ectx: property (text), widget (QLabel, mYearLabel)
-#: printing/calprintyearconfig_base.ui:32
+#: printing/calprintyearconfig_base.ui:35
 #, fuzzy, kde-format
 #| msgid "&Yearly"
 msgid "&Year:"
 msgstr "वार्षिक"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mGeneralGroup)
-#: printing/calprintyearconfig_base.ui:99
+#: printing/calprintyearconfig_base.ui:102
 #, fuzzy, kde-format
 #| msgid "General"
 msgid "General"
 msgstr "साधारण"
 
 #. i18n: ectx: property (text), widget (QLabel, mPagesLabel)
-#: printing/calprintyearconfig_base.ui:105
+#: printing/calprintyearconfig_base.ui:108
 #, fuzzy, kde-format
 #| msgid "Number of &pages:"
 msgid "Num&ber of pages:"
 msgstr "पृष्ठको सङ्ख्या:"
 
 #. i18n: ectx: property (text), widget (QLabel, mSubDaysLabel)
-#: printing/calprintyearconfig_base.ui:121
+#: printing/calprintyearconfig_base.ui:124
 #, fuzzy, kde-format
 #| msgid "Show sub-day events as:"
 msgid "Show &sub-day events as:"
@@ -3266,22 +3266,22 @@ msgstr "सहायक दिन घटना यस रूपमा देख�
 
 #. i18n: ectx: property (text), item, widget (QComboBox, mSubDays)
 #. i18n: ectx: property (text), item, widget (QComboBox, mHolidays)
-#: printing/calprintyearconfig_base.ui:138
-#: printing/calprintyearconfig_base.ui:165
+#: printing/calprintyearconfig_base.ui:141
+#: printing/calprintyearconfig_base.ui:168
 #, kde-format
 msgid "Text"
 msgstr "पाठ"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, mSubDays)
 #. i18n: ectx: property (text), item, widget (QComboBox, mHolidays)
-#: printing/calprintyearconfig_base.ui:143
-#: printing/calprintyearconfig_base.ui:170
+#: printing/calprintyearconfig_base.ui:146
+#: printing/calprintyearconfig_base.ui:173
 #, kde-format
 msgid "Time Boxes"
 msgstr "समय बाकस:"
 
 #. i18n: ectx: property (text), widget (QLabel, mHolidaysLabel)
-#: printing/calprintyearconfig_base.ui:151
+#: printing/calprintyearconfig_base.ui:154
 #, fuzzy, kde-format
 #| msgid "Show holidays as:"
 msgid "Show &holidays as:"

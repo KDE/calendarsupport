@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-kcal\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-11-11 22:59+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -48,7 +48,7 @@ msgctxt "@action:button"
 msgid "&Archive"
 msgstr "&Архивировать"
 
-#: archivedialog.cpp:61
+#: archivedialog.cpp:62
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -60,7 +60,7 @@ msgstr ""
 "удаляются из текущего календаря. Если файл архива уже существует, записи "
 "будут добавлены в файл. (<link url=\"#\">Как восстановить записи</link>)"
 
-#: archivedialog.cpp:66
+#: archivedialog.cpp:67
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -73,19 +73,19 @@ msgstr ""
 "календарь, просто открыв его (он сохраняется не в специальном формате, а как "
 "vCalendar)."
 
-#: archivedialog.cpp:81
+#: archivedialog.cpp:82
 #, kde-format
 msgctxt "@option:radio"
 msgid "Archive now items older than:"
 msgstr "Поместить в архив записи старше чем:"
 
-#: archivedialog.cpp:82
+#: archivedialog.cpp:83
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable one time archiving or purging of older items"
 msgstr "Включить однократное архивирование или удаление устаревших записей"
 
-#: archivedialog.cpp:84
+#: archivedialog.cpp:85
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -97,13 +97,13 @@ msgstr ""
 "будут помещаться в архив, только если параметр «Только удалять» выключен, "
 "иначе они будут удалены без сохранения."
 
-#: archivedialog.cpp:92
+#: archivedialog.cpp:93
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the one time archiving cut-off date"
 msgstr "Конечная дата для однократного архивирования записей"
 
-#: archivedialog.cpp:94
+#: archivedialog.cpp:95
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -115,19 +115,19 @@ msgstr ""
 "Остальные записи (в том числе приходящиеся точно на указанную дату) будут "
 "оставлены в основном календаре."
 
-#: archivedialog.cpp:106
+#: archivedialog.cpp:107
 #, kde-format
 msgctxt "@option:radio"
 msgid "Automaticall&y archive items older than:"
 msgstr "&Автоматически архивировать записи старше чем:"
 
-#: archivedialog.cpp:107
+#: archivedialog.cpp:108
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable automatic archiving or purging of older items"
 msgstr "Включить автоматическое архивирование или удаление устаревших записей"
 
-#: archivedialog.cpp:109
+#: archivedialog.cpp:110
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -140,13 +140,13 @@ msgstr ""
 "нужно будет больше открывать это диалоговое окно для того, чтобы вновь "
 "помещать в архив устаревшие записи."
 
-#: archivedialog.cpp:122
+#: archivedialog.cpp:123
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the archival age in days, weeks or months"
 msgstr "Укажите архивируемый период в днях, неделях или месяцах"
 
-#: archivedialog.cpp:124
+#: archivedialog.cpp:125
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -155,13 +155,13 @@ msgid ""
 msgstr ""
 "Период времени, после которого события и задачи будут перемещаться в архив."
 
-#: archivedialog.cpp:129
+#: archivedialog.cpp:130
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the units for the automatic archive age"
 msgstr "Укажите единицы измерения для архивируемого периода"
 
-#: archivedialog.cpp:130
+#: archivedialog.cpp:131
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select the time units (days, weeks or months) for automatic archiving."
@@ -169,45 +169,45 @@ msgstr ""
 "Единицы измерения (дни, недели или месяцы) для автоматического архивирования."
 
 # BUGME: plurals --aspotashev
-#: archivedialog.cpp:132
+#: archivedialog.cpp:133
 #, kde-format
 msgctxt "@item:inlistbox expires in daily units"
 msgid "Day(s)"
 msgstr "дней"
 
 # BUGME: plurals --aspotashev
-#: archivedialog.cpp:133
+#: archivedialog.cpp:134
 #, kde-format
 msgctxt "@item:inlistbox expiration in weekly units"
 msgid "Week(s)"
 msgstr "недель"
 
 # BUGME: plurals --aspotashev
-#: archivedialog.cpp:134
+#: archivedialog.cpp:135
 #, kde-format
 msgctxt "@item:inlistbox expiration in monthly units"
 msgid "Month(s)"
 msgstr "месяцев"
 
-#: archivedialog.cpp:139
+#: archivedialog.cpp:140
 #, kde-format
 msgctxt "@label"
 msgid "Archive &file:"
 msgstr "&Файл архива:"
 
-#: archivedialog.cpp:143
+#: archivedialog.cpp:144
 #, kde-format
 msgctxt "@label filter for KUrlRequester"
 msgid "iCalendar Files (*.ics)"
 msgstr "Файлы iCalendar (*.ics)"
 
-#: archivedialog.cpp:144
+#: archivedialog.cpp:145
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the location of the archive"
 msgstr "Укажите путь к архиву"
 
-#: archivedialog.cpp:146
+#: archivedialog.cpp:147
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -221,13 +221,13 @@ msgstr ""
 "можно открыть или объединить, как и любой другой календарь. Архив хранится в "
 "формате iCalendar."
 
-#: archivedialog.cpp:155
+#: archivedialog.cpp:156
 #, kde-format
 msgctxt "@title:group"
 msgid "Type of Items to Archive"
 msgstr "Типы архивируемых объектов"
 
-#: archivedialog.cpp:157
+#: archivedialog.cpp:158
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -239,19 +239,19 @@ msgstr ""
 "архивируются, если их дата окончания раньше указанной выше даты. Задачи "
 "архивируются, если они были завершены до этой даты."
 
-#: archivedialog.cpp:165
+#: archivedialog.cpp:166
 #, kde-format
 msgctxt "@option:check"
 msgid "Archive &Events"
 msgstr "Архивировать &события"
 
-#: archivedialog.cpp:166
+#: archivedialog.cpp:167
 #, kde-format
 msgctxt "@option:check"
 msgid "Archive or purge events"
 msgstr "Архивировать или удалять события"
 
-#: archivedialog.cpp:167
+#: archivedialog.cpp:168
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -259,19 +259,19 @@ msgid ""
 "above."
 msgstr "Архивировать события, которые завершились до даты, указанной выше."
 
-#: archivedialog.cpp:170
+#: archivedialog.cpp:171
 #, kde-format
 msgctxt "@option:check"
 msgid "Archive Completed &To-dos"
 msgstr "Архивировать завершённые &задачи"
 
-#: archivedialog.cpp:171
+#: archivedialog.cpp:172
 #, kde-format
 msgctxt "@option:check"
 msgid "Archive or purge completed to-dos"
 msgstr "Архивировать или удалять завершённые задачи"
 
-#: archivedialog.cpp:173
+#: archivedialog.cpp:174
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -279,19 +279,19 @@ msgid ""
 "given above."
 msgstr "Архивировать задачи, которые завершились до даты, указанной выше."
 
-#: archivedialog.cpp:177
+#: archivedialog.cpp:178
 #, kde-format
 msgctxt "@option:check"
 msgid "&Delete only, do not save"
 msgstr "&Только удалять, не сохранять в архиве"
 
-#: archivedialog.cpp:178
+#: archivedialog.cpp:179
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Purge the old items without saving them"
 msgstr "Удалять устаревшие записи без сохранения"
 
-#: archivedialog.cpp:180
+#: archivedialog.cpp:181
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -301,7 +301,7 @@ msgstr ""
 "Удалять старые события и задачи без сохранения в архиве. Восстановить "
 "удалённые таким образом события и задачи невозможно."
 
-#: archivedialog.cpp:241
+#: archivedialog.cpp:242
 #, kde-format
 msgctxt "@info"
 msgid "The archive file name is not valid."
@@ -1328,29 +1328,16 @@ msgstr ""
 "weight:600;\">Параметры печати дня:</span></p></body></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mDateRangeGroup)
-#: printing/calprintdayconfig_base.ui:24
-#: printing/calprintjournalconfig_base.ui:24
-#: printing/calprintmonthconfig_base.ui:24
-#: printing/calprintweekconfig_base.ui:24
+#: printing/calprintdayconfig_base.ui:27
+#: printing/calprintjournalconfig_base.ui:27
+#: printing/calprintmonthconfig_base.ui:27
+#: printing/calprintweekconfig_base.ui:27
 #, kde-format
 msgid "Date && Time Range"
 msgstr "Дата и время"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mFromDateLabel)
 #. i18n: ectx: property (toolTip), widget (KDateComboBox, mFromDate)
-#: printing/calprintdayconfig_base.ui:30 printing/calprintdayconfig_base.ui:49
-#: printing/calprintjournalconfig_base.ui:71
-#: printing/calprintjournalconfig_base.ui:90
-#: printing/calprinttodoconfig_base.ui:105
-#: printing/calprinttodoconfig_base.ui:127
-#: printing/calprintweekconfig_base.ui:30
-#: printing/calprintweekconfig_base.ui:49
-#, kde-format
-msgid "Starting date for the print"
-msgstr "Начальная дата для печати"
-
-#. i18n: ectx: property (whatsThis), widget (QLabel, mFromDateLabel)
-#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mFromDate)
 #: printing/calprintdayconfig_base.ui:33 printing/calprintdayconfig_base.ui:52
 #: printing/calprintjournalconfig_base.ui:74
 #: printing/calprintjournalconfig_base.ui:93
@@ -1358,6 +1345,19 @@ msgstr "Начальная дата для печати"
 #: printing/calprinttodoconfig_base.ui:130
 #: printing/calprintweekconfig_base.ui:33
 #: printing/calprintweekconfig_base.ui:52
+#, kde-format
+msgid "Starting date for the print"
+msgstr "Начальная дата для печати"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, mFromDateLabel)
+#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mFromDate)
+#: printing/calprintdayconfig_base.ui:36 printing/calprintdayconfig_base.ui:55
+#: printing/calprintjournalconfig_base.ui:77
+#: printing/calprintjournalconfig_base.ui:96
+#: printing/calprinttodoconfig_base.ui:111
+#: printing/calprinttodoconfig_base.ui:133
+#: printing/calprintweekconfig_base.ui:36
+#: printing/calprintweekconfig_base.ui:55
 #, kde-format
 msgid ""
 "If you want to print more days at once, you can define a range of dates with "
@@ -1368,39 +1368,39 @@ msgstr ""
 "<i>датой окончания</i>. Этот параметр определяет дату начала."
 
 #. i18n: ectx: property (text), widget (QLabel, mFromDateLabel)
-#: printing/calprintdayconfig_base.ui:36
-#: printing/calprintjournalconfig_base.ui:77
-#: printing/calprinttodoconfig_base.ui:111
-#: printing/calprintweekconfig_base.ui:36
+#: printing/calprintdayconfig_base.ui:39
+#: printing/calprintjournalconfig_base.ui:80
+#: printing/calprinttodoconfig_base.ui:114
+#: printing/calprintweekconfig_base.ui:39
 #, kde-format
 msgid "&Start date:"
 msgstr "&Дата начала:"
 
 #. i18n: ectx: property (text), item, widget (KDateComboBox, mFromDate)
 #. i18n: ectx: property (text), item, widget (KDateComboBox, mToDate)
-#: printing/calprintdayconfig_base.ui:56 printing/calprintdayconfig_base.ui:136
-#: printing/calprinttodoconfig_base.ui:134
-#: printing/calprinttodoconfig_base.ui:171
-#: printing/calprintweekconfig_base.ui:56
-#: printing/calprintweekconfig_base.ui:136
+#: printing/calprintdayconfig_base.ui:59 printing/calprintdayconfig_base.ui:139
+#: printing/calprinttodoconfig_base.ui:137
+#: printing/calprinttodoconfig_base.ui:174
+#: printing/calprintweekconfig_base.ui:59
+#: printing/calprintweekconfig_base.ui:139
 #, kde-format
 msgid "2009-01-19"
 msgstr "2009-01-19"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mFromTimeLabel)
 #. i18n: ectx: property (toolTip), widget (QTimeEdit, mFromTime)
-#: printing/calprintdayconfig_base.ui:64 printing/calprintdayconfig_base.ui:80
-#: printing/calprintweekconfig_base.ui:64
-#: printing/calprintweekconfig_base.ui:80
+#: printing/calprintdayconfig_base.ui:67 printing/calprintdayconfig_base.ui:83
+#: printing/calprintweekconfig_base.ui:67
+#: printing/calprintweekconfig_base.ui:83
 #, kde-format
 msgid "Starting time for the print"
 msgstr "Начальное время для печати"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mFromTimeLabel)
 #. i18n: ectx: property (whatsThis), widget (QTimeEdit, mFromTime)
-#: printing/calprintdayconfig_base.ui:67 printing/calprintdayconfig_base.ui:83
-#: printing/calprintweekconfig_base.ui:67
-#: printing/calprintweekconfig_base.ui:83
+#: printing/calprintdayconfig_base.ui:70 printing/calprintdayconfig_base.ui:86
+#: printing/calprintweekconfig_base.ui:70
+#: printing/calprintweekconfig_base.ui:86
 #, kde-format
 msgid ""
 "It is possible to print only those events which are inside a given time "
@@ -1415,36 +1415,22 @@ msgstr ""
 "период, чтобы включить все события</i>."
 
 #. i18n: ectx: property (text), widget (QLabel, mFromTimeLabel)
-#: printing/calprintdayconfig_base.ui:70 printing/calprintweekconfig_base.ui:70
+#: printing/calprintdayconfig_base.ui:73 printing/calprintweekconfig_base.ui:73
 #, kde-format
 msgid "Start &time:"
 msgstr "В&ремя начала:"
 
 #. i18n: ectx: property (displayFormat), widget (QTimeEdit, mFromTime)
 #. i18n: ectx: property (displayFormat), widget (QTimeEdit, mToTime)
-#: printing/calprintdayconfig_base.ui:86 printing/calprintdayconfig_base.ui:166
-#: printing/calprintweekconfig_base.ui:86
-#: printing/calprintweekconfig_base.ui:166
+#: printing/calprintdayconfig_base.ui:89 printing/calprintdayconfig_base.ui:169
+#: printing/calprintweekconfig_base.ui:89
+#: printing/calprintweekconfig_base.ui:169
 #, kde-format
 msgid "hh:mm"
 msgstr "чч:мм"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mToDateLabel)
 #. i18n: ectx: property (toolTip), widget (KDateComboBox, mToDate)
-#: printing/calprintdayconfig_base.ui:110
-#: printing/calprintdayconfig_base.ui:129
-#: printing/calprintjournalconfig_base.ui:100
-#: printing/calprintjournalconfig_base.ui:119
-#: printing/calprinttodoconfig_base.ui:142
-#: printing/calprinttodoconfig_base.ui:164
-#: printing/calprintweekconfig_base.ui:110
-#: printing/calprintweekconfig_base.ui:129
-#, kde-format
-msgid "Ending date for the print"
-msgstr "Дата окончания для печати"
-
-#. i18n: ectx: property (whatsThis), widget (QLabel, mToDateLabel)
-#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mToDate)
 #: printing/calprintdayconfig_base.ui:113
 #: printing/calprintdayconfig_base.ui:132
 #: printing/calprintjournalconfig_base.ui:103
@@ -1453,6 +1439,20 @@ msgstr "Дата окончания для печати"
 #: printing/calprinttodoconfig_base.ui:167
 #: printing/calprintweekconfig_base.ui:113
 #: printing/calprintweekconfig_base.ui:132
+#, kde-format
+msgid "Ending date for the print"
+msgstr "Дата окончания для печати"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, mToDateLabel)
+#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mToDate)
+#: printing/calprintdayconfig_base.ui:116
+#: printing/calprintdayconfig_base.ui:135
+#: printing/calprintjournalconfig_base.ui:106
+#: printing/calprintjournalconfig_base.ui:125
+#: printing/calprinttodoconfig_base.ui:148
+#: printing/calprinttodoconfig_base.ui:170
+#: printing/calprintweekconfig_base.ui:116
+#: printing/calprintweekconfig_base.ui:135
 #, kde-format
 msgid ""
 "If you want to print more days at once, you can define a range of dates with "
@@ -1463,30 +1463,30 @@ msgstr ""
 "<i>датой начала</i>. Этот параметр определяет дату окончания."
 
 #. i18n: ectx: property (text), widget (QLabel, mToDateLabel)
-#: printing/calprintdayconfig_base.ui:116
-#: printing/calprintjournalconfig_base.ui:106
-#: printing/calprinttodoconfig_base.ui:148
-#: printing/calprintweekconfig_base.ui:116
+#: printing/calprintdayconfig_base.ui:119
+#: printing/calprintjournalconfig_base.ui:109
+#: printing/calprinttodoconfig_base.ui:151
+#: printing/calprintweekconfig_base.ui:119
 #, kde-format
 msgid "&End date:"
 msgstr "Дата о&кончания:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mToTimeLabel)
 #. i18n: ectx: property (toolTip), widget (QTimeEdit, mToTime)
-#: printing/calprintdayconfig_base.ui:144
-#: printing/calprintdayconfig_base.ui:160
-#: printing/calprintweekconfig_base.ui:144
-#: printing/calprintweekconfig_base.ui:160
+#: printing/calprintdayconfig_base.ui:147
+#: printing/calprintdayconfig_base.ui:163
+#: printing/calprintweekconfig_base.ui:147
+#: printing/calprintweekconfig_base.ui:163
 #, kde-format
 msgid "Ending time for the print"
 msgstr "Время окончания для печати"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mToTimeLabel)
 #. i18n: ectx: property (whatsThis), widget (QTimeEdit, mToTime)
-#: printing/calprintdayconfig_base.ui:147
-#: printing/calprintdayconfig_base.ui:163
-#: printing/calprintweekconfig_base.ui:147
-#: printing/calprintweekconfig_base.ui:163
+#: printing/calprintdayconfig_base.ui:150
+#: printing/calprintdayconfig_base.ui:166
+#: printing/calprintweekconfig_base.ui:150
+#: printing/calprintweekconfig_base.ui:166
 #, kde-format
 msgid ""
 "It is possible to print only those events which are inside a given time "
@@ -1501,15 +1501,15 @@ msgstr ""
 "включить все события</i>."
 
 #. i18n: ectx: property (text), widget (QLabel, mToTimeLabel)
-#: printing/calprintdayconfig_base.ui:150
-#: printing/calprintweekconfig_base.ui:150
+#: printing/calprintdayconfig_base.ui:153
+#: printing/calprintweekconfig_base.ui:153
 #, kde-format
 msgid "End ti&me:"
 msgstr "В&ремя окончания:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeAllEvents)
-#: printing/calprintdayconfig_base.ui:190
-#: printing/calprintweekconfig_base.ui:190
+#: printing/calprintdayconfig_base.ui:193
+#: printing/calprintweekconfig_base.ui:193
 #, kde-format
 msgid ""
 "Check this option to automatically determine the required time range, so all "
@@ -1519,22 +1519,22 @@ msgstr ""
 "включающего в себя все события."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeAllEvents)
-#: printing/calprintdayconfig_base.ui:193
-#: printing/calprintweekconfig_base.ui:193
+#: printing/calprintdayconfig_base.ui:196
+#: printing/calprintweekconfig_base.ui:196
 #, kde-format
 msgid "E&xtend time range to include all events"
 msgstr "&Увеличить период, чтобы включить все события"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mPrintType)
-#: printing/calprintdayconfig_base.ui:203
-#: printing/calprintweekconfig_base.ui:203
+#: printing/calprintdayconfig_base.ui:206
+#: printing/calprintweekconfig_base.ui:206
 #, kde-format
 msgid "Print Layout"
 msgstr "Шаблон печати"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeFilofax)
-#: printing/calprintdayconfig_base.ui:209
-#: printing/calprintweekconfig_base.ui:209
+#: printing/calprintdayconfig_base.ui:212
+#: printing/calprintweekconfig_base.ui:212
 #, kde-format
 msgid ""
 "The Filofax format prints the information for the days selected without a "
@@ -1543,27 +1543,27 @@ msgstr ""
 "Формат Filofax выводит информацию о выбранных днях без временной шкалы."
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeFilofax)
-#: printing/calprintdayconfig_base.ui:212
+#: printing/calprintdayconfig_base.ui:215
 #, kde-format
 msgid "Print date &range as Filofax format, all on one page"
 msgstr "Печать &диапазона дат в формате Filofax, все на одной странице"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeTimetable)
-#: printing/calprintdayconfig_base.ui:219
-#: printing/calprintweekconfig_base.ui:219
+#: printing/calprintdayconfig_base.ui:222
+#: printing/calprintweekconfig_base.ui:222
 #, kde-format
 msgid "The timetable print view has the times to the left of the page."
 msgstr ""
 "В распечатанном расписании время расположено на левой стороне страницы."
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeTimetable)
-#: printing/calprintdayconfig_base.ui:222
+#: printing/calprintdayconfig_base.ui:225
 #, kde-format
 msgid "Print as timeta&ble view, one page per day"
 msgstr "Печать в виде расписани&я, один день на одной странице"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeSingleTimetable)
-#: printing/calprintdayconfig_base.ui:229
+#: printing/calprintdayconfig_base.ui:232
 #, kde-format
 msgid ""
 "The timetable print view has the times to the left of the page. All days are "
@@ -1573,29 +1573,29 @@ msgstr ""
 "будут представлены в виде столбцов одного большого расписания."
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeSingleTimetable)
-#: printing/calprintdayconfig_base.ui:232
+#: printing/calprintdayconfig_base.ui:235
 #, kde-format
 msgid "Print as timetable view, all da&ys on a single page"
 msgstr "Печать в виде расписания, в&се дни на одной странице"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mSecurity)
-#: printing/calprintdayconfig_base.ui:242
-#: printing/calprintjournalconfig_base.ui:144
-#: printing/calprintmonthconfig_base.ui:118
-#: printing/calprinttodoconfig_base.ui:194
-#: printing/calprintweekconfig_base.ui:242
-#: printing/calprintyearconfig_base.ui:70
+#: printing/calprintdayconfig_base.ui:245
+#: printing/calprintjournalconfig_base.ui:147
+#: printing/calprintmonthconfig_base.ui:121
+#: printing/calprinttodoconfig_base.ui:197
+#: printing/calprintweekconfig_base.ui:245
+#: printing/calprintyearconfig_base.ui:73
 #, kde-format
 msgid "Security Exclusions"
 msgstr "Исключения безопасности"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mExcludeConfidential)
-#: printing/calprintdayconfig_base.ui:248
-#: printing/calprintjournalconfig_base.ui:150
-#: printing/calprintmonthconfig_base.ui:124
-#: printing/calprinttodoconfig_base.ui:200
-#: printing/calprintweekconfig_base.ui:248
-#: printing/calprintyearconfig_base.ui:76
+#: printing/calprintdayconfig_base.ui:251
+#: printing/calprintjournalconfig_base.ui:153
+#: printing/calprintmonthconfig_base.ui:127
+#: printing/calprinttodoconfig_base.ui:203
+#: printing/calprintweekconfig_base.ui:251
+#: printing/calprintyearconfig_base.ui:79
 #, kde-format
 msgid ""
 "Check this option to exclude items that have their Access level set to "
@@ -1605,23 +1605,23 @@ msgstr ""
 "уровень доступа «Конфиденциально»"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExcludeConfidential)
-#: printing/calprintdayconfig_base.ui:251
-#: printing/calprintjournalconfig_base.ui:153
-#: printing/calprintmonthconfig_base.ui:127
-#: printing/calprinttodoconfig_base.ui:203
-#: printing/calprintweekconfig_base.ui:251
-#: printing/calprintyearconfig_base.ui:79
+#: printing/calprintdayconfig_base.ui:254
+#: printing/calprintjournalconfig_base.ui:156
+#: printing/calprintmonthconfig_base.ui:130
+#: printing/calprinttodoconfig_base.ui:206
+#: printing/calprintweekconfig_base.ui:254
+#: printing/calprintyearconfig_base.ui:82
 #, kde-format
 msgid "Exclude c&onfidential"
 msgstr "Исключить &конфиденциальные"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mExcludePrivate)
-#: printing/calprintdayconfig_base.ui:258
-#: printing/calprintjournalconfig_base.ui:160
-#: printing/calprintmonthconfig_base.ui:134
-#: printing/calprinttodoconfig_base.ui:210
-#: printing/calprintweekconfig_base.ui:258
-#: printing/calprintyearconfig_base.ui:86
+#: printing/calprintdayconfig_base.ui:261
+#: printing/calprintjournalconfig_base.ui:163
+#: printing/calprintmonthconfig_base.ui:137
+#: printing/calprinttodoconfig_base.ui:213
+#: printing/calprintweekconfig_base.ui:261
+#: printing/calprintyearconfig_base.ui:89
 #, kde-format
 msgid ""
 "Check this option to exclude items that have their Access level set to "
@@ -1631,43 +1631,43 @@ msgstr ""
 "уровень доступа «Приватно»"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExcludePrivate)
-#: printing/calprintdayconfig_base.ui:261
-#: printing/calprintjournalconfig_base.ui:163
-#: printing/calprintmonthconfig_base.ui:137
-#: printing/calprinttodoconfig_base.ui:213
-#: printing/calprintweekconfig_base.ui:261
-#: printing/calprintyearconfig_base.ui:89
+#: printing/calprintdayconfig_base.ui:264
+#: printing/calprintjournalconfig_base.ui:166
+#: printing/calprintmonthconfig_base.ui:140
+#: printing/calprinttodoconfig_base.ui:216
+#: printing/calprintweekconfig_base.ui:264
+#: printing/calprintyearconfig_base.ui:92
 #, kde-format
 msgid "Exclude pri&vate"
 msgstr "Исключить &приватные"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mIncludeInfoGroup)
 #. i18n: ectx: property (title), widget (QGroupBox, includeInfoBox)
-#: printing/calprintdayconfig_base.ui:271
-#: printing/calprintincidenceconfig_base.ui:24
-#: printing/calprintmonthconfig_base.ui:147
-#: printing/calprinttodoconfig_base.ui:223
-#: printing/calprintweekconfig_base.ui:271
+#: printing/calprintdayconfig_base.ui:274
+#: printing/calprintincidenceconfig_base.ui:27
+#: printing/calprintmonthconfig_base.ui:150
+#: printing/calprinttodoconfig_base.ui:226
+#: printing/calprintweekconfig_base.ui:274
 #, kde-format
 msgid "Include Information"
 msgstr "Дополнительные сведения"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeDescription)
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mDescription)
-#: printing/calprintdayconfig_base.ui:277
-#: printing/calprintmonthconfig_base.ui:153
-#: printing/calprinttodoconfig_base.ui:232
-#: printing/calprintweekconfig_base.ui:277
+#: printing/calprintdayconfig_base.ui:280
+#: printing/calprintmonthconfig_base.ui:156
+#: printing/calprinttodoconfig_base.ui:235
+#: printing/calprintweekconfig_base.ui:280
 #, kde-format
 msgid "Print item descriptions"
 msgstr "Печать описаний"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mIncludeDescription)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mDescription)
-#: printing/calprintdayconfig_base.ui:280
-#: printing/calprintmonthconfig_base.ui:156
-#: printing/calprinttodoconfig_base.ui:235
-#: printing/calprintweekconfig_base.ui:280
+#: printing/calprintdayconfig_base.ui:283
+#: printing/calprintmonthconfig_base.ui:159
+#: printing/calprinttodoconfig_base.ui:238
+#: printing/calprintweekconfig_base.ui:283
 #, kde-format
 msgid "Check this option if you want to see the item descriptions printed."
 msgstr ""
@@ -1676,30 +1676,30 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeDescription)
 #. i18n: ectx: property (text), widget (QCheckBox, mDescription)
-#: printing/calprintdayconfig_base.ui:283
-#: printing/calprintmonthconfig_base.ui:159
-#: printing/calprinttodoconfig_base.ui:238
-#: printing/calprintweekconfig_base.ui:283
+#: printing/calprintdayconfig_base.ui:286
+#: printing/calprintmonthconfig_base.ui:162
+#: printing/calprinttodoconfig_base.ui:241
+#: printing/calprintweekconfig_base.ui:286
 #, kde-format
 msgid "&Descriptions"
 msgstr "&Описания"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeCategories)
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mCategories)
-#: printing/calprintdayconfig_base.ui:290
-#: printing/calprintmonthconfig_base.ui:166
-#: printing/calprinttodoconfig_base.ui:245
-#: printing/calprintweekconfig_base.ui:290
+#: printing/calprintdayconfig_base.ui:293
+#: printing/calprintmonthconfig_base.ui:169
+#: printing/calprinttodoconfig_base.ui:248
+#: printing/calprintweekconfig_base.ui:293
 #, kde-format
 msgid "Print item tags"
 msgstr "Печать списка меток"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mIncludeCategories)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mCategories)
-#: printing/calprintdayconfig_base.ui:293
-#: printing/calprintmonthconfig_base.ui:169
-#: printing/calprinttodoconfig_base.ui:248
-#: printing/calprintweekconfig_base.ui:293
+#: printing/calprintdayconfig_base.ui:296
+#: printing/calprintmonthconfig_base.ui:172
+#: printing/calprinttodoconfig_base.ui:251
+#: printing/calprintweekconfig_base.ui:296
 #, kde-format
 msgid "Check this option if you want to see the item tags printed."
 msgstr ""
@@ -1707,10 +1707,10 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeCategories)
 #. i18n: ectx: property (text), widget (QCheckBox, mCategories)
-#: printing/calprintdayconfig_base.ui:296
-#: printing/calprintmonthconfig_base.ui:172
-#: printing/calprinttodoconfig_base.ui:251
-#: printing/calprintweekconfig_base.ui:296
+#: printing/calprintdayconfig_base.ui:299
+#: printing/calprintmonthconfig_base.ui:175
+#: printing/calprinttodoconfig_base.ui:254
+#: printing/calprintweekconfig_base.ui:299
 #, kde-format
 msgid "Ta&gs"
 msgstr "&Метки"
@@ -1718,17 +1718,17 @@ msgstr "&Метки"
 # BUGME: contradicts with "Check this option if you want to have to-dos on the print, placed by their
 # due date." --aspotashev
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeTodos)
-#: printing/calprintdayconfig_base.ui:306
-#: printing/calprintmonthconfig_base.ui:182
-#: printing/calprintweekconfig_base.ui:306
+#: printing/calprintdayconfig_base.ui:309
+#: printing/calprintmonthconfig_base.ui:185
+#: printing/calprintweekconfig_base.ui:309
 #, kde-format
 msgid "Print to-dos due within the specified date range"
 msgstr "Печатать задачи, завершающиеся в указанный временной диапазон"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mIncludeTodos)
-#: printing/calprintdayconfig_base.ui:309
-#: printing/calprintmonthconfig_base.ui:185
-#: printing/calprintweekconfig_base.ui:309
+#: printing/calprintdayconfig_base.ui:312
+#: printing/calprintmonthconfig_base.ui:188
+#: printing/calprintweekconfig_base.ui:312
 #, kde-format
 msgid ""
 "You should check this option if you want to print to-dos which are due on "
@@ -1738,51 +1738,51 @@ msgstr ""
 "приходится на одну из дат указанного диапазона."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeTodos)
-#: printing/calprintdayconfig_base.ui:312
-#: printing/calprintmonthconfig_base.ui:188
-#: printing/calprintweekconfig_base.ui:312
+#: printing/calprintdayconfig_base.ui:315
+#: printing/calprintmonthconfig_base.ui:191
+#: printing/calprintweekconfig_base.ui:315
 #, kde-format
 msgid "Include to-&dos that are due on the printed day(s)"
 msgstr "Включать з&адачи со сроком в печатаемые дни"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mExcludeTime)
-#: printing/calprintdayconfig_base.ui:319
-#: printing/calprintweekconfig_base.ui:319
+#: printing/calprintdayconfig_base.ui:322
+#: printing/calprintweekconfig_base.ui:322
 #, kde-format
 msgid "Check this option to exclude the time in description box"
 msgstr "Исключить время в поле описания"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExcludeTime)
-#: printing/calprintdayconfig_base.ui:322
-#: printing/calprintweekconfig_base.ui:322
+#: printing/calprintdayconfig_base.ui:325
+#: printing/calprintweekconfig_base.ui:325
 #, kde-format
 msgid "Exclude t&ime from timetable detail display items"
 msgstr "Искл&ючить время из подробных элементов расписания"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mGeneralGroup)
-#: printing/calprintdayconfig_base.ui:332
-#: printing/calprintincidenceconfig_base.ui:88
-#: printing/calprintjournalconfig_base.ui:173
-#: printing/calprintmonthconfig_base.ui:224
-#: printing/calprinttodoconfig_base.ui:391
-#: printing/calprintweekconfig_base.ui:332
+#: printing/calprintdayconfig_base.ui:335
+#: printing/calprintincidenceconfig_base.ui:91
+#: printing/calprintjournalconfig_base.ui:176
+#: printing/calprintmonthconfig_base.ui:227
+#: printing/calprinttodoconfig_base.ui:394
+#: printing/calprintweekconfig_base.ui:335
 #, kde-format
 msgctxt "@title general print settings"
 msgid "General"
 msgstr "Общие"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mSingleLineLimit)
-#: printing/calprintdayconfig_base.ui:338
-#: printing/calprintmonthconfig_base.ui:243
-#: printing/calprintweekconfig_base.ui:338
+#: printing/calprintdayconfig_base.ui:341
+#: printing/calprintmonthconfig_base.ui:246
+#: printing/calprintweekconfig_base.ui:341
 #, kde-format
 msgid "Print items on one line"
 msgstr "Печать элементов в одну строку"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mSingleLineLimit)
-#: printing/calprintdayconfig_base.ui:341
-#: printing/calprintmonthconfig_base.ui:246
-#: printing/calprintweekconfig_base.ui:341
+#: printing/calprintdayconfig_base.ui:344
+#: printing/calprintmonthconfig_base.ui:249
+#: printing/calprintweekconfig_base.ui:344
 #, kde-format
 msgid ""
 "Check this option to limit events to a single line, truncating as necessary "
@@ -1792,44 +1792,44 @@ msgstr ""
 "пространства."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mSingleLineLimit)
-#: printing/calprintdayconfig_base.ui:344
-#: printing/calprintmonthconfig_base.ui:249
-#: printing/calprintweekconfig_base.ui:344
+#: printing/calprintdayconfig_base.ui:347
+#: printing/calprintmonthconfig_base.ui:252
+#: printing/calprintweekconfig_base.ui:347
 #, kde-format
 msgid "Limit events in each day to a &single line"
 msgstr "Ограничивать события каждого дня одной &строкой"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowNoteLines)
-#: printing/calprintdayconfig_base.ui:351
-#: printing/calprintincidenceconfig_base.ui:94
-#: printing/calprintmonthconfig_base.ui:256
-#: printing/calprintweekconfig_base.ui:351
+#: printing/calprintdayconfig_base.ui:354
+#: printing/calprintincidenceconfig_base.ui:97
+#: printing/calprintmonthconfig_base.ui:259
+#: printing/calprintweekconfig_base.ui:354
 #, kde-format
 msgid "Check this option to draw note lines in empty areas."
 msgstr ""
 "Включите этот параметр, чтобы в пустых областях печатались линии для записей."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowNoteLines)
-#: printing/calprintdayconfig_base.ui:354
-#: printing/calprintweekconfig_base.ui:354
+#: printing/calprintdayconfig_base.ui:357
+#: printing/calprintweekconfig_base.ui:357
 #, kde-format
 msgid "Show note &lines in Filofax layout"
 msgstr "Показывать &линии записи в шаблоне Filofax"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mColors)
-#: printing/calprintdayconfig_base.ui:361
-#: printing/calprintincidenceconfig_base.ui:107
-#: printing/calprintmonthconfig_base.ui:266
-#: printing/calprintweekconfig_base.ui:361
+#: printing/calprintdayconfig_base.ui:364
+#: printing/calprintincidenceconfig_base.ui:110
+#: printing/calprintmonthconfig_base.ui:269
+#: printing/calprintweekconfig_base.ui:364
 #, kde-format
 msgid "Print in color"
 msgstr "Печать в цвете"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mColors)
-#: printing/calprintdayconfig_base.ui:364
-#: printing/calprintincidenceconfig_base.ui:110
-#: printing/calprintmonthconfig_base.ui:269
-#: printing/calprintweekconfig_base.ui:364
+#: printing/calprintdayconfig_base.ui:367
+#: printing/calprintincidenceconfig_base.ui:113
+#: printing/calprintmonthconfig_base.ui:272
+#: printing/calprintweekconfig_base.ui:367
 #, kde-format
 msgid ""
 "If you want to use colors to distinguish certain tags in the printed output, "
@@ -1837,27 +1837,15 @@ msgid ""
 msgstr "Установите этот флажок, чтобы раскрашивать метки цветами при печати."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mColors)
-#: printing/calprintdayconfig_base.ui:367
-#: printing/calprintincidenceconfig_base.ui:113
-#: printing/calprintmonthconfig_base.ui:272
-#: printing/calprintweekconfig_base.ui:367
+#: printing/calprintdayconfig_base.ui:370
+#: printing/calprintincidenceconfig_base.ui:116
+#: printing/calprintmonthconfig_base.ui:275
+#: printing/calprintweekconfig_base.ui:370
 #, kde-format
 msgid "&Use colors"
 msgstr "&Использовать цвета"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mPrintFooter)
-#: printing/calprintdayconfig_base.ui:374
-#: printing/calprintincidenceconfig_base.ui:120
-#: printing/calprintjournalconfig_base.ui:179
-#: printing/calprintmonthconfig_base.ui:279
-#: printing/calprinttodoconfig_base.ui:417
-#: printing/calprintweekconfig_base.ui:374
-#: printing/calprintyearconfig_base.ui:178
-#, kde-format
-msgid "Print a datetime footer on each page"
-msgstr "Печатать нижний колонтитул с датой и временем на каждой странице"
-
-#. i18n: ectx: property (whatsThis), widget (QCheckBox, mPrintFooter)
 #: printing/calprintdayconfig_base.ui:377
 #: printing/calprintincidenceconfig_base.ui:123
 #: printing/calprintjournalconfig_base.ui:182
@@ -1865,6 +1853,18 @@ msgstr "Печатать нижний колонтитул с датой и вр
 #: printing/calprinttodoconfig_base.ui:420
 #: printing/calprintweekconfig_base.ui:377
 #: printing/calprintyearconfig_base.ui:181
+#, kde-format
+msgid "Print a datetime footer on each page"
+msgstr "Печатать нижний колонтитул с датой и временем на каждой странице"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, mPrintFooter)
+#: printing/calprintdayconfig_base.ui:380
+#: printing/calprintincidenceconfig_base.ui:126
+#: printing/calprintjournalconfig_base.ui:185
+#: printing/calprintmonthconfig_base.ui:285
+#: printing/calprinttodoconfig_base.ui:423
+#: printing/calprintweekconfig_base.ui:380
+#: printing/calprintyearconfig_base.ui:184
 #, kde-format
 msgid ""
 "Check this box if you want to print a small footer on each page that "
@@ -1874,13 +1874,13 @@ msgstr ""
 "самом низу каждой страницы."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mPrintFooter)
-#: printing/calprintdayconfig_base.ui:380
-#: printing/calprintincidenceconfig_base.ui:126
-#: printing/calprintjournalconfig_base.ui:185
-#: printing/calprintmonthconfig_base.ui:285
-#: printing/calprinttodoconfig_base.ui:423
-#: printing/calprintweekconfig_base.ui:380
-#: printing/calprintyearconfig_base.ui:184
+#: printing/calprintdayconfig_base.ui:383
+#: printing/calprintincidenceconfig_base.ui:129
+#: printing/calprintjournalconfig_base.ui:188
+#: printing/calprintmonthconfig_base.ui:288
+#: printing/calprinttodoconfig_base.ui:426
+#: printing/calprintweekconfig_base.ui:383
+#: printing/calprintyearconfig_base.ui:187
 #, kde-format
 msgid "Print &Footer"
 msgstr "Печать нижнего &колонтитула"
@@ -2468,13 +2468,13 @@ msgstr ""
 "weight:600;\">Настройка печати событий</span></p></body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowDetails)
-#: printing/calprintincidenceconfig_base.ui:33
+#: printing/calprintincidenceconfig_base.ui:36
 #, kde-format
 msgid "Print incidence details"
 msgstr "Печать сведений о событиях или задачах"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowDetails)
-#: printing/calprintincidenceconfig_base.ui:36
+#: printing/calprintincidenceconfig_base.ui:39
 #, kde-format
 msgid ""
 "Check this box if you want to print more details for the incidence, "
@@ -2484,19 +2484,19 @@ msgstr ""
 "приватность."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowDetails)
-#: printing/calprintincidenceconfig_base.ui:39
+#: printing/calprintincidenceconfig_base.ui:42
 #, kde-format
 msgid "Detai&ls (visiblility, secrecy, etc.)"
 msgstr "&Сведения (видимость, приватность и т.п.)"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowAttendees)
-#: printing/calprintincidenceconfig_base.ui:46
+#: printing/calprintincidenceconfig_base.ui:49
 #, kde-format
 msgid "Print the attendees"
 msgstr "Печать участников"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowAttendees)
-#: printing/calprintincidenceconfig_base.ui:49
+#: printing/calprintincidenceconfig_base.ui:52
 #, kde-format
 msgid ""
 "Check this box if you want the attendees list included on the print-out."
@@ -2505,21 +2505,21 @@ msgstr ""
 "события или задачи."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowAttendees)
-#: printing/calprintincidenceconfig_base.ui:52
+#: printing/calprintincidenceconfig_base.ui:55
 #, kde-format
 msgid "&Attendees"
 msgstr "&Участники"
 
 # BUGME: this should also tell about subtodos in the case when we are about to print a todo --aspotashev
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowSubitemsNotes)
-#: printing/calprintincidenceconfig_base.ui:59
+#: printing/calprintincidenceconfig_base.ui:62
 #, kde-format
 msgid "Print the notes"
 msgstr "Печать примечаний или вложенных задач"
 
 # BUGME: this should also tell about subtodos in the case when we are about to print a todo --aspotashev
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowSubitemsNotes)
-#: printing/calprintincidenceconfig_base.ui:62
+#: printing/calprintincidenceconfig_base.ui:65
 #, kde-format
 msgid ""
 "Check this box if you want the incidence notes included on the print-out."
@@ -2528,19 +2528,19 @@ msgstr ""
 "(для событий) или список подзадач (для задач)."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowSubitemsNotes)
-#: printing/calprintincidenceconfig_base.ui:65
+#: printing/calprintincidenceconfig_base.ui:68
 #, kde-format
 msgid "&Notes, subitems"
 msgstr "&Примечания и вложенные задачи"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowAttachments)
-#: printing/calprintincidenceconfig_base.ui:72
+#: printing/calprintincidenceconfig_base.ui:75
 #, kde-format
 msgid "Print the attachments"
 msgstr "Печатать вложения"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowAttachments)
-#: printing/calprintincidenceconfig_base.ui:75
+#: printing/calprintincidenceconfig_base.ui:78
 #, kde-format
 msgid ""
 "Check this box if you want the attachment information included on the print-"
@@ -2549,13 +2549,13 @@ msgstr ""
 "Печать информации о вложениях. Непосредственно вложения распечатаны не будут."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowAttachments)
-#: printing/calprintincidenceconfig_base.ui:78
+#: printing/calprintincidenceconfig_base.ui:81
 #, kde-format
 msgid "Attach&ments"
 msgstr "&Вложения"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowNoteLines)
-#: printing/calprintincidenceconfig_base.ui:97
+#: printing/calprintincidenceconfig_base.ui:100
 #, kde-format
 msgid ""
 "Check this box if you want to draw note lines in the empty area of the "
@@ -2565,8 +2565,8 @@ msgstr ""
 "сделать заметки от руки к распечатанным событиям и задачам."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowNoteLines)
-#: printing/calprintincidenceconfig_base.ui:100
-#: printing/calprintmonthconfig_base.ui:259
+#: printing/calprintincidenceconfig_base.ui:103
+#: printing/calprintmonthconfig_base.ui:262
 #, kde-format
 msgid "Show note &lines"
 msgstr "Показывать &линии для записей"
@@ -2594,13 +2594,13 @@ msgstr ""
 "weight:600;\">Настройка печати дневника</span></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mAllJournals)
-#: printing/calprintjournalconfig_base.ui:30
+#: printing/calprintjournalconfig_base.ui:33
 #, kde-format
 msgid "&All journal entries"
 msgstr "Все записи &дневника"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mRangeJournals)
-#: printing/calprintjournalconfig_base.ui:43
+#: printing/calprintjournalconfig_base.ui:46
 #, kde-format
 msgid "Date &range:"
 msgstr "За п&ериод времени:"
@@ -2629,8 +2629,8 @@ msgstr ""
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mFromDateLabel)
 #. i18n: ectx: property (whatsThis), widget (QComboBox, mFromMonth)
-#: printing/calprintmonthconfig_base.ui:30
-#: printing/calprintmonthconfig_base.ui:46
+#: printing/calprintmonthconfig_base.ui:33
+#: printing/calprintmonthconfig_base.ui:49
 #, kde-format
 msgid ""
 "When you want to print more months at once, you can define a month range. "
@@ -2642,25 +2642,25 @@ msgstr ""
 "указания последнего месяца периода."
 
 #. i18n: ectx: property (text), widget (QLabel, mFromDateLabel)
-#: printing/calprintmonthconfig_base.ui:33
+#: printing/calprintmonthconfig_base.ui:36
 #, kde-format
 msgid "Sta&rt month:"
 msgstr "М&есяц начала:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, mFromMonth)
-#: printing/calprintmonthconfig_base.ui:43
+#: printing/calprintmonthconfig_base.ui:46
 #, kde-format
 msgid "Starting month for printing"
 msgstr "Месяц начала"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, mFromYear)
-#: printing/calprintmonthconfig_base.ui:53
+#: printing/calprintmonthconfig_base.ui:56
 #, kde-format
 msgid "Starting year for printing"
 msgstr "Год начала"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, mFromYear)
-#: printing/calprintmonthconfig_base.ui:56
+#: printing/calprintmonthconfig_base.ui:59
 #, kde-format
 msgid ""
 "When you want to print more years at once, you can define a year range. This "
@@ -2673,8 +2673,8 @@ msgstr ""
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mToDateLabel)
 #. i18n: ectx: property (whatsThis), widget (QComboBox, mToMonth)
-#: printing/calprintmonthconfig_base.ui:69
-#: printing/calprintmonthconfig_base.ui:85
+#: printing/calprintmonthconfig_base.ui:72
+#: printing/calprintmonthconfig_base.ui:88
 #, kde-format
 msgid ""
 "When you want to print more months at once, you can define a month range. "
@@ -2686,25 +2686,25 @@ msgstr ""
 "указания первого месяца периода."
 
 #. i18n: ectx: property (text), widget (QLabel, mToDateLabel)
-#: printing/calprintmonthconfig_base.ui:72
+#: printing/calprintmonthconfig_base.ui:75
 #, kde-format
 msgid "&End month:"
 msgstr "Месяц о&кончания:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, mToMonth)
-#: printing/calprintmonthconfig_base.ui:82
+#: printing/calprintmonthconfig_base.ui:85
 #, kde-format
 msgid "Ending month for the print"
 msgstr "Месяц окончания"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, mToYear)
-#: printing/calprintmonthconfig_base.ui:92
+#: printing/calprintmonthconfig_base.ui:95
 #, kde-format
 msgid "Ending year for the print"
 msgstr "Год окончания"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, mToYear)
-#: printing/calprintmonthconfig_base.ui:95
+#: printing/calprintmonthconfig_base.ui:98
 #, kde-format
 msgid ""
 "When you want to print more years at once, you can define a year range. This "
@@ -2716,13 +2716,13 @@ msgstr ""
 "первого года периода."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mRecurDaily)
-#: printing/calprintmonthconfig_base.ui:195
+#: printing/calprintmonthconfig_base.ui:198
 #, kde-format
 msgid "Print daily recurring items"
 msgstr "Печатать ежедневные события и задачи"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mRecurDaily)
-#: printing/calprintmonthconfig_base.ui:198
+#: printing/calprintmonthconfig_base.ui:201
 #, kde-format
 msgid ""
 "With this option it is possible to leave out the daily recurring to-dos and "
@@ -2733,19 +2733,19 @@ msgstr ""
 "и задачи. Они занимают много места и без нужды усложняют просмотр месяца."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mRecurDaily)
-#: printing/calprintmonthconfig_base.ui:201
+#: printing/calprintmonthconfig_base.ui:204
 #, kde-format
 msgid "Include daily re&curring to-dos and events"
 msgstr "Включить е&жедневные события и задачи"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mRecurWeekly)
-#: printing/calprintmonthconfig_base.ui:208
+#: printing/calprintmonthconfig_base.ui:211
 #, kde-format
 msgid "Print weekly recurring items"
 msgstr "Печатать еженедельные события и задачи"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mRecurWeekly)
-#: printing/calprintmonthconfig_base.ui:211
+#: printing/calprintmonthconfig_base.ui:214
 #, kde-format
 msgid ""
 "Similar to \"Print daily recurring to-dos and events\". Weekly to-dos and "
@@ -2755,25 +2755,25 @@ msgstr ""
 "выбранного месяца еженедельные события и задачи будут пропущены."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mRecurWeekly)
-#: printing/calprintmonthconfig_base.ui:214
+#: printing/calprintmonthconfig_base.ui:217
 #, kde-format
 msgid "Include weekl&y recurring to-dos and events"
 msgstr "Включить еженедел&ьные события и задачи"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mWeekNumbers)
-#: printing/calprintmonthconfig_base.ui:230
+#: printing/calprintmonthconfig_base.ui:233
 #, kde-format
 msgid "Print week numbers"
 msgstr "Печатать номера недель"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mWeekNumbers)
-#: printing/calprintmonthconfig_base.ui:233
+#: printing/calprintmonthconfig_base.ui:236
 #, kde-format
 msgid "Enable this to print week numbers at the left of each row."
 msgstr "Показывать номера недель слева от каждой строки."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mWeekNumbers)
-#: printing/calprintmonthconfig_base.ui:236
+#: printing/calprintmonthconfig_base.ui:239
 #, kde-format
 msgid "Print week &numbers"
 msgstr "Печатать номера н&едель"
@@ -2872,65 +2872,65 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mTitleLabel)
 #. i18n: ectx: property (toolTip), widget (QLineEdit, mTitle)
-#: printing/calprinttodoconfig_base.ui:26
-#: printing/calprinttodoconfig_base.ui:42
+#: printing/calprinttodoconfig_base.ui:29
+#: printing/calprinttodoconfig_base.ui:45
 #, kde-format
 msgid "Name for this to-do list"
 msgstr "Имя списка задач"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mTitleLabel)
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, mTitle)
-#: printing/calprinttodoconfig_base.ui:29
-#: printing/calprinttodoconfig_base.ui:45
+#: printing/calprinttodoconfig_base.ui:32
+#: printing/calprinttodoconfig_base.ui:48
 #, kde-format
 msgid ""
 "Enter a name for this to-do list that will be put at the top of the print-out"
 msgstr "Имя списка задач, которое будет напечатано вверху"
 
 #. i18n: ectx: property (text), widget (QLabel, mTitleLabel)
-#: printing/calprinttodoconfig_base.ui:32
+#: printing/calprinttodoconfig_base.ui:35
 #, kde-format
 msgid "&Title:"
 msgstr "Заго&ловок:"
 
 #. i18n: ectx: property (text), widget (QLineEdit, mTitle)
-#: printing/calprinttodoconfig_base.ui:48
+#: printing/calprinttodoconfig_base.ui:51
 #, kde-format
 msgid "To-do List"
 msgstr "Список задач"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mPrintType)
-#: printing/calprinttodoconfig_base.ui:57
+#: printing/calprinttodoconfig_base.ui:60
 #, kde-format
 msgid "To-dos to Print"
 msgstr "Печатать задачи"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintAll)
-#: printing/calprinttodoconfig_base.ui:63
+#: printing/calprinttodoconfig_base.ui:66
 #, kde-format
 msgid "Print &all to-dos"
 msgstr "&Все задачи"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintUnfinished)
-#: printing/calprinttodoconfig_base.ui:73
+#: printing/calprinttodoconfig_base.ui:76
 #, kde-format
 msgid "Print &uncompleted to-dos only"
 msgstr "Печатать только &незавершённые задачи"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintDueRange)
-#: printing/calprinttodoconfig_base.ui:80
+#: printing/calprinttodoconfig_base.ui:83
 #, kde-format
 msgid "Print only to-dos due in the &range:"
 msgstr "П&ериод:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mPriority)
-#: printing/calprinttodoconfig_base.ui:258
+#: printing/calprinttodoconfig_base.ui:261
 #, kde-format
 msgid "Print item priorities"
 msgstr "Печатать приоритеты"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mPriority)
-#: printing/calprinttodoconfig_base.ui:261
+#: printing/calprinttodoconfig_base.ui:264
 #, kde-format
 msgid "Check this option if you want to see the item priorities printed."
 msgstr ""
@@ -2938,19 +2938,19 @@ msgstr ""
 "задач."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mPriority)
-#: printing/calprinttodoconfig_base.ui:264
+#: printing/calprinttodoconfig_base.ui:267
 #, kde-format
 msgid "&Priority"
 msgstr "&Приоритет"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mStartDate)
-#: printing/calprinttodoconfig_base.ui:274
+#: printing/calprinttodoconfig_base.ui:277
 #, kde-format
 msgid "Print item start dates"
 msgstr "Печатать даты начала"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mStartDate)
-#: printing/calprinttodoconfig_base.ui:277
+#: printing/calprinttodoconfig_base.ui:280
 #, kde-format
 msgid ""
 "Check this option if you want to see the item start dates (when work can "
@@ -2960,19 +2960,19 @@ msgstr ""
 "задач."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mStartDate)
-#: printing/calprinttodoconfig_base.ui:280
+#: printing/calprinttodoconfig_base.ui:283
 #, kde-format
 msgid "&Start date"
 msgstr "&Дата начала"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mDueDate)
-#: printing/calprinttodoconfig_base.ui:287
+#: printing/calprinttodoconfig_base.ui:290
 #, kde-format
 msgid "Print item due dates"
 msgstr "Печать даты завершения"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mDueDate)
-#: printing/calprinttodoconfig_base.ui:290
+#: printing/calprinttodoconfig_base.ui:293
 #, kde-format
 msgid "Check this option if you want to see the item due dates printed."
 msgstr ""
@@ -2980,19 +2980,19 @@ msgstr ""
 "событий и задач."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mDueDate)
-#: printing/calprinttodoconfig_base.ui:293
+#: printing/calprinttodoconfig_base.ui:296
 #, kde-format
 msgid "Du&e date"
 msgstr "Дата за&вершения"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mPercentComplete)
-#: printing/calprinttodoconfig_base.ui:303
+#: printing/calprinttodoconfig_base.ui:306
 #, kde-format
 msgid "Print item completion percentage"
 msgstr "Печатать сведения о состоянии завершения"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mPercentComplete)
-#: printing/calprinttodoconfig_base.ui:306
+#: printing/calprinttodoconfig_base.ui:309
 #, kde-format
 msgid ""
 "Check this option if you want to see the item completion percentage printed "
@@ -3002,37 +3002,37 @@ msgstr ""
 "завершения в виде значения в % и шкалы."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mPercentComplete)
-#: printing/calprinttodoconfig_base.ui:309
+#: printing/calprinttodoconfig_base.ui:312
 #, kde-format
 msgid "Percentage co&mpleted"
 msgstr "Процент &готовности"
 
 #. i18n: ectx: property (title), widget (QGroupBox, sortingOptionsBox)
-#: printing/calprinttodoconfig_base.ui:328
+#: printing/calprinttodoconfig_base.ui:331
 #, kde-format
 msgid "Sorting Options"
 msgstr "Сортировка"
 
 #. i18n: ectx: property (text), widget (QLabel, sortFieldLabel)
-#: printing/calprinttodoconfig_base.ui:339
+#: printing/calprinttodoconfig_base.ui:342
 #, kde-format
 msgid "Sort field:"
 msgstr "Сортировать по полю:"
 
 #. i18n: ectx: property (text), widget (QLabel, sortDirectionLabel)
-#: printing/calprinttodoconfig_base.ui:366
+#: printing/calprinttodoconfig_base.ui:369
 #, kde-format
 msgid "Sort direction:"
 msgstr "Порядок сортировки:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mConnectSubTodos)
-#: printing/calprinttodoconfig_base.ui:397
+#: printing/calprinttodoconfig_base.ui:400
 #, kde-format
 msgid "Co&nnect sub-to-dos with its parent"
 msgstr "&Показывать соединительные линии между подзадачами"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mStrikeOutCompleted)
-#: printing/calprinttodoconfig_base.ui:407
+#: printing/calprinttodoconfig_base.ui:410
 #, kde-format
 msgid "Stri&ke out completed to-do summaries"
 msgstr "За&черкивать заголовки завершённых задач"
@@ -3060,19 +3060,19 @@ msgstr ""
 "weight:600;\">Параметры печати недели:</span></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeFilofax)
-#: printing/calprintweekconfig_base.ui:212
+#: printing/calprintweekconfig_base.ui:215
 #, kde-format
 msgid "Print date &range as Filofax format, one week per page"
 msgstr "Печать &диапазона дат в формате Filofax, по одной неделе на страницу"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeTimetable)
-#: printing/calprintweekconfig_base.ui:222
+#: printing/calprintweekconfig_base.ui:225
 #, kde-format
 msgid "Print as timeta&ble view, one week per page"
 msgstr "Печать в виде расписани&я, по одной неделе на страницу"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeSplitWeek)
-#: printing/calprintweekconfig_base.ui:229
+#: printing/calprintweekconfig_base.ui:232
 #, kde-format
 msgid ""
 "The split week view has the times to the left of the page, with two pages "
@@ -3082,7 +3082,7 @@ msgstr ""
 "страницы, две страницы на неделю."
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeSplitWeek)
-#: printing/calprintweekconfig_base.ui:232
+#: printing/calprintweekconfig_base.ui:235
 #, kde-format
 msgid "Print as split wee&k view"
 msgstr "Печать по &неделям"
@@ -3098,53 +3098,53 @@ msgstr ""
 "\">Настройка печати года</span></p></body></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mDateRangeGroup)
-#: printing/calprintyearconfig_base.ui:21
+#: printing/calprintyearconfig_base.ui:24
 #, kde-format
 msgid "Date Range"
 msgstr "Диапазон дат"
 
 #. i18n: ectx: property (text), widget (QLabel, mYearLabel)
-#: printing/calprintyearconfig_base.ui:32
+#: printing/calprintyearconfig_base.ui:35
 #, kde-format
 msgid "&Year:"
 msgstr "&Год:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mGeneralGroup)
-#: printing/calprintyearconfig_base.ui:99
+#: printing/calprintyearconfig_base.ui:102
 #, kde-format
 msgid "General"
 msgstr "Общие"
 
 #. i18n: ectx: property (text), widget (QLabel, mPagesLabel)
-#: printing/calprintyearconfig_base.ui:105
+#: printing/calprintyearconfig_base.ui:108
 #, kde-format
 msgid "Num&ber of pages:"
 msgstr "Количество &страниц:"
 
 #. i18n: ectx: property (text), widget (QLabel, mSubDaysLabel)
-#: printing/calprintyearconfig_base.ui:121
+#: printing/calprintyearconfig_base.ui:124
 #, kde-format
 msgid "Show &sub-day events as:"
 msgstr "Показывать &события короче дня как:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, mSubDays)
 #. i18n: ectx: property (text), item, widget (QComboBox, mHolidays)
-#: printing/calprintyearconfig_base.ui:138
-#: printing/calprintyearconfig_base.ui:165
+#: printing/calprintyearconfig_base.ui:141
+#: printing/calprintyearconfig_base.ui:168
 #, kde-format
 msgid "Text"
 msgstr "Текст"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, mSubDays)
 #. i18n: ectx: property (text), item, widget (QComboBox, mHolidays)
-#: printing/calprintyearconfig_base.ui:143
-#: printing/calprintyearconfig_base.ui:170
+#: printing/calprintyearconfig_base.ui:146
+#: printing/calprintyearconfig_base.ui:173
 #, kde-format
 msgid "Time Boxes"
 msgstr "Блоки времени"
 
 #. i18n: ectx: property (text), widget (QLabel, mHolidaysLabel)
-#: printing/calprintyearconfig_base.ui:151
+#: printing/calprintyearconfig_base.ui:154
 #, kde-format
 msgid "Show &holidays as:"
 msgstr "Показывать &праздники как:"
