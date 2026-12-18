@@ -4,13 +4,14 @@
 # Nauris <mreloads@yahoo.co.uk>, 2009.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2010.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-11-22 13:31+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -62,14 +63,14 @@ msgid ""
 msgstr ""
 "Lai pievienotu arhīvu kalendāram, izmantojiet kalendāra sapludināšanas "
 "funkciju. Varat aplūkot arhīvu, to atverot tādā veidā, kā atverat jebkuru "
-"citu kalendāru. Arhīvs netiek saglabāts nekādā īpašā formātā bet kā "
+"citu kalendāru. Arhīvs netiek saglabāts nekādā īpašā formātā, bet kā "
 "„vCalendar“."
 
 #: archivedialog.cpp:82
 #, kde-format
 msgctxt "@option:radio"
 msgid "Archive now items older than:"
-msgstr "Arhivēt ierakstus, kas ir vecāki par:"
+msgstr "Arhivēt tagad vienumus, kas ir vecāki par:"
 
 #: archivedialog.cpp:83
 #, kde-format
@@ -93,7 +94,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the one time archiving cut-off date"
-msgstr "Iestatīt vienreizējas arhivēšanas ieslēgšanas datumu"
+msgstr "Iestatīt vienreizējās arhivēšanas robežas datumu"
 
 #: archivedialog.cpp:95
 #, kde-format
@@ -103,22 +104,22 @@ msgid ""
 "will be saved and deleted, the newer (and events exactly on that date) will "
 "be kept."
 msgstr ""
-"Datums, pirms kura esošie ieraksti ir jāarhivē. Visi notikumi un uzdevumi, "
-"kas ir vecāki par šo, tiks saglabāti un izdzēsti. Jaunāki (un norādītajā "
-"datumā esošie) tiks paturēti."
+"Datums, pirms kura esošie vienumi ir jāarhivē. Visi notikumi un uzdevumi, "
+"kas ir vecāki par šo, tiks saglabāti un izdzēsti. Jaunākie (un notikumi "
+"tieši šajā datumā) tiks paturēti."
 
 #: archivedialog.cpp:107
 #, kde-format
 msgctxt "@option:radio"
 msgid "Automaticall&y archive items older than:"
-msgstr "Automātisk&i arhivēt ierakstus, kas vecāki par:"
+msgstr "Automātisk&i arhivēt vienumus, kas vecāki par:"
 
 #: archivedialog.cpp:108
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable automatic archiving or purging of older items"
 msgstr ""
-"Ieslēgt automātiski arhivēšanu vai veco vienumu neatgriezenisku dzēšanu"
+"Ieslēgt automātisku arhivēšanu vai veco vienumu neatgriezenisku dzēšanu"
 
 #: archivedialog.cpp:110
 #, kde-format
@@ -136,7 +137,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the archival age in days, weeks or months"
-msgstr "Norādiet arhivācijas vecumu dienās, nedēļās vai mēnešos"
+msgstr "Norādiet arhivēšanas vecumu dienās, nedēļās vai mēnešos"
 
 #: archivedialog.cpp:125
 #, kde-format
@@ -145,8 +146,8 @@ msgid ""
 "The age of the events and to-dos to archive. All older items will be saved "
 "and deleted, the newer will be kept."
 msgstr ""
-"Vecums, pēc kura arhivēt notikumus un uzdevumus. Visi ieraksti, kas vecāki "
-"par šo, tiks saglabāti arhīvā un izdzēsti. Jaunākie tiks paturēti."
+"Notikumu un uzdevumu vecums, pēc kura tos arhivēt. Visi vecākie vienumi tiks "
+"saglabāti un izdzēsti, jaunākie tiks paturēti."
 
 #: archivedialog.cpp:130
 #, kde-format
@@ -207,7 +208,7 @@ msgid ""
 "modified or deleted. You can later load or merge the file like any other "
 "calendar. It is not saved in a special format, it uses the iCalendar format."
 msgstr ""
-"Arhīva datnes ceļš. Notikums un uzdevumi tiks pievienoti noteiktajai datnei, "
+"Arhīva datnes ceļš. Notikumi un uzdevumi tiks pievienoti noteiktajai datnei, "
 "tāpēc jebkādi notikumi, kas datnē jau ir, netiks mainīti vai dzēsti. Vēlāk "
 "varat ielādēt vai sapludināt datni līdzīgi kā jebkura cita kalendāra "
 "gadījumā. Programma to nesaglabā kādā īpašā formātā, bet lieto „iCalendar“ "
@@ -217,7 +218,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:group"
 msgid "Type of Items to Archive"
-msgstr "Kādus ierakstus arhivēt"
+msgstr "Arhivējamo vienumu tips"
 
 #: archivedialog.cpp:158
 #, kde-format
@@ -227,9 +228,9 @@ msgid ""
 "they ended before the date given above; to-dos are archived if they were "
 "finished before the date."
 msgstr ""
-"Šeit varat izvēlēties kurus ierakstus arhivēt. Notikumi tiek arhivēti, ja to "
-"beigšanās laiks ir pirms norādītā laika. Uzdevumi tiek arhivēti, ja ir "
-"pabeigti pirms norādītā laika."
+"Šeit varat izvēlēties, kurus vienumus arhivēt. Notikumi tiek arhivēti, ja "
+"tie beigušies pirms augstāk norādītā datuma; uzdevumi tiek arhivēti, ja tie "
+"pabeigti pirms šā datuma."
 
 #: archivedialog.cpp:166
 #, kde-format
@@ -263,7 +264,7 @@ msgstr "Arhivēt pabeigtos &uzdevumus"
 #, kde-format
 msgctxt "@option:check"
 msgid "Archive or purge completed to-dos"
-msgstr "Arhivēt vai pilnībā dzēst uzdevumus"
+msgstr "Arhivēt vai neatgriezeniski dzēst pabeigtos uzdevumus"
 
 #: archivedialog.cpp:174
 #, kde-format
@@ -306,13 +307,13 @@ msgstr "Arhīva datnes nosaukums nav derīgs."
 #: attachmenthandler.cpp:101
 #, kde-format
 msgid "No attachment named \"%1\" found in the incidence."
-msgstr "Notikumā nav atrasta piesaistne ar nosaukumu „%1“."
+msgstr "Notikumā nav atrasts pielikums ar nosaukumu „%1“."
 
 #: attachmenthandler.cpp:112
 #, kde-format
 msgid ""
 "The attachment \"%1\" is a web link that is inaccessible from this computer. "
-msgstr "Piesaistne „%1“ ir tīmekļa saite, kas no šī datora nav pieejama. "
+msgstr "Pielikums „%1“ ir tīmekļa saite, kas no šī datora nav pieejama. "
 
 #: attachmenthandler.cpp:128
 #, kde-format
@@ -320,19 +321,19 @@ msgid ""
 "The calendar invitation stored in this email message is broken in some way. "
 "Unable to continue."
 msgstr ""
-"Šajā e-pasta ziņojumā saglabātais kalendāra uzaicinājums kaut kāda iemesla "
-"dēļ nestrādā. Nav iespējams turpināt."
+"Šajā e-pasta vēstulē saglabātais kalendāra uzaicinājums ir kaut kādā veidā "
+"bojāts. Nevar turpināt."
 
 #: attachmenthandler.cpp:189 attachmenthandler.cpp:244
 #, kde-format
 msgid "Unable to create a temporary file for the attachment."
-msgstr "Nav iespējams šai piesaistnei izveidot pagaidu datni."
+msgstr "Nevar izveidot pagaidu datni šim pielikumam."
 
 #: attachmenthandler.cpp:222
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Attachment"
-msgstr "Saglabāt piesaistni"
+msgstr "Saglabāt pielikumu"
 
 #: cellitem.cpp:38
 #, kde-kuit-format
@@ -343,7 +344,7 @@ msgstr "<placeholder>nedefinēts</placeholder>"
 #, kde-format
 msgctxt "@info"
 msgid "There are no items before %1"
-msgstr "Pirms %1 nav neviena ieraksta"
+msgstr "Pirms %1 nav neviena vienuma"
 
 #: eventarchiver.cpp:129
 #, kde-format
@@ -358,14 +359,14 @@ msgid ""
 "Delete all items before %1 without saving?\n"
 "The following items will be deleted:"
 msgstr ""
-"Vai dzēst visus ierakstus pirms %1 bez saglabāšanas?\n"
-"Tiks dzēsti šādi ieraksti:"
+"Vai dzēst visus vienumus pirms %1, tos nesaglabājot?\n"
+"Tiks dzēsti šādi vienumi:"
 
 #: eventarchiver.cpp:164
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Old Items"
-msgstr "Dzēst vecos ierakstus"
+msgstr "Dzēst vecos vienumus"
 
 #: eventarchiver.cpp:277
 #, kde-format
@@ -442,7 +443,7 @@ msgctxt ""
 "@label A time period duration. KLocale is used to format the components. "
 "example: Monday, 12 June, 8:00am to 9:30am"
 msgid "%1, %2 %3, %4 to %5"
-msgstr "%1, %2 %3, %4 uz %5"
+msgstr "%1, %2 %3, %4 līdz %5"
 
 #: freebusymodel/freeperiodmodel.cpp:178
 #, kde-format
@@ -522,7 +523,7 @@ msgstr "<i>Līdz:</i> %1"
 #, kde-format
 msgctxt "datetime range for event"
 msgid "<i>Date:</i> %1 - %2"
-msgstr "<i>Datums:</i> %1 — %2"
+msgstr "<i>Datums:</i> %1 – %2"
 
 #: incidenceformatter.cpp:770 incidenceformatter.cpp:848
 #, kde-format
@@ -539,7 +540,7 @@ msgstr "<i>Laiks:</i> %1"
 #, kde-format
 msgctxt "time range for event"
 msgid "<i>Time:</i> %1 - %2"
-msgstr "<i>Laiks:</i> %1 — %2"
+msgstr "<i>Laiks:</i> %1 – %2"
 
 #: incidenceformatter.cpp:811
 #, kde-format
@@ -584,7 +585,7 @@ msgstr "<i>Perioda beigas:</i> %1"
 #: incidenceformatter.cpp:882 templates/freebusy.html:5
 #, kde-format
 msgid "Free/Busy information for %1"
-msgstr "Aizņemtības informācija priekš %1"
+msgstr "Aizņemtības informācija lietotājam %1"
 
 #: incidenceformatter.cpp:902
 #, kde-format
@@ -642,7 +643,7 @@ msgstr "Novērotāji:"
 #: templates/journal.html:14 templates/todo.html:14
 #, kde-format
 msgid "Calendar:"
-msgstr "Kalendārs"
+msgstr "Kalendārs:"
 
 #: incidenceformatter.cpp:1035 templates/event.html:21 templates/todo.html:22
 #, kde-format
@@ -725,7 +726,7 @@ msgid "1 minute"
 msgid_plural "%1 minutes"
 msgstr[0] "%1 minūte"
 msgstr[1] "%1 minūtes"
-msgstr[2] "%1 minūtes"
+msgstr[2] "%1 minūšu"
 
 #: incidenceformatter.cpp:1199
 #, kde-format
@@ -786,7 +787,7 @@ msgstr[2] "atkārtojas %1 reižu"
 #, kde-format
 msgctxt "interval is N days/hours/minutes"
 msgid "interval is %1"
-msgstr "Intervāls ir %1"
+msgstr "intervāls ir %1"
 
 #: incidenceformatter.cpp:1289
 #, kde-format
@@ -827,7 +828,7 @@ msgid ""
 "your full name and e-mail."
 msgstr ""
 "Atzīmējiet lauciņu, lai izmantotu KDE sistēmas līmeņa e-pasta iestatījumus, "
-"kas ir definēti „Sistēmas iestatījumu“ „Lietotāj“ modulī. Noņemiet atzīmi, "
+"kas ir definēti „Sistēmas iestatījumu“ „Lietotāji“ modulī. Noņemiet atzīmi, "
 "lai varētu šeit norādīt citu vārdu un e-pasta adresi."
 
 #. i18n: ectx: label, entry (EventSecrecyPolicy), group (Personal Settings)
@@ -870,7 +871,7 @@ msgstr "Uzdevumi:"
 #: kcalprefs.kcfg:44
 #, kde-format
 msgid "Journals:"
-msgstr "Žurnāli:"
+msgstr "Dienasgrāmatas:"
 
 #. i18n: ectx: label, entry (StartTime), group (Default Datetimes)
 #: kcalprefs.kcfg:62
@@ -886,7 +887,7 @@ msgid ""
 "supply a start time."
 msgstr ""
 "Šeit norādiet noklusējuma notikumu laiku. Tas tiks lietots, ja nenorādīsiet "
-"sākšanās laiku."
+"sākuma laiku."
 
 #. i18n: ectx: label, entry (DefaultDuration), group (Default Datetimes)
 #: kcalprefs.kcfg:67
@@ -918,10 +919,9 @@ msgid ""
 "default sound file for new reminders. You can always specify another file in "
 "the Reminder configuration accessible from the Event or To-do editors."
 msgstr ""
-"Atzīmējiet lauciņu, ja vēlaties, lai sistēma atskaņo noteiktu skaņas datni "
-"kā noklusējuma skaņu jauniem atgādinājumiem. Atgādinātāja konfigurācijā, kas "
-"ir pieejama no notikumu vai uzdevumu redaktora, varat katram gadījumam "
-"norādīt citu datni."
+"Atzīmējiet lauciņu, ja vēlaties norādīto datni izmantot kā noklusējuma "
+"skaņas datni jauniem atgādinājumiem. Atgādinājumu konfigurācijā, kas "
+"pieejama notikumu vai uzdevumu redaktorā, vienmēr varat norādīt citu datni."
 
 #. i18n: ectx: label, entry (audioFilePath), group (Default Datetimes)
 #: kcalprefs.kcfg:77
@@ -937,9 +937,9 @@ msgid ""
 "always specify another file in the Reminder configuration accessible from "
 "the Event or To-do editors."
 msgstr ""
-"Norādiet datni, kas izmantojama kā skaņas datne jauniem atgādinājumiem. "
-"Atgādinājuma konfigurācijā varat katru reizi norādīt citu datni, kas ir "
-"pieejama no notikuma vai darāmo darbu redaktora."
+"Norādiet datni, kas izmantojama kā noklusējuma skaņas datne jauniem "
+"atgādinājumiem. Atgādinājumu konfigurācijā, kas pieejama notikumu vai "
+"uzdevumu redaktorā, vienmēr varat norādīt citu datni."
 
 #. i18n: ectx: label, entry (defaultEventReminders), group (Default Datetimes)
 #: kcalprefs.kcfg:81
@@ -1000,8 +1000,8 @@ msgid ""
 "Enter the default reminder time for all newly created items. The time unit "
 "is specified in the adjacent combobox."
 msgstr ""
-"Norādiet noklusējuma atgādināšanas laiku jauniem ierakstiem. Laika vienība "
-"ir norādīta blakus esošajā kombinētajā lauciņā."
+"Norādiet noklusējuma atgādināšanas laiku jauniem vienumiem. Laika vienība ir "
+"norādīta blakus esošajā kombinētajā lauciņā."
 
 #. i18n: ectx: tooltip, entry (ReminderTime), group (Default Datetimes)
 #: kcalprefs.kcfg:95
@@ -1016,8 +1016,8 @@ msgid ""
 "Enter the default reminder time units for all newly created items. The time "
 "is specified in the adjacent spinbox."
 msgstr ""
-"Norādiet noklusējuma atgādinājumu laika vienības jauniem ierakstiem. Laiks "
-"ir norādīts blakus esošajā izvēles lauciņš."
+"Norādiet noklusējuma atgādinājumu laika vienības jauniem vienumiem. Laiks ir "
+"norādīts blakus esošajā skaitļa lauciņā."
 
 #. i18n: ectx: tooltip, entry (ReminderTimeUnits), group (Default Datetimes)
 #: kcalprefs.kcfg:100
@@ -1044,7 +1044,7 @@ msgid ""
 "Enter the start time for events here. This time should be the earliest time "
 "that you use for events."
 msgstr ""
-"Šeit norādiet noklusējuma notikumu laiku. Tam jābūt agrākajam laikam, ko "
+"Šeit norādiet notikumu sākuma laiku. Tam jābūt agrākajam laikam, ko "
 "lietosiet notikumiem."
 
 #. i18n: ectx: label, entry, group (Time &amp; Date)
@@ -1066,7 +1066,7 @@ msgstr ""
 #: kcalprefs.kcfg:118
 #, kde-format
 msgid "Use holiday regions:"
-msgstr "Izmantot svētku dienu reģionu:"
+msgstr "Izmantot svētku dienu reģionus:"
 
 #. i18n: ectx: whatsthis, entry (Holidays), group (Time &amp; Date)
 #: kcalprefs.kcfg:119
@@ -1076,7 +1076,7 @@ msgid ""
 "shown as non-working days in the date navigator, the agenda view, etc."
 msgstr ""
 "Šeit izvēlieties reģionu, no kura rādīt svētku dienas. Svētku dienas tiks "
-"atzīmētas kā brīvdienas datumu navigatorā, dienaskārtībā, un citur."
+"atzīmētas kā brīvdienas datumu navigatorā, dienaskārtībā un citur."
 
 #. i18n: ectx: label, entry (HolidayCategories), group (Time &amp; Date)
 #: kcalprefs.kcfg:122
@@ -1136,7 +1136,7 @@ msgstr "Sūtīt pastu bez jautāšanas."
 #: kcalprefs.kcfg:141
 #, kde-format
 msgid "Ask for every individual attendee what to do."
-msgstr "Lūgt katram apmeklētājam, ko darīt."
+msgstr "Jautāt, ko darīt, par katru dalībnieku atsevišķi."
 
 #. i18n: ectx: label, entry (SendPolicy), group (Group Scheduling)
 #: kcalprefs.kcfg:144
@@ -1152,7 +1152,7 @@ msgstr ""
 #: kcalprefs.kcfg:155
 #, kde-format
 msgid "Show timezone selectors in the event and todo editor dialog."
-msgstr "Rādīt laika joslu atlasītājus notikumu un darbu rediģēšanas logā."
+msgstr "Rādīt laika joslu atlasītājus notikumu un uzdevumu rediģēšanas logā."
 
 #. i18n: ectx: label, entry, group (Archive Dialog)
 #: kcalprefs.kcfg:162
@@ -1216,7 +1216,7 @@ msgstr "Arhivēt uzdevumus"
 #: kcalprefs.kcfg:196
 #, kde-format
 msgid "What to do when archiving"
-msgstr "Ko darīt arhivējot"
+msgstr "Ko darīt, arhivējot"
 
 #. i18n: ectx: label, entry, group (Archive Dialog)
 #: kcalprefs.kcfg:199
@@ -1250,7 +1250,7 @@ msgstr ""
 #: kcalprefs.kcfg:219
 #, kde-format
 msgid "E&mail address"
-msgstr "E-&pasta adrese:"
+msgstr "E-&pasta adrese"
 
 #. i18n: ectx: whatsthis, entry (UserEmail), group (Internal Settings)
 #: kcalprefs.kcfg:220
@@ -1260,7 +1260,7 @@ msgid ""
 "the owner of the calendar, and displayed in events and to-dos you create."
 msgstr ""
 "Šeit ierakstiet savu e-pasta adresi. Šī adrese tiks izmantota, lai "
-"identificētu kalendāra īpašnieku un būs redzama jūsu izveidotajos uzdevumos "
+"identificētu kalendāra īpašnieku, un būs redzama jūsu izveidotajos uzdevumos "
 "un notikumos."
 
 #. i18n: ectx: label, entry, group (Colors)
@@ -1277,15 +1277,15 @@ msgid ""
 "item does not have any tags.  This color is used when drawing items in the "
 "agenda or month views using the \"Only tag\" scheme."
 msgstr ""
-"Izvēlieties krāsu, kādā attēlot „nav birkas“ vai „noņemta birka“ situāciju, "
-"kad ieraksts nepieder nevienai kategorijai. Šī krāsa tiek lietota attēlojot "
-"ierakstus dienaskārtības un mēneša skatos, izmantojot „Tikai birka“ shēmu."
+"Izvēlieties krāsu, kādā attēlot „nav birkas“ vai „birka nav iestatīta“ "
+"situāciju, kad vienumam nav nevienas birkas. Šī krāsa tiek lietota, "
+"attēlojot vienumus dienaskārtības un mēneša skatos ar shēmu „Tikai birka“."
 
 #. i18n: ectx: tooltip, entry, group (Colors)
 #: kcalprefs.kcfg:234
 #, kde-format
 msgid "Use this color when drawing items without any tags"
-msgstr "Lietot šo krāsu, zīmējot ierakstus bez birkām"
+msgstr "Lietot šo krāsu, zīmējot vienumus bez birkām"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: printing/calprintdayconfig_base.ui:17
@@ -1377,7 +1377,7 @@ msgstr "2009-01-19"
 #: printing/calprintweekconfig_base.ui:83
 #, kde-format
 msgid "Starting time for the print"
-msgstr "Sākuma datums izdrukai"
+msgstr "Sākuma laiks izdrukai"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mFromTimeLabel)
 #. i18n: ectx: property (whatsThis), widget (QTimeEdit, mFromTime)
@@ -1393,10 +1393,10 @@ msgid ""
 "range to include all events</i>."
 msgstr ""
 "Drukāt ir iespējams tikai tos notikumus, kas ir dotā laika diapazonā. Šajā "
-"laika izvēles laukā varat norādīt šī diapazona sākumu. Beigu laiks ir "
-"norādītas laukā <i>Beigu laiks</i>. Ņemiet vērā ka šīs vērtības var "
-"aizpildīt automātiski, atzīmējot <i>Paplašināt laika diapazonu, lai iekļautu "
-"visus notikumus</i>."
+"laika izvēles laukā varat norādīt šī diapazona sākumu. Beigu laiks jānorāda "
+"laukā <i>Beigu laiks</i>. Ņemiet vērā, ka šīs vērtības var aizpildīt "
+"automātiski, atzīmējot <i>Paplašināt laika diapazonu, lai iekļautu visus "
+"notikumus</i>."
 
 #. i18n: ectx: property (text), widget (QLabel, mFromTimeLabel)
 #: printing/calprintdayconfig_base.ui:73 printing/calprintweekconfig_base.ui:73
@@ -1481,10 +1481,10 @@ msgid ""
 "range to include all events</i>."
 msgstr ""
 "Drukāt ir iespējams tikai tos notikumus, kas ir dotā laika diapazonā. Šajā "
-"laika izvēles laukā var norādīt šī diapazona beigas. Sākuma laiks ir "
-"norādīts laukā <i>Sākuma laiks</i>. Ņemiet vērā ka šīs vērtības var "
-"aizpildīt automātiski, atzīmējot <i>Paplašināt laika diapazonu, lai iekļautu "
-"visus notikumus</i>."
+"laika izvēles laukā var norādīt šī diapazona beigas. Sākuma laiks jānorāda "
+"laukā <i>Sākuma laiks</i>. Ņemiet vērā, ka šīs vērtības var aizpildīt "
+"automātiski, atzīmējot <i>Paplašināt laika diapazonu, lai iekļautu visus "
+"notikumus</i>."
 
 #. i18n: ectx: property (text), widget (QLabel, mToTimeLabel)
 #: printing/calprintdayconfig_base.ui:153
@@ -1588,7 +1588,7 @@ msgid ""
 "&#8220;Confidential&#8221;"
 msgstr ""
 "Atzīmējiet šo opciju, lai neņemtu vērā vienumus, kuru piekļuves līmenis ir "
-"norādīts kā &#8220;Konfidenciāls&#8221;"
+"norādīts kā „Konfidenciāls“"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExcludeConfidential)
 #: printing/calprintdayconfig_base.ui:254
@@ -1614,7 +1614,7 @@ msgid ""
 "&#8220;Private&#8221;"
 msgstr ""
 "Atzīmējiet šo opciju, lai neņemtu vērā vienumus, kuru piekļuves līmenis ir "
-"norādīts kā &#8220;Privāts&#8221;"
+"norādīts kā „Privāts“"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExcludePrivate)
 #: printing/calprintdayconfig_base.ui:264
@@ -1704,7 +1704,7 @@ msgstr "&Birkas"
 #: printing/calprintweekconfig_base.ui:309
 #, kde-format
 msgid "Print to-dos due within the specified date range"
-msgstr "Drukāt uzdevumus noteiktā laika diapazonā"
+msgstr "Drukāt uzdevumus, kuru termiņš ir norādītajā datumu diapazonā"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mIncludeTodos)
 #: printing/calprintdayconfig_base.ui:312
@@ -1715,8 +1715,8 @@ msgid ""
 "You should check this option if you want to print to-dos which are due on "
 "one of the dates which are in the supplied date range."
 msgstr ""
-"Atzīmējiet šo, ja vēlaties drukāt uzdevumus, kas jāpabeidz līdz kādam no "
-"diapazonā norādītajiem datumiem."
+"Atzīmējiet šo, ja vēlaties drukāt uzdevumus, kuru termiņš ir kādā no "
+"norādītā diapazona datumiem."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeTodos)
 #: printing/calprintdayconfig_base.ui:315
@@ -1724,7 +1724,7 @@ msgstr ""
 #: printing/calprintweekconfig_base.ui:315
 #, kde-format
 msgid "Include to-&dos that are due on the printed day(s)"
-msgstr "Iekļaut &darbus, kas ir jāpabeidz izdrukātajās dienās"
+msgstr "Iekļaut uz&devumus, kuru termiņš ir izdrukātajās dienās"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mExcludeTime)
 #: printing/calprintdayconfig_base.ui:322
@@ -1738,7 +1738,7 @@ msgstr "Atzīmējiet šo, lai aprakstā nedrukātu laiku"
 #: printing/calprintweekconfig_base.ui:325
 #, kde-format
 msgid "Exclude t&ime from timetable detail display items"
-msgstr "Nedrukāt &laiku starp grafika elementiem"
+msgstr "Neiekļaut &laiku grafika detalizētajos vienumos"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mGeneralGroup)
 #: printing/calprintdayconfig_base.ui:335
@@ -1750,7 +1750,7 @@ msgstr "Nedrukāt &laiku starp grafika elementiem"
 #, kde-format
 msgctxt "@title general print settings"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mSingleLineLimit)
 #: printing/calprintdayconfig_base.ui:341
@@ -1769,8 +1769,8 @@ msgid ""
 "Check this option to limit events to a single line, truncating as necessary "
 "to save space."
 msgstr ""
-"Atzīmējiet šo opciju, lai saīsinātu vienumus līdz vienai rindai, "
-"nepieciešamības gadījumā tos apgriežot."
+"Atzīmējiet šo opciju, lai notikumus ierobežotu līdz vienai rindai, vietas "
+"taupīšanai vajadzības gadījumā tos apgriežot."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mSingleLineLimit)
 #: printing/calprintdayconfig_base.ui:347
@@ -1787,14 +1787,14 @@ msgstr "Ie&spiest vienas dienas notikumus vienā rindā"
 #: printing/calprintweekconfig_base.ui:354
 #, kde-format
 msgid "Check this option to draw note lines in empty areas."
-msgstr "Atzīmējiet šo iespēju, lai piezīmes zīmētu tukšajās vietās."
+msgstr "Atzīmējiet šo opciju, lai tukšajās vietās zīmētu piezīmju līnijas."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowNoteLines)
 #: printing/calprintdayconfig_base.ui:357
 #: printing/calprintweekconfig_base.ui:357
 #, kde-format
 msgid "Show note &lines in Filofax layout"
-msgstr "Rādīt piezīmju &rindas „Filoax“ izkārtojumā"
+msgstr "&Rādīt piezīmju līnijas „Filofax“ izkārtojumā"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mColors)
 #: printing/calprintdayconfig_base.ui:364
@@ -1803,7 +1803,7 @@ msgstr "Rādīt piezīmju &rindas „Filoax“ izkārtojumā"
 #: printing/calprintweekconfig_base.ui:364
 #, kde-format
 msgid "Print in color"
-msgstr "Drukāt krāsainu"
+msgstr "Drukāt krāsās"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mColors)
 #: printing/calprintdayconfig_base.ui:367
@@ -1814,9 +1814,7 @@ msgstr "Drukāt krāsainu"
 msgid ""
 "If you want to use colors to distinguish certain tags in the printed output, "
 "check this option."
-msgstr ""
-"Atzīmējiet šo, ja vēlaties, lai dažādas kategorijas tiktu iekrāsotas dažādās "
-"krāsās."
+msgstr "Atzīmējiet šo, ja vēlaties izdrukā atšķirt noteiktas birkas ar krāsām."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mColors)
 #: printing/calprintdayconfig_base.ui:370
@@ -1837,7 +1835,7 @@ msgstr "&Lietot krāsas"
 #: printing/calprintyearconfig_base.ui:181
 #, kde-format
 msgid "Print a datetime footer on each page"
-msgstr "Katra lapas kājenē drukāt datumu un laiku"
+msgstr "Katras lapas kājenē drukāt datumu un laiku"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mPrintFooter)
 #: printing/calprintdayconfig_base.ui:380
@@ -1883,12 +1881,12 @@ msgstr "Nav sākuma datuma"
 #: printing/calprintdefaultplugins.cpp:139
 #, kde-format
 msgid "End date: "
-msgstr "Beigu datums:"
+msgstr "Beigu datums: "
 
 #: printing/calprintdefaultplugins.cpp:142
 #, kde-format
 msgid "Duration: "
-msgstr "Ilgums:"
+msgstr "Ilgums: "
 
 #: printing/calprintdefaultplugins.cpp:145
 #, kde-format
@@ -1995,9 +1993,9 @@ msgstr "Piezīmes:"
 #, kde-format
 msgid "1 Subitem:"
 msgid_plural "%1 Subitems:"
-msgstr[0] "%1 apakšvienība"
-msgstr[1] "%1 apakšvienības:"
-msgstr[2] "%1 apakšvienību:"
+msgstr[0] "%1 apakšvienums:"
+msgstr[1] "%1 apakšvienumi:"
+msgstr[2] "%1 apakšvienumu:"
 
 #: printing/calprintdefaultplugins.cpp:492
 #, kde-format
@@ -2039,7 +2037,7 @@ msgstr "Termiņa laiks: %1\n"
 #, kde-format
 msgctxt "subitem counter"
 msgid "%1: "
-msgstr "%1:"
+msgstr "%1: "
 
 #: printing/calprintdefaultplugins.cpp:527
 #, kde-format
@@ -2062,15 +2060,15 @@ msgstr "Slepenība: %1\n"
 #: printing/calprintdefaultplugins.cpp:548
 #, kde-format
 msgid "No Attachments"
-msgstr "Nav piesaistņu"
+msgstr "Nav pielikumu"
 
 #: printing/calprintdefaultplugins.cpp:551
 #, kde-format
 msgid "1 Attachment:"
 msgid_plural "%1 Attachments:"
-msgstr[0] "%1 piesaistne:"
-msgstr[1] "%1 piesaistnes:"
-msgstr[2] "%1 piesaistņu:"
+msgstr[0] "%1 pielikums:"
+msgstr[1] "%1 pielikumi:"
+msgstr[2] "%1 pielikumu:"
 
 #: printing/calprintdefaultplugins.cpp:557
 #, kde-format
@@ -2122,7 +2120,7 @@ msgstr "Rādīt kā: brīvs"
 #: printing/calprintdefaultplugins.cpp:624
 #, kde-format
 msgid "This task is overdue!"
-msgstr "Šis darbs ir iekavēts!"
+msgstr "Šis uzdevums ir nokavēts!"
 
 #: printing/calprintdefaultplugins.cpp:630
 #, kde-format
@@ -2159,13 +2157,13 @@ msgstr "Visu dienu"
 #, kde-format
 msgctxt "date from-to"
 msgid "%1–%2"
-msgstr "%1—%2"
+msgstr "%1–%2"
 
 #: printing/calprintdefaultplugins.cpp:1239
 #, kde-format
 msgctxt "date from - to (week number)"
 msgid "%1–%2 (Week %3)"
-msgstr "%1—%2 (%3. nedēļa)"
+msgstr "%1–%2 (%3. nedēļa)"
 
 #: printing/calprintdefaultplugins.cpp:1241
 #, kde-format
@@ -2174,7 +2172,7 @@ msgid ""
 "%1–%2\n"
 "(Week %3)"
 msgstr ""
-"%1—%2\n"
+"%1–%2\n"
 "(%3. nedēļa)"
 
 #: printing/calprintdefaultplugins.cpp:1426
@@ -2199,7 +2197,7 @@ msgstr "Sākuma datums"
 #, kde-format
 msgctxt "@option sort by due date/time"
 msgid "Due Date"
-msgstr "Beigu datums"
+msgstr "Termiņš"
 
 #: printing/calprintdefaultplugins.cpp:1542
 #, kde-format
@@ -2211,7 +2209,7 @@ msgstr "Prioritāte"
 #, kde-format
 msgctxt "@option sort by percent completed"
 msgid "Percent Complete"
-msgstr "Procentu paveikts"
+msgstr "Pabeigts, %"
 
 #: printing/calprintdefaultplugins.cpp:1544
 #, kde-format
@@ -2319,13 +2317,13 @@ msgstr "Drukāt &uzdevumus"
 #: printing/calprintdefaultplugins.h:391
 #, kde-format
 msgid "Prints all to-dos in a (tree-like) list"
-msgstr "Drukāt (kokveida) sarakstu ar visiem uzdevumiem"
+msgstr "Drukā visus uzdevumus (kokveida) sarakstā"
 
 #: printing/calprinter.cpp:121
 #, kde-format
 msgctxt "@info"
 msgid "Unable to print, an invalid print style was specified."
-msgstr "Neizdevās izdrukāt, atgriezts nederīgs drukāšanas stils."
+msgstr "Neizdevās izdrukāt, norādīts nederīgs drukāšanas stils."
 
 #: printing/calprinter.cpp:121
 #, kde-format
@@ -2355,7 +2353,7 @@ msgstr "Lapas &orientācija:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the print orientation"
-msgstr "Pieņemt ielūgumu"
+msgstr "Iestatīt drukāšanas orientāciju"
 
 #: printing/calprinter.cpp:202
 #, kde-format
@@ -2365,9 +2363,9 @@ msgid ""
 "\". You can also default to the orientation best suited to the selected "
 "style or to your printer's default setting."
 msgstr ""
-"Izvēlieties, vai vēlaties izvadi dukāt „portreta“ vai „ainavas“ orientācijā. "
-"Varat arī izmantot noklusējuma orientāciju, kas ir piemērotākā atlasītajam "
-"stilam vai printera noklusējuma iestatījumu."
+"Izvēlieties, vai vēlaties izvadi drukāt „portreta“ vai „ainavas“ "
+"orientācijā. Varat arī izmantot noklusējuma orientāciju, kas ir piemērotākā "
+"atlasītajam stilam vai printera noklusējuma iestatījumu."
 
 #: printing/calprinter.cpp:205
 #, kde-format
@@ -2499,13 +2497,13 @@ msgstr ""
 #: printing/calprintincidenceconfig_base.ui:68
 #, kde-format
 msgid "&Notes, subitems"
-msgstr "&Piezīmes, apakšieraksti"
+msgstr "&Piezīmes, apakšvienumi"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowAttachments)
 #: printing/calprintincidenceconfig_base.ui:75
 #, kde-format
 msgid "Print the attachments"
-msgstr "Drukāt piesaistnes"
+msgstr "Drukāt pielikumus"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowAttachments)
 #: printing/calprintincidenceconfig_base.ui:78
@@ -2514,14 +2512,14 @@ msgid ""
 "Check this box if you want the attachment information included on the print-"
 "out. The attachments themselves are not printed."
 msgstr ""
-"Atzīmējiet lauciņu, ja vēlaties, lai izdruka saturētu piesaistnes "
-"informāciju. Pašas piesaistnes netiks izdrukātas."
+"Atzīmējiet lauciņu, ja vēlaties, lai izdruka saturētu pielikumu informāciju. "
+"Paši pielikumi netiks izdrukāti."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowAttachments)
 #: printing/calprintincidenceconfig_base.ui:81
 #, kde-format
 msgid "Attach&ments"
-msgstr "Piesaist&nes"
+msgstr "Pielik&umi"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowNoteLines)
 #: printing/calprintincidenceconfig_base.ui:100
@@ -2639,7 +2637,7 @@ msgid ""
 msgstr ""
 "Ja vēlaties izdrukāt uzreiz vairākus gadus, varat norādīt gadu diapazonu. "
 "Šis iestatījums norāda pirmo izdrukāto gadu. Iestatījums <i>Beigu gads</i> "
-"norāda pēdējo izdrukāto mēnesi."
+"norāda pēdējo izdrukāto gadu."
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mToDateLabel)
 #. i18n: ectx: property (whatsThis), widget (QComboBox, mToMonth)
@@ -2659,7 +2657,7 @@ msgstr ""
 #: printing/calprintmonthconfig_base.ui:75
 #, kde-format
 msgid "&End month:"
-msgstr "&Beigu mēnesis"
+msgstr "&Beigu mēnesis:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, mToMonth)
 #: printing/calprintmonthconfig_base.ui:85
@@ -2682,14 +2680,14 @@ msgid ""
 "to define the first year in this range."
 msgstr ""
 "Ja vēlaties izdrukāt uzreiz vairākus gadus, varat norādīt gadu diapazonu. "
-"Šis iestatījums norāda pēdējo izdrukāto gadu. Iestatījums <i>Sākuma mēnesis</"
-"i> norāda pirmo izdrukāto gadu."
+"Šis iestatījums norāda pēdējo izdrukāto gadu. Iestatījums <i>Sākuma gads</i> "
+"norāda pirmo izdrukāto gadu."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mRecurDaily)
 #: printing/calprintmonthconfig_base.ui:198
 #, kde-format
 msgid "Print daily recurring items"
-msgstr "Drukāt ik dien&u atkārtojošos ierakstus"
+msgstr "Drukāt katru dienu atkārtojošos vienumus"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mRecurDaily)
 #: printing/calprintmonthconfig_base.ui:201
@@ -2713,7 +2711,7 @@ msgstr "Drukāt katru dien&u atkārtojošos uzdevumus un notikumus"
 #: printing/calprintmonthconfig_base.ui:211
 #, kde-format
 msgid "Print weekly recurring items"
-msgstr "Drukāt ik &nedēļu atkārtojošos ierakstus"
+msgstr "Drukāt katru nedēļu atkārtojošos vienumus"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mRecurWeekly)
 #: printing/calprintmonthconfig_base.ui:214
@@ -2722,8 +2720,9 @@ msgid ""
 "Similar to \"Print daily recurring to-dos and events\". Weekly to-dos and "
 "events will be omitted when making a print of the selected month."
 msgstr ""
-"Līdzīgi kā „Drukāt katru dienu atkārtojošos uzdevumus un notikumus“. Katru "
-"nedēļu atkārtojošies uzdevumi un uzdevumi tiks izlaisti."
+"Līdzīgi kā „Drukāt katru dienu atkārtojošos uzdevumus un notikumus“. "
+"Drukājot atlasīto mēnesi, katru nedēļu atkārtojošies uzdevumi un notikumi "
+"tiks izlaisti."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mRecurWeekly)
 #: printing/calprintmonthconfig_base.ui:217
@@ -2741,7 +2740,7 @@ msgstr "Drukāt nedēļu numurus"
 #: printing/calprintmonthconfig_base.ui:236
 #, kde-format
 msgid "Enable this to print week numbers at the left of each row."
-msgstr "Atzīmējiet, lai katras rindas beigās izdrukātu nedēļas numuru."
+msgstr "Atzīmējiet, lai katras rindas kreisajā pusē izdrukātu nedēļas numuru."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mWeekNumbers)
 #: printing/calprintmonthconfig_base.ui:239
@@ -2764,7 +2763,7 @@ msgstr ","
 #: printing/calprintpluginbase.cpp:327
 #, kde-format
 msgid "Holiday"
-msgstr "Svētku doiena"
+msgstr "Svētku diena"
 
 #: printing/calprintpluginbase.cpp:625
 #, kde-format
@@ -2776,13 +2775,13 @@ msgstr "izdrukāts: %1"
 #, kde-format
 msgctxt "starttime - endtime summary"
 msgid "%1-%2 %3"
-msgstr "%1—%2 %3"
+msgstr "%1–%2 %3"
 
 #: printing/calprintpluginbase.cpp:943
 #, kde-format
 msgctxt "starttime - endtime summary, location"
 msgid "%1-%2 %3, %4"
-msgstr "%1—%2 %3, %4"
+msgstr "%1–%2 %3, %4"
 
 #: printing/calprintpluginbase.cpp:1010
 #, kde-format
@@ -2811,13 +2810,13 @@ msgstr "Uzdevums: %1"
 #, kde-format
 msgctxt "Date range: Month dayStart - dayEnd"
 msgid "%1 %2–%3"
-msgstr "%1 %2—%3"
+msgstr "%1 %2–%3"
 
 #: printing/calprintpluginbase.cpp:1886
 #, kde-format
 msgctxt "Date range: monthStart dayStart - monthEnd dayEnd"
 msgid "%1 %2–%3 %4"
-msgstr "%1 %2—%3 %4"
+msgstr "%1 %2–%3 %4"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: printing/calprinttodoconfig_base.ui:17
@@ -2892,7 +2891,7 @@ msgstr "Drukāt tikai &nepabeigtos uzdevumus"
 #: printing/calprinttodoconfig_base.ui:83
 #, kde-format
 msgid "Print only to-dos due in the &range:"
-msgstr "Drukāt tikai uzdevumus &diapazonā:"
+msgstr "Drukāt tikai uzdevumus, kuru termiņš ir &diapazonā:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mPriority)
 #: printing/calprinttodoconfig_base.ui:261
@@ -2904,7 +2903,7 @@ msgstr "Izdrukāt vienuma prioritātes"
 #: printing/calprinttodoconfig_base.ui:264
 #, kde-format
 msgid "Check this option if you want to see the item priorities printed."
-msgstr "Atzīmējiet, ja vēlaties izdrukāt ierakstu prioritāti."
+msgstr "Atzīmējiet, ja vēlaties izdrukāt vienumu prioritātes."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mPriority)
 #: printing/calprinttodoconfig_base.ui:267
@@ -2916,7 +2915,7 @@ msgstr "&Prioritāte"
 #: printing/calprinttodoconfig_base.ui:277
 #, kde-format
 msgid "Print item start dates"
-msgstr "Drukāt ierakstu sākuma datumus"
+msgstr "Drukāt vienumu sākuma datumus"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mStartDate)
 #: printing/calprinttodoconfig_base.ui:280
@@ -2925,8 +2924,8 @@ msgid ""
 "Check this option if you want to see the item start dates (when work can "
 "begin) printed."
 msgstr ""
-"Atzīmējiet opciju, ja vēlaties redzēt izdrukātus ierakstu sākuma datumus "
-"(kad var sākties darbs)."
+"Atzīmējiet opciju, ja vēlaties redzēt izdrukātus vienumu sākuma datumus (kad "
+"var sākt darbu)."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mStartDate)
 #: printing/calprinttodoconfig_base.ui:283
@@ -2938,13 +2937,13 @@ msgstr "&Sākuma datums"
 #: printing/calprinttodoconfig_base.ui:290
 #, kde-format
 msgid "Print item due dates"
-msgstr "Iekļaut ierakstu termiņa datumus"
+msgstr "Drukāt vienumu termiņa datumus"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mDueDate)
 #: printing/calprinttodoconfig_base.ui:293
 #, kde-format
 msgid "Check this option if you want to see the item due dates printed."
-msgstr "Atzīmējiet, ja vēlaties izdrukā redzēt ierakstu termiņus."
+msgstr "Atzīmējiet, ja vēlaties izdrukā redzēt vienumu termiņus."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mDueDate)
 #: printing/calprinttodoconfig_base.ui:296
@@ -2956,7 +2955,7 @@ msgstr "T&ermiņa datums"
 #: printing/calprinttodoconfig_base.ui:306
 #, kde-format
 msgid "Print item completion percentage"
-msgstr "Izdrukāt ieraksta pabeigšanas procentus"
+msgstr "Izdrukāt vienuma pabeigtības procentus"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mPercentComplete)
 #: printing/calprinttodoconfig_base.ui:309
@@ -2965,14 +2964,14 @@ msgid ""
 "Check this option if you want to see the item completion percentage printed "
 "as a number and bar graph."
 msgstr ""
-"Atzīmējiet, ja vēlaties izdrukā redzēt ieraksta uzdevuma pabeigtības "
-"procentuālo izteiksmi kā grafiku un skaitli."
+"Atzīmējiet, ja vēlaties izdrukā redzēt vienuma pabeigtības procentus kā "
+"skaitli un joslu diagrammu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mPercentComplete)
 #: printing/calprinttodoconfig_base.ui:312
 #, kde-format
 msgid "Percentage co&mpleted"
-msgstr "Pro&centu paveikts"
+msgstr "Pabeigtības pro&centi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, sortingOptionsBox)
 #: printing/calprinttodoconfig_base.ui:331
@@ -2996,7 +2995,7 @@ msgstr "Kārtošanas virziens:"
 #: printing/calprinttodoconfig_base.ui:400
 #, kde-format
 msgid "Co&nnect sub-to-dos with its parent"
-msgstr "Savie&not apakšuzdevumos ar to vecākiem"
+msgstr "Savie&not apakšuzdevumus ar to vecākuzdevumu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mStrikeOutCompleted)
 #: printing/calprinttodoconfig_base.ui:410
@@ -3036,7 +3035,7 @@ msgstr "Izdrukāt datumu diapazonu „&Filofax“ formātā, viena nedēļa lap�
 #: printing/calprintweekconfig_base.ui:225
 #, kde-format
 msgid "Print as timeta&ble view, one week per page"
-msgstr "Drukāt &grafika skatu, viena lapa katrai dienai"
+msgstr "Drukāt &grafika skatu, viena nedēļa lapā"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeSplitWeek)
 #: printing/calprintweekconfig_base.ui:232
@@ -3079,7 +3078,7 @@ msgstr "&Gads:"
 #: printing/calprintyearconfig_base.ui:102
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (text), widget (QLabel, mPagesLabel)
 #: printing/calprintyearconfig_base.ui:108
@@ -3186,7 +3185,7 @@ msgstr "Datums:"
 #, kde-format
 msgctxt "<beginDate> - <endDate>"
 msgid "%1 - %2"
-msgstr "%1 — %2"
+msgstr "%1 – %2"
 
 #: templates/event.html:41 templates/event.html:51
 #, kde-format
@@ -3198,7 +3197,7 @@ msgstr "%1"
 #, kde-format
 msgctxt "<beginDateTime> - <endDateTime>"
 msgid "%1 - %2"
-msgstr "%1 — %2"
+msgstr "%1 – %2"
 
 #: templates/event.html:54
 msgid "Time:"
@@ -3208,7 +3207,7 @@ msgstr "Laiks:"
 #, kde-format
 msgctxt "<beginTime> - <endTime>"
 msgid "%1 - %2"
-msgstr "%1 — %2"
+msgstr "%1 – %2"
 
 #: templates/event.html:58
 #, kde-format
@@ -3236,9 +3235,9 @@ msgstr "Izvēles dalībnieki:"
 #: templates/event.html:199 templates/todo.html:198
 msgid "Attachment:"
 msgid_plural "Attachments:"
-msgstr[0] "Piesaistne:"
-msgstr[1] "Piesaistnes:"
-msgstr[2] "Piesaistnes:"
+msgstr[0] "Pielikums:"
+msgstr[1] "Pielikumi:"
+msgstr[2] "Pielikumi:"
 
 #: templates/event.html:212 templates/journal.html:55 templates/todo.html:212
 #, kde-format
@@ -3258,7 +3257,7 @@ msgstr "Versija: %1"
 #: templates/freebusy.html:6
 #, kde-format
 msgid "Busy times in date range %1 - %2:"
-msgstr "Aizņemtie laiki diapazonā %1 — %2:"
+msgstr "Aizņemtie laiki diapazonā %1 – %2:"
 
 #: templates/freebusy.html:9
 msgctxt "tag for busy period list"
@@ -3269,19 +3268,19 @@ msgstr "Aizņemts:"
 #, kde-format
 msgctxt "startDate for duration"
 msgid "%1 for %2"
-msgstr "%1 priekš %2"
+msgstr "%1, ilgums %2"
 
 #: templates/freebusy.html:16
 #, kde-format
 msgctxt "date, fromTime - toTime"
 msgid "%1, %2 - %3"
-msgstr "%1, %2 — %3"
+msgstr "%1, %2 – %3"
 
 #: templates/freebusy.html:18
 #, kde-format
 msgctxt "fromDateTime - endDateTime"
 msgid "%1 - %2"
-msgstr "%1 — %2"
+msgstr "%1 – %2"
 
 #: templates/incidence_header.html:10
 msgid "Recurring incidence"
@@ -3335,7 +3334,7 @@ msgstr "Atlasīt kalendāru"
 #: utils.cpp:250
 #, kde-format
 msgid "Select the calendar where this item will be stored."
-msgstr "Atlasīt kalendāru, kurā vēlaties uzglabāt šo vienumu."
+msgstr "Atlasiet kalendāru, kurā tiks glabāts šis vienums."
 
 #: utils.cpp:354
 #, kde-format
