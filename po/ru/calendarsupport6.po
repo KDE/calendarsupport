@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: akonadi-kcal\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-11-11 22:59+0200\n"
+"PO-Revision-Date: 2026-12-19 09:15+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -3035,7 +3035,7 @@ msgstr "&Показывать соединительные линии между
 #: printing/calprinttodoconfig_base.ui:410
 #, kde-format
 msgid "Stri&ke out completed to-do summaries"
-msgstr "За&черкивать заголовки завершённых задач"
+msgstr "За&чёркивать заголовки завершённых задач"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: printing/calprintweekconfig_base.ui:17
