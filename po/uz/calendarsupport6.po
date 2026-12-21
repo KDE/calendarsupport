@@ -3,14 +3,15 @@
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2004, 2006.
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 03:43+0000\n"
 "PO-Revision-Date: 2006-12-17 13:34+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -20,24 +21,23 @@ msgstr ""
 
 #, kde-format
 msgid "Anonymous"
-msgstr ""
+msgstr "Anonim"
 
 #, kde-format
 msgid "nobody@nowhere"
-msgstr ""
+msgstr "nobody@nowhere"
 
 #: archivedialog.cpp:42
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "Archive/Delete Past Events and To-dos"
-msgstr "Hodisani &oʻchirish"
+msgstr "Ötgan tadbirlar va vazifalarni arxivlaş/öçiriş"
 
 #: archivedialog.cpp:49
-#, fuzzy, kde-format
-#| msgid "&Archive"
+#, kde-format
 msgctxt "@action:button"
 msgid "&Archive"
-msgstr "&Arxivlash"
+msgstr "&Arxiv"
 
 #: archivedialog.cpp:61
 #, kde-kuit-format
@@ -47,6 +47,9 @@ msgid ""
 "current calendar. If the archive file already exists they will be added. "
 "(<link url=\"#\">How to restore</link>)"
 msgstr ""
+"Arxivlaş eski elementlarni berilgan faylga saqlaydi va söngra joriy "
+"taqvimdan öçiradi. Agar arxiv fayli allaqaçon mavjud bölsa, ular qöşiladi. "
+"(<link url=\"#\">Qanday tiklaş mumkin</link>)"
 
 #: archivedialog.cpp:66
 #, kde-format
@@ -56,18 +59,21 @@ msgid ""
 "function. You can view an archive by opening it like you would any other "
 "calendar. It is not saved in a special format, but as vCalendar."
 msgstr ""
+"Taqvimingizga arxivni qöşiş uçun «Taqvimni birlaştiriş» funksiyasidan "
+"foydalaning. Arxivni boşqa har qanday taqvim kabi oçiş orqali körişingiz "
+"mumkin. U maxsus formatda emas, balki vCalendar sifatida saqlanadi."
 
 #: archivedialog.cpp:81
 #, kde-format
 msgctxt "@option:radio"
 msgid "Archive now items older than:"
-msgstr ""
+msgstr "Quyidagidan eskiroq elementlarni hozir arxivlaş:"
 
 #: archivedialog.cpp:82
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable one time archiving or purging of older items"
-msgstr ""
+msgstr "Eski elementlarni bir martalik arxivlaş yoki tozalaşni yoqiş"
 
 #: archivedialog.cpp:84
 #, kde-format
@@ -77,12 +83,16 @@ msgid ""
 "be archived or purged. The items will be archived unless the \"Delete only\" "
 "option is enabled; else the items will be purged and not saved."
 msgstr ""
+"Agar uşbu katakçani belgilasangiz, körsatilgan muddatdan eskiroq tadbirlar "
+"va vazifalar arxivlanadi yoki tozalanadi. «Faqat öçiriş, saqlamaslik» "
+"parametri yoqilmagan bölsa, elementlar arxivlanadi; aks holda elementlar "
+"tozalanadi va saqlanmaydi."
 
 #: archivedialog.cpp:92
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the one time archiving cut-off date"
-msgstr ""
+msgstr "Bir martalik arxivlaş çegara sanasini belgilang"
 
 #: archivedialog.cpp:94
 #, kde-format
@@ -92,18 +102,21 @@ msgid ""
 "will be saved and deleted, the newer (and events exactly on that date) will "
 "be kept."
 msgstr ""
+"Elementlar qaysi sanadan oldin arxivlanişi kerakligini belgilovçi sana. "
+"Barça eskiroq tadbirlar va vazifalar saqlanadi va öçiriladi, yangiroqlari "
+"(va aynan öşa sanadagi tadbirlar) esa saqlab qolinadi."
 
 #: archivedialog.cpp:106
 #, kde-format
 msgctxt "@option:radio"
 msgid "Automaticall&y archive items older than:"
-msgstr ""
+msgstr "Quyidagidan eskiroq elementlarni &avtomatik arxivlaş:"
 
 #: archivedialog.cpp:107
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable automatic archiving or purging of older items"
-msgstr ""
+msgstr "Eski elementlarni avtomatik arxivlaş yoki tozalaşni yoqiş"
 
 #: archivedialog.cpp:109
 #, kde-format
@@ -113,12 +126,15 @@ msgid ""
 "and to-dos have to be archived; this means you will not need to use this "
 "dialog box again, except to change the settings."
 msgstr ""
+"Agar uşbu funksiya yoqilgan bölsa, dastur tadbirlar va vazifalarni arxivlaş "
+"kerakligini muntazam tekşirib turadi; bu sozlamalarni özgartirişdan taşqari "
+"uşbu muloqot oynasidan qayta foydalanişingiz şart emasligini anglatadi."
 
 #: archivedialog.cpp:122
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the archival age in days, weeks or months"
-msgstr ""
+msgstr "Arxivlaş muddatini kunlar, haftalar yoki oylarda belgilang"
 
 #: archivedialog.cpp:124
 #, kde-format
@@ -127,59 +143,58 @@ msgid ""
 "The age of the events and to-dos to archive. All older items will be saved "
 "and deleted, the newer will be kept."
 msgstr ""
+"Arxivlanadigan tadbirlar va vazifalarning muddati. Barça eskiroq elementlar "
+"saqlanadi va öçiriladi, yangiroqlari esa saqlab qolinadi."
 
 #: archivedialog.cpp:129
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the units for the automatic archive age"
-msgstr ""
+msgstr "Avtomatik arxivlaş muddati uçun birliklarni belgilang"
 
 #: archivedialog.cpp:130
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select the time units (days, weeks or months) for automatic archiving."
 msgstr ""
+"Avtomatik arxivlaş uçun vaqt birliklarini (kunlar, haftalar yoki oylar) "
+"tanlang."
 
 #: archivedialog.cpp:132
-#, fuzzy, kde-format
-#| msgid "Day(s)"
+#, kde-format
 msgctxt "@item:inlistbox expires in daily units"
 msgid "Day(s)"
 msgstr "Kun"
 
 #: archivedialog.cpp:133
-#, fuzzy, kde-format
-#| msgid "Week(s)"
+#, kde-format
 msgctxt "@item:inlistbox expiration in weekly units"
 msgid "Week(s)"
 msgstr "Hafta"
 
 #: archivedialog.cpp:134
-#, fuzzy, kde-format
-#| msgid "Month(s)"
+#, kde-format
 msgctxt "@item:inlistbox expiration in monthly units"
 msgid "Month(s)"
 msgstr "Oy"
 
 #: archivedialog.cpp:139
-#, fuzzy, kde-format
-#| msgid "Archive &file:"
+#, kde-format
 msgctxt "@label"
 msgid "Archive &file:"
-msgstr "Ar&xiv fayli:"
+msgstr "Arxiv &fayli:"
 
 #: archivedialog.cpp:143
-#, fuzzy, kde-format
-#| msgid "*.ics|iCalendar Files"
+#, kde-format
 msgctxt "@label filter for KUrlRequester"
 msgid "iCalendar Files (*.ics)"
-msgstr "*.ics|iCalendar fayllar"
+msgstr "iCalendar fayllari (*.ics)"
 
 #: archivedialog.cpp:144
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the location of the archive"
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr "Arxiv joylaşuvini belgilang"
 
 #: archivedialog.cpp:146
 #, kde-format
@@ -190,12 +205,17 @@ msgid ""
 "modified or deleted. You can later load or merge the file like any other "
 "calendar. It is not saved in a special format, it uses the iCalendar format."
 msgstr ""
+"Arxiv faylining yöli. Tadbirlar va vazifalar belgilangan faylga qöşiladi, "
+"şuning uçun faylda allaqaçon mavjud bölgan har qanday tadbirlar "
+"özgartirilmaydi va öçirilmaydi. Keyinroq faylni boşqa har qanday taqvim kabi "
+"yuklaşingiz yoki birlaştirişingiz mumkin. U maxsus formatda saqlanmaydi, "
+"iCalendar formatidan foydalanadi."
 
 #: archivedialog.cpp:155
 #, kde-format
 msgctxt "@title:group"
 msgid "Type of Items to Archive"
-msgstr ""
+msgstr "Arxivlanadigan elementlar turi"
 
 #: archivedialog.cpp:157
 #, kde-format
@@ -205,20 +225,21 @@ msgid ""
 "they ended before the date given above; to-dos are archived if they were "
 "finished before the date."
 msgstr ""
+"Bu yerda qaysi elementlar arxivlanişi kerakligini tanlaşingiz mumkin. Agar "
+"tadbirlar yuqorida berilgan sanadan oldin tugagan bölsa, ular arxivlanadi; "
+"vazifalar esa uşbu sanadan oldin yakunlangan bölsa arxivlanadi."
 
 #: archivedialog.cpp:165
-#, fuzzy, kde-format
-#| msgid "Archive events"
+#, kde-format
 msgctxt "@option:check"
 msgid "Archive &Events"
-msgstr "Hodisalarni arxivlash"
+msgstr "&Tadbirlarni arxivlaş"
 
 #: archivedialog.cpp:166
-#, fuzzy, kde-format
-#| msgid "Archive events"
+#, kde-format
 msgctxt "@option:check"
 msgid "Archive or purge events"
-msgstr "Hodisalarni arxivlash"
+msgstr "Tadbirlarni arxivlaş yoki tozalaş"
 
 #: archivedialog.cpp:167
 #, kde-format
@@ -227,20 +248,20 @@ msgid ""
 "Select this option to archive events if they ended before the date given "
 "above."
 msgstr ""
+"Yuqorida berilgan sanadan oldin tugagan tadbirlarni arxivlaş uçun uşbu "
+"parametrni tanlang."
 
 #: archivedialog.cpp:170
-#, fuzzy, kde-format
-#| msgid "Hide co&mpleted to-dos"
+#, kde-format
 msgctxt "@option:check"
 msgid "Archive Completed &To-dos"
-msgstr "Ba&jarilgan vazifalarni bekitish"
+msgstr "Yakunlangan &vazifalarni arxivlaş"
 
 #: archivedialog.cpp:171
-#, fuzzy, kde-format
-#| msgid "Hide co&mpleted to-dos"
+#, kde-format
 msgctxt "@option:check"
 msgid "Archive or purge completed to-dos"
-msgstr "Ba&jarilgan vazifalarni bekitish"
+msgstr "Yakunlangan vazifalarni arxivlaş yoki tozalaş"
 
 #: archivedialog.cpp:173
 #, kde-format
@@ -249,18 +270,20 @@ msgid ""
 "Select this option to archive to-dos if they were completed before the date "
 "given above."
 msgstr ""
+"Yuqorida berilgan sanadan oldin yakunlangan vazifalarni arxivlaş uçun uşbu "
+"parametrni tanlang."
 
 #: archivedialog.cpp:177
 #, kde-format
 msgctxt "@option:check"
 msgid "&Delete only, do not save"
-msgstr ""
+msgstr "&Faqat öçiriş, saqlamaslik"
 
 #: archivedialog.cpp:178
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Purge the old items without saving them"
-msgstr ""
+msgstr "Eski elementlarni saqlamasdan tozalaş"
 
 #: archivedialog.cpp:180
 #, kde-format
@@ -269,23 +292,25 @@ msgid ""
 "Select this option to delete old events and to-dos without saving them. It "
 "is not possible to recover the events later."
 msgstr ""
+"Eski tadbirlar va vazifalarni saqlamasdan öçiriş uçun uşbu parametrni "
+"tanlang. Keyinroq tadbirlarni tiklaşning iloji yöq."
 
 #: archivedialog.cpp:241
 #, kde-format
 msgctxt "@info"
 msgid "The archive file name is not valid."
-msgstr ""
+msgstr "Arxiv faylining nomi töğri emas."
 
 #: attachmenthandler.cpp:101
 #, kde-format
 msgid "No attachment named \"%1\" found in the incidence."
-msgstr ""
+msgstr "Hodisada «%1» nomli biriktirma topilmadi."
 
 #: attachmenthandler.cpp:112
 #, kde-format
 msgid ""
 "The attachment \"%1\" is a web link that is inaccessible from this computer. "
-msgstr ""
+msgstr "«%1» biriktirmasi uşbu kompyuterdan kirib bölmaydigan veb-havoladir. "
 
 #: attachmenthandler.cpp:128
 #, kde-format
@@ -293,37 +318,36 @@ msgid ""
 "The calendar invitation stored in this email message is broken in some way. "
 "Unable to continue."
 msgstr ""
+"Uşbu elektron poçta xabarida saqlangan taqvim taklifnomasi qandaydir tarzda "
+"buzilgan. Davom etiş imkonsiz."
 
 #: attachmenthandler.cpp:189 attachmenthandler.cpp:244
 #, kde-format
 msgid "Unable to create a temporary file for the attachment."
-msgstr ""
+msgstr "Biriktirma uçun vaqtinça fayl yaratib bölmadi."
 
 #: attachmenthandler.cpp:222
-#, fuzzy, kde-format
-#| msgid "Attach&ments"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save Attachment"
-msgstr "&Ilovalar"
+msgstr "Biriktirmani saqlaş"
 
 #: cellitem.cpp:38
 #, kde-kuit-format
 msgid "<placeholder>undefined</placeholder>"
-msgstr ""
+msgstr "<placeholder>aniqlanmagan</placeholder>"
 
 #: eventarchiver.cpp:127
-#, fuzzy, kde-format
-#| msgid "There are no items before %1"
+#, kde-format
 msgctxt "@info"
 msgid "There are no items before %1"
-msgstr "%1'dan oldin hech narsa yoʻq"
+msgstr "%1 dan oldin heç qanday element yöq"
 
 #: eventarchiver.cpp:128
-#, fuzzy, kde-format
-#| msgid "&Archive"
+#, kde-format
 msgctxt "@title:window"
 msgid "Archive"
-msgstr "&Arxivlash"
+msgstr "Arxiv"
 
 #: eventarchiver.cpp:159
 #, kde-format
@@ -332,481 +356,455 @@ msgid ""
 "Delete all items before %1 without saving?\n"
 "The following items will be deleted:"
 msgstr ""
+"%1 dan oldingi barça elementlar saqlanmasdan öçirilsinmi?\n"
+"Quyidagi elementlar öçiriladi:"
 
 #: eventarchiver.cpp:163
-#, fuzzy, kde-format
-#| msgid "Delete Old Items"
+#, kde-format
 msgctxt "@title:window"
 msgid "Delete Old Items"
-msgstr "Eski narsalarni olib tashlash"
+msgstr "Eski elementlarni öçiriş"
 
 #: eventarchiver.cpp:276
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
-msgstr "Nomaʼlum"
+msgstr "Sababi nomaʼlum"
 
 #: eventarchiver.cpp:278
-#, fuzzy, kde-format
-#| msgid "Cannot write archive file %1."
+#, kde-format
 msgctxt "@info"
 msgid "Cannot write archive file %1. %2"
-msgstr "%1 arxiv faylini yozib boʻlmadi."
+msgstr "%1 arxiv faylini yozib bölmadi. %2"
 
 #: eventarchiver.cpp:289
-#, fuzzy, kde-format
-#| msgid "Cannot write archive file %1."
+#, kde-format
 msgctxt "@info"
 msgid "Cannot write archive. %1"
-msgstr "%1 arxiv faylini yozib boʻlmadi."
+msgstr "Arxivni yozib bölmadi. %1"
 
 #: eventarchiver.cpp:298
-#, fuzzy, kde-format
-#| msgid "Archive events"
+#, kde-format
 msgctxt "@info/plain"
 msgid "Archiving events"
-msgstr "Hodisalarni arxivlash"
+msgstr "Tadbirlar arxivlanmoqda"
 
 #: freebusymodel/freebusycalendar.cpp:110
-#, fuzzy, kde-format
-#| msgid "Free"
+#, kde-format
 msgid "Free"
-msgstr "Boʻsh"
+msgstr "Böş"
 
 #: freebusymodel/freebusycalendar.cpp:113
-#, fuzzy, kde-format
-#| msgid "Busy"
+#, kde-format
 msgid "Busy"
 msgstr "Band"
 
 #: freebusymodel/freebusycalendar.cpp:116
 #, kde-format
 msgid "Unavailable"
-msgstr ""
+msgstr "Mavjud emas"
 
 #: freebusymodel/freebusycalendar.cpp:119
 #, kde-format
 msgid "Tentative"
-msgstr ""
+msgstr "Taxminiy"
 
 #: freebusymodel/freebusycalendar.cpp:122
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgid "Unknown"
 msgstr "Nomaʼlum"
 
 #: freebusymodel/freebusyitemmodel.cpp:215
-#, fuzzy, kde-format
-#| msgid "Atte&ndees"
+#, kde-format
 msgid "Attendee"
-msgstr "&Qatnashuvchilar"
+msgstr "Qatnaşuvçi"
 
 #: freebusymodel/freeperiodmodel.cpp:126
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "@label Day of the week name, example: Monday,"
 msgid "%1,"
-msgstr "%1 %2"
+msgstr "%1,"
 
 #: freebusymodel/freeperiodmodel.cpp:143
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@label A time period duration. It is preceded/followed (based on the "
 "orientation) by the name of the week, see the message above. example: 12 "
 "June, 8:00am to 9:30am"
 msgid "%1 %2, %3 to %4"
-msgstr "%1 %2"
+msgstr "%1 %2, %3 dan %4 gaça"
 
 #: freebusymodel/freeperiodmodel.cpp:164
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@label A time period duration. KLocale is used to format the components. "
 "example: Monday, 12 June, 8:00am to 9:30am"
 msgid "%1, %2 %3, %4 to %5"
-msgstr "%1 %2"
+msgstr "%1, %2 %3, %4 dan %5 gaça"
 
 #: freebusymodel/freeperiodmodel.cpp:178
-#, fuzzy, kde-format
-#| msgid "Working Hours"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Free Period"
-msgstr "Ish vaqti"
+msgstr "Böş vaqt"
 
 #: freebusymodel/freeperiodmodel.cpp:180
-#, fuzzy, kde-format
-#| msgid "&Start:"
+#, kde-format
 msgctxt "@info:tooltip period start time"
 msgid "Start:"
-msgstr "&Boshi:"
+msgstr "Boşlanişi:"
 
 #: freebusymodel/freeperiodmodel.cpp:183
-#, fuzzy, kde-format
-#| msgid "&End:"
+#, kde-format
 msgctxt "@info:tooltip period end time"
 msgid "End:"
-msgstr "&Oxiri:"
+msgstr "Tugaşi:"
 
 #: freebusymodel/freeperiodmodel.cpp:186
-#, fuzzy, kde-format
-#| msgid "Duration: "
+#, kde-format
 msgctxt "@info:tooltip period duration"
 msgid "Duration:"
-msgstr "Davom etishi: "
+msgstr "Davom etişi:"
 
 #: incidenceformatter.cpp:283
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "latitude longitude"
 msgid "%1 %2"
 msgstr "%1 %2"
 
 #: incidenceformatter.cpp:343
-#, fuzzy, kde-format
-#| msgid "New &Journal..."
+#, kde-format
 msgid "Show mail"
-msgstr "Yangi &kundalik"
+msgstr "Xatni körsatiş"
 
 #: incidenceformatter.cpp:595
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "hours part of duration"
 msgid "1 hour "
 msgid_plural "%1 hours "
-msgstr[0] "1 soat"
+msgstr[0] "1 soat "
+msgstr[1] "%1 soat "
 
 #: incidenceformatter.cpp:599
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "minutes part duration"
 msgid "1 minute "
 msgid_plural "%1 minutes "
-msgstr[0] "1 daqiqa"
+msgstr[0] "1 daqiqa "
+msgstr[1] "%1 daqiqa "
 
 #: incidenceformatter.cpp:603
 #, kde-format
 msgctxt "seconds part of duration"
 msgid "1 second"
 msgid_plural "%1 seconds"
-msgstr[0] ""
+msgstr[0] "1 soniya"
+msgstr[1] "%1 soniya"
 
 #: incidenceformatter.cpp:765
 #, kde-format
 msgctxt "Event start"
 msgid "<i>From:</i> %1"
-msgstr ""
+msgstr "<i>Boşlanişi:</i> %1"
 
 #: incidenceformatter.cpp:767
 #, kde-format
 msgctxt "Event end"
 msgid "<i>To:</i> %1"
-msgstr ""
+msgstr "<i>Tugaşi:</i> %1"
 
 #: incidenceformatter.cpp:769
 #, kde-format
 msgctxt "datetime range for event"
 msgid "<i>Date:</i> %1 - %2"
-msgstr ""
+msgstr "<i>Sana:</i> %1 - %2"
 
 #: incidenceformatter.cpp:772 incidenceformatter.cpp:850
 #, kde-format
 msgid "<i>Date:</i> %1"
-msgstr ""
+msgstr "<i>Sana:</i> %1"
 
 #: incidenceformatter.cpp:778
 #, kde-format
 msgctxt "time for event"
 msgid "<i>Time:</i> %1"
-msgstr ""
+msgstr "<i>Vaqt:</i> %1"
 
 #: incidenceformatter.cpp:780
 #, kde-format
 msgctxt "time range for event"
 msgid "<i>Time:</i> %1 - %2"
-msgstr ""
+msgstr "<i>Vaqt:</i> %1 - %2"
 
 #: incidenceformatter.cpp:813
-#, fuzzy, kde-format
-#| msgid "Start: %1"
+#, kde-format
 msgctxt "To-do's start date"
 msgid "<i>Start:</i> %1"
-msgstr "Boshi: %1"
+msgstr "<i>Boşlanişi:</i> %1"
 
 #: incidenceformatter.cpp:816
 #, kde-format
 msgctxt "To-do's due date"
 msgid "<i>Due:</i> %1"
-msgstr ""
+msgstr "<i>Muddati:</i> %1"
 
 #: incidenceformatter.cpp:823
-#, fuzzy, kde-format
-#| msgid "&Priority:"
+#, kde-format
 msgctxt "To-do's priority number"
 msgid "<i>Priority:</i> %1"
-msgstr "&Muhimlik darajasi:"
+msgstr "<i>Muhimlik:</i> %1"
 
 #: incidenceformatter.cpp:828
-#, fuzzy, kde-format
-#| msgid "Complete"
+#, kde-format
 msgctxt "To-do's completed date"
 msgid "<i>Completed:</i> %1"
-msgstr "Bajarilgan"
+msgstr "<i>Yakunlandi:</i> %1"
 
 #: incidenceformatter.cpp:839
 #, kde-format
 msgctxt "To-do's percent complete:"
 msgid "<i>Percent Done:</i> %1%"
-msgstr ""
+msgstr "<i>Bajarilgan foiz:</i> %1%"
 
 #: incidenceformatter.cpp:858
 #, kde-format
 msgid "<i>Period start:</i> %1"
-msgstr ""
+msgstr "<i>Davr boşlanişi:</i> %1"
 
 #: incidenceformatter.cpp:859
 #, kde-format
 msgid "<i>Period end:</i> %1"
-msgstr ""
+msgstr "<i>Davr tugaşi:</i> %1"
 
 #: incidenceformatter.cpp:884 templates/freebusy.html:5
 #, kde-format
 msgid "Free/Busy information for %1"
-msgstr ""
+msgstr "%1 uçun böş/bandlik maʼlumoti"
 
 #: incidenceformatter.cpp:904
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "attendee name (attendee status)"
 msgid "%1 (%2)"
-msgstr "%1 %2"
+msgstr "%1 (%2)"
 
 #: incidenceformatter.cpp:906
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgid "%1"
-msgstr "%1 %2"
+msgstr "%1"
 
 #: incidenceformatter.cpp:932 incidenceformatter.cpp:1071
-#, fuzzy, kde-format
-#| msgid "Edit..."
+#, kde-format
 msgctxt "ellipsis"
 msgid "..."
-msgstr "Tahrirlash"
+msgstr "..."
 
 #: incidenceformatter.cpp:952
-#, fuzzy, kde-format
+#, kde-format
 msgid " (delegated by %1)"
-msgstr "%1'ni oʻchirish"
+msgstr " (%1 tomonidan vakolat berilgan)"
 
 #: incidenceformatter.cpp:955
-#, fuzzy, kde-format
+#, kde-format
 msgid " (delegated to %1)"
-msgstr "%1'ni oʻchirish"
+msgstr " (%1 ga vakolat berilgan)"
 
 #: incidenceformatter.cpp:975 templates/event.html:127 templates/todo.html:105
-#, fuzzy, kde-format
+#, kde-format
 msgid "Organizer:"
-msgstr "Tashkil etuvchi: %1"
+msgstr "Taşkilotçi:"
 
 #: incidenceformatter.cpp:986 templates/event.html:139 templates/todo.html:117
 #, kde-format
 msgid "Chair:"
-msgstr ""
+msgstr "Rais:"
 
 #: incidenceformatter.cpp:993 templates/event.html:152 templates/todo.html:130
 #, kde-format
 msgid "Required Participants:"
-msgstr ""
+msgstr "Majburiy qatnaşuvçilar:"
 
 #: incidenceformatter.cpp:1000
 #, kde-format
 msgid "Optional Participants:"
-msgstr ""
+msgstr "Ixtiyoriy qatnaşuvçilar:"
 
 #: incidenceformatter.cpp:1007 templates/event.html:178 templates/todo.html:156
 #, kde-format
 msgid "Observers:"
-msgstr ""
+msgstr "Kuzatuvçilar:"
 
 #: incidenceformatter.cpp:1029 templates/event.html:13
 #: templates/journal.html:14 templates/todo.html:14
-#, fuzzy, kde-format
-#| msgid "Calendar"
+#, kde-format
 msgid "Calendar:"
-msgstr "Kalendar"
+msgstr "Taqvim:"
 
 #: incidenceformatter.cpp:1037 templates/event.html:21 templates/todo.html:22
-#, fuzzy, kde-format
+#, kde-format
 msgid "Location:"
-msgstr "&Manzil:"
+msgstr "Manzil:"
 
 #: incidenceformatter.cpp:1043
 #, kde-format
 msgid "Map Coordinates:"
-msgstr ""
+msgstr "Xarita koordinatalari:"
 
 #: incidenceformatter.cpp:1050 templates/event.html:67 templates/todo.html:61
-#, fuzzy, kde-format
-#| msgid "Duration: "
+#, kde-format
 msgid "Duration:"
-msgstr "Davom etishi: "
+msgstr "Davom etişi:"
 
 #: incidenceformatter.cpp:1056 incidenceformatter.cpp:1062
 #: templates/event.html:75 templates/todo.html:69
-#, fuzzy, kde-format
-#| msgid "Resources"
+#, kde-format
 msgid "Recurrence:"
-msgstr "Manbalar"
+msgstr "Takrorlaniş:"
 
 #: incidenceformatter.cpp:1063 templates/todo.html:71
-#, fuzzy, kde-format
-#| msgid "E&xceptions"
+#, kde-format
 msgid "Exception"
-msgstr "Qoidadan t&ashqari holatlar"
+msgstr "Istisno"
 
 #: incidenceformatter.cpp:1079 printing/calprintdefaultplugins.cpp:439
 #: templates/event.html:103 templates/journal.html:30 templates/todo.html:81
-#, fuzzy, kde-format
+#, kde-format
 msgid "Description:"
-msgstr "&Taʼrifi"
+msgstr "Tavsifi:"
 
 #: incidenceformatter.cpp:1086 templates/event.html:111
 #: templates/journal.html:38 templates/todo.html:89
 #, kde-format
 msgid "Comment:"
 msgid_plural "Comments:"
-msgstr[0] ""
+msgstr[0] "Izoh:"
+msgstr[1] "Izohlar:"
 
 #: incidenceformatter.cpp:1105 templates/event.html:119 templates/todo.html:97
-#, fuzzy, kde-format
-#| msgid "&Reminder:"
+#, kde-format
 msgid "Reminder:"
 msgid_plural "Reminders:"
-msgstr[0] "&Esga solish:"
+msgstr[0] "Eslatma:"
+msgstr[1] "Eslatmalar:"
 
 #: incidenceformatter.cpp:1133 templates/event.html:191
 #: templates/journal.html:46 templates/todo.html:169
 #, kde-format
 msgid "Tag:"
 msgid_plural "Tags:"
-msgstr[0] ""
+msgstr[0] "Teg:"
+msgstr[1] "Teglar:"
 
 #: incidenceformatter.cpp:1172 incidenceformatter.cpp:1198
 #: incidenceformatter.cpp:1210 printing/calprintdefaultplugins.cpp:349
-#, fuzzy, kde-format
+#, kde-format
 msgid "1 day"
 msgid_plural "%1 days"
 msgstr[0] "1 kun"
+msgstr[1] "%1 kun"
 
 #: incidenceformatter.cpp:1178 printing/calprintdefaultplugins.cpp:352
-#, fuzzy, kde-format
+#, kde-format
 msgid "1 hour"
 msgid_plural "%1 hours"
 msgstr[0] "1 soat"
+msgstr[1] "%1 soat"
 
 #: incidenceformatter.cpp:1184 printing/calprintdefaultplugins.cpp:355
-#, fuzzy, kde-format
+#, kde-format
 msgid "1 minute"
 msgid_plural "%1 minutes"
 msgstr[0] "1 daqiqa"
+msgstr[1] "%1 daqiqa"
 
 #: incidenceformatter.cpp:1201
-#, fuzzy, kde-format
-#| msgid "every "
+#, kde-format
 msgid "forever"
-msgstr "har "
+msgstr "muddatsiz"
 
 #: incidenceformatter.cpp:1243
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "N days/hours/minutes before the start datetime"
 msgid "%1 before the start"
-msgstr "Ishga tushirilmasin"
+msgstr "boşlanişidan %1 oldin"
 
 #: incidenceformatter.cpp:1245
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "N days/hours/minutes after the start datetime"
 msgid "%1 after the start"
-msgstr "Ishga tushirilmasin"
+msgstr "boşlanişidan %1 keyin"
 
 #: incidenceformatter.cpp:1256
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "N days/hours/minutes before the due datetime"
 msgid "%1 before the to-do is due"
-msgstr "Ishga tushirilmasin"
+msgstr "vazifa muddatidan %1 oldin"
 
 #: incidenceformatter.cpp:1258
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "N days/hours/minutes before the end datetime"
 msgid "%1 before the end"
-msgstr "Ishga tushirilmasin"
+msgstr "tugaşidan %1 oldin"
 
 #: incidenceformatter.cpp:1262
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "N days/hours/minutes after the due datetime"
 msgid "%1 after the to-do is due"
-msgstr "Ishga tushirilmasin"
+msgstr "vazifa muddatidan %1 keyin"
 
 #: incidenceformatter.cpp:1264
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "N days/hours/minutes after the end datetime"
 msgid "%1 after the end"
-msgstr "Ishga tushirilmasin"
+msgstr "tugaşidan %1 keyin"
 
 #: incidenceformatter.cpp:1282
-#, fuzzy, kde-format
-#| msgid "Edit %1"
+#, kde-format
 msgctxt "reminder occurs at datetime"
 msgid "at %1"
-msgstr "%1'ni tahrirlash"
+msgstr "%1 da"
 
 #: incidenceformatter.cpp:1289
-#, fuzzy, kde-format
+#, kde-format
 msgid "repeats once"
 msgid_plural "repeats %1 times"
-msgstr[0] "Qaytarish"
+msgstr[0] "bir marta takrorlanadi"
+msgstr[1] "%1 marta takrorlanadi"
 
 #: incidenceformatter.cpp:1290
 #, kde-format
 msgctxt "interval is N days/hours/minutes"
 msgid "interval is %1"
-msgstr ""
+msgstr "oraliq — %1"
 
 #: incidenceformatter.cpp:1291
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "(repeat string, interval string)"
 msgid "(%1, %2)"
-msgstr "%1 %2"
+msgstr "(%1, %2)"
 
 #: incidenceformatter.cpp:1296
 #, kde-format
 msgctxt "alarm is disabled"
 msgid "disabled"
-msgstr ""
+msgstr "öçirilgan"
 
 #: incidenceformatter.cpp:1300
-#, fuzzy, kde-format
-#| msgid "Audio"
+#, kde-format
 msgctxt "alarm will play a sound"
 msgid "audio"
-msgstr "Audio"
+msgstr "audio"
 
 #: incidenceformatter.cpp:1303
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "the reminder string with its types list"
 msgid "%1 (%2)"
-msgstr "%1 %2"
+msgstr "%1 (%2)"
 
 #. i18n: ectx: label, entry (EmailControlCenter), group (Personal Settings)
 #: kcalprefs.kcfg:9
 #, kde-format
 msgid "Use email settings from System Settings"
-msgstr ""
+msgstr "Tizim sozlamalaridagi elektron poçta sozlamalaridan foydalaniş"
 
 #. i18n: ectx: whatsthis, entry (EmailControlCenter), group (Personal Settings)
 #: kcalprefs.kcfg:10
@@ -816,6 +814,10 @@ msgid ""
 "“Users” module in System Settings. Uncheck this box to be able to specify "
 "your full name and e-mail."
 msgstr ""
+"Tizim sozlamalarining «Foydalanuvçilar» modulida belgilangan KDE miqyosidagi "
+"elektron poçta sozlamalaridan foydalaniş uçun uşbu katakçani belgilang. "
+"Töliq ismingiz va elektron poçta manzilingizni belgilay oliş uçun belgini "
+"olib taşlang."
 
 #. i18n: ectx: label, entry (EventSecrecyPolicy), group (Personal Settings)
 #: kcalprefs.kcfg:14
@@ -829,7 +831,7 @@ msgstr "Hodisalar:"
 #: kcalprefs.kcfg:17 kcalprefs.kcfg:32 kcalprefs.kcfg:47
 #, kde-format
 msgid "Public (accessible to everyone)"
-msgstr ""
+msgstr "Ommaviy (hamma uçun oçiq)"
 
 #. i18n: ectx: label, entry (EventSecrecyPolicy), group (Personal Settings)
 #. i18n: ectx: label, entry (TodoSecrecyPolicy), group (Personal Settings)
@@ -837,7 +839,7 @@ msgstr ""
 #: kcalprefs.kcfg:20 kcalprefs.kcfg:35 kcalprefs.kcfg:50
 #, kde-format
 msgid "Confidential (accessible to you and select others)"
-msgstr ""
+msgstr "Maxfiy (siz va tanlangan boşqalar uçun oçiq)"
 
 #. i18n: ectx: label, entry (EventSecrecyPolicy), group (Personal Settings)
 #. i18n: ectx: label, entry (TodoSecrecyPolicy), group (Personal Settings)
@@ -845,27 +847,25 @@ msgstr ""
 #: kcalprefs.kcfg:23 kcalprefs.kcfg:38 kcalprefs.kcfg:53
 #, kde-format
 msgid "Private (accessible to you only)"
-msgstr ""
+msgstr "Şaxsiy (faqat siz uçun oçiq)"
 
 #. i18n: ectx: label, entry (TodoSecrecyPolicy), group (Personal Settings)
 #: kcalprefs.kcfg:29
-#, fuzzy, kde-format
-#| msgid "To-dos"
+#, kde-format
 msgid "To-dos:"
-msgstr "Vazifalar"
+msgstr "Vazifalar:"
 
 #. i18n: ectx: label, entry (JournalSecrecyPolicy), group (Personal Settings)
 #: kcalprefs.kcfg:44
-#, fuzzy, kde-format
-#| msgid "New &Journal..."
+#, kde-format
 msgid "Journals:"
-msgstr "Yangi &kundalik"
+msgstr "Jurnallar:"
 
 #. i18n: ectx: label, entry (StartTime), group (Default Datetimes)
 #: kcalprefs.kcfg:62
 #, kde-format
 msgid "Default appointment time"
-msgstr "Andoza uchrashuv vaqti"
+msgstr "Andoza uçraşuv vaqti"
 
 #. i18n: ectx: whatsthis, entry (StartTime), group (Default Datetimes)
 #: kcalprefs.kcfg:63
@@ -874,12 +874,14 @@ msgid ""
 "Enter the default time for events here. The default is used if you do not "
 "supply a start time."
 msgstr ""
+"Tadbirlar uçun andoza vaqtni şu yerga kiriting. Agar boşlaniş vaqtini "
+"bermasangiz, andoza qiymat işlatiladi."
 
 #. i18n: ectx: label, entry (DefaultDuration), group (Default Datetimes)
 #: kcalprefs.kcfg:67
 #, kde-format
 msgid "Default duration of new appointment (HH:MM)"
-msgstr "Yangi uchrashuvning andoza davom etish vaqti (SS:DD)"
+msgstr "Yangi uçraşuvning andoza davom etiş vaqti (SS:DD)"
 
 #. i18n: ectx: whatsthis, entry (DefaultDuration), group (Default Datetimes)
 #: kcalprefs.kcfg:68
@@ -888,13 +890,14 @@ msgid ""
 "Enter default duration for events here. The default is used if you do not "
 "supply an end time."
 msgstr ""
+"Tadbirlar uçun andoza davomiylikni şu yerga kiriting. Agar tugaş vaqtini "
+"bermasangiz, andoza qiymat işlatiladi."
 
 #. i18n: ectx: label, entry (defaultAudioFileReminders), group (Default Datetimes)
 #: kcalprefs.kcfg:72
-#, fuzzy, kde-format
-#| msgid "Default reminder time:"
+#, kde-format
 msgid "Enable a default sound file for audio reminders"
-msgstr "Andoza esga solish vaqti:"
+msgstr "Audio eslatmalar uçun andoza tovuş faylini yoqiş"
 
 #. i18n: ectx: whatsthis, entry (defaultAudioFileReminders), group (Default Datetimes)
 #: kcalprefs.kcfg:73
@@ -904,13 +907,16 @@ msgid ""
 "default sound file for new reminders. You can always specify another file in "
 "the Reminder configuration accessible from the Event or To-do editors."
 msgstr ""
+"Belgilangan fayl yangi eslatmalar uçun andoza tovuş fayli sifatida "
+"işlatilişini yoqiş uçun uşbu katakçani belgilang. Tadbir yoki vazifa "
+"tahrirlagiçlaridan kiriladigan Eslatma sozlamalarida har doim boşqa faylni "
+"belgilaşingiz mumkin."
 
 #. i18n: ectx: label, entry (audioFilePath), group (Default Datetimes)
 #: kcalprefs.kcfg:77
-#, fuzzy, kde-format
-#| msgid "Default Calendar"
+#, kde-format
 msgid "Default audio file"
-msgstr "Andoza kalendar"
+msgstr "Andoza audio fayl"
 
 #. i18n: ectx: whatsthis, entry (audioFilePath), group (Default Datetimes)
 #: kcalprefs.kcfg:78
@@ -920,13 +926,15 @@ msgid ""
 "always specify another file in the Reminder configuration accessible from "
 "the Event or To-do editors."
 msgstr ""
+"Yangi eslatmalar uçun andoza tovuş fayli sifatida işlatiladigan faylni "
+"belgilang. Tadbir yoki vazifa tahrirlagiçlaridan kiriladigan Eslatma "
+"sozlamalarida har doim boşqa faylni belgilaşingiz mumkin."
 
 #. i18n: ectx: label, entry (defaultEventReminders), group (Default Datetimes)
 #: kcalprefs.kcfg:81
-#, fuzzy, kde-format
-#| msgid "Edit Reminders"
+#, kde-format
 msgid "Enable reminders for new Events"
-msgstr "Esga solishni tahrirlash"
+msgstr "Yangi tadbirlar uçun eslatmalarni yoqiş"
 
 #. i18n: ectx: whatsthis, entry (defaultEventReminders), group (Default Datetimes)
 #: kcalprefs.kcfg:82
@@ -935,20 +943,21 @@ msgid ""
 "Check this box if you want to enable reminders for all newly created Events. "
 "You can always turn-off the reminders in the Event editor dialog."
 msgstr ""
+"Yangi yaratilgan barça tadbirlar uçun eslatmalarni yoqişni istasangiz, uşbu "
+"katakçani belgilang. Tadbir tahrirlagiçi muloqot oynasida eslatmalarni har "
+"doim öçirib qöyişingiz mumkin."
 
 #. i18n: ectx: tooltip, entry (defaultEventReminders), group (Default Datetimes)
 #: kcalprefs.kcfg:83
-#, fuzzy, kde-format
-#| msgid "Edit Reminders"
+#, kde-format
 msgid "By default, enable reminders for new events"
-msgstr "Esga solishni tahrirlash"
+msgstr "Andoza böyiça yangi tadbirlar uçun eslatmalarni yoqiş"
 
 #. i18n: ectx: label, entry (defaultTodoReminders), group (Default Datetimes)
 #: kcalprefs.kcfg:87
-#, fuzzy, kde-format
-#| msgid "Edit Reminders"
+#, kde-format
 msgid "Enable reminders for new To-dos"
-msgstr "Esga solishni tahrirlash"
+msgstr "Yangi vazifalar uçun eslatmalarni yoqiş"
 
 #. i18n: ectx: whatsthis, entry (defaultTodoReminders), group (Default Datetimes)
 #: kcalprefs.kcfg:88
@@ -957,20 +966,21 @@ msgid ""
 "Check this box if you want to enable reminders for all newly created To-dos. "
 "You can always turn-off the reminders in the To-do editor dialog."
 msgstr ""
+"Yangi yaratilgan barça vazifalar uçun eslatmalarni yoqişni istasangiz, uşbu "
+"katakçani belgilang. Vazifa tahrirlagiçi muloqot oynasida eslatmalarni har "
+"doim öçirib qöyişingiz mumkin."
 
 #. i18n: ectx: tooltip, entry (defaultTodoReminders), group (Default Datetimes)
 #: kcalprefs.kcfg:89
-#, fuzzy, kde-format
-#| msgid "Edit Reminders"
+#, kde-format
 msgid "By default, enable reminders for new to-dos"
-msgstr "Esga solishni tahrirlash"
+msgstr "Andoza böyiça yangi vazifalar uçun eslatmalarni yoqiş"
 
 #. i18n: ectx: label, entry (ReminderTime), group (Default Datetimes)
 #: kcalprefs.kcfg:93
-#, fuzzy, kde-format
-#| msgid "Default reminder time:"
+#, kde-format
 msgid "Default reminder time"
-msgstr "Andoza esga solish vaqti:"
+msgstr "Andoza eslatma vaqti"
 
 #. i18n: ectx: whatsthis, entry (ReminderTime), group (Default Datetimes)
 #: kcalprefs.kcfg:94
@@ -979,13 +989,14 @@ msgid ""
 "Enter the default reminder time for all newly created items. The time unit "
 "is specified in the adjacent combobox."
 msgstr ""
+"Yangi yaratilgan barça elementlar uçun andoza eslatma vaqtini kiriting. Vaqt "
+"birligi yonidagi oçiladigan röyxatda belgilanadi."
 
 #. i18n: ectx: tooltip, entry (ReminderTime), group (Default Datetimes)
 #: kcalprefs.kcfg:95
-#, fuzzy, kde-format
-#| msgid "Default reminder time:"
+#, kde-format
 msgid "Default time for reminders"
-msgstr "Andoza esga solish vaqti:"
+msgstr "Eslatmalar uçun andoza vaqt"
 
 #. i18n: ectx: whatsthis, entry (ReminderTimeUnits), group (Default Datetimes)
 #: kcalprefs.kcfg:99
@@ -994,26 +1005,26 @@ msgid ""
 "Enter the default reminder time units for all newly created items. The time "
 "is specified in the adjacent spinbox."
 msgstr ""
+"Yangi yaratilgan barça elementlar uçun andoza eslatma vaqt birliklarini "
+"kiriting. Vaqt yonidagi hisoblagiçda belgilanadi."
 
 #. i18n: ectx: tooltip, entry (ReminderTimeUnits), group (Default Datetimes)
 #: kcalprefs.kcfg:100
-#, fuzzy, kde-format
-#| msgid "Default reminder time:"
+#, kde-format
 msgid "Default time unit for reminders"
-msgstr "Andoza esga solish vaqti:"
+msgstr "Eslatmalar uçun andoza vaqt birligi"
 
 #. i18n: ectx: label, entry (DayBegins), group (Time &amp; Date)
 #: kcalprefs.kcfg:107
 #, kde-format
 msgid "Day begins at"
-msgstr ""
+msgstr "Kun boşlanişi"
 
 #. i18n: ectx: tooltip, entry (DayBegins), group (Time &amp; Date)
 #: kcalprefs.kcfg:108
-#, fuzzy, kde-format
-#| msgid "Sets the Title of this event or to-do."
+#, kde-format
 msgid "Set the default starting time for new events"
-msgstr "Ushbu hodisa yoki vazifa sarlavhasini moslash."
+msgstr "Yangi tadbirlar uçun andoza boşlaniş vaqtini belgilang"
 
 #. i18n: ectx: whatsthis, entry (DayBegins), group (Time &amp; Date)
 #: kcalprefs.kcfg:109
@@ -1022,12 +1033,14 @@ msgid ""
 "Enter the start time for events here. This time should be the earliest time "
 "that you use for events."
 msgstr ""
+"Tadbirlar uçun boşlaniş vaqtini şu yerga kiriting. Bu vaqt tadbirlar uçun "
+"işlatadigan eng erta vaqt bölişi kerak."
 
 #. i18n: ectx: label, entry, group (Time &amp; Date)
 #: kcalprefs.kcfg:113
 #, kde-format
 msgid "Exclude holidays"
-msgstr ""
+msgstr "Bayramlarni istisno qiliş"
 
 #. i18n: ectx: whatsthis, entry, group (Time &amp; Date)
 #: kcalprefs.kcfg:114
@@ -1036,12 +1049,14 @@ msgid ""
 "Check this box to prevent KOrganizer from marking the working hours on "
 "holidays."
 msgstr ""
+"KOrganizer bayram kunlarida iş soatlarini belgilamasligi uçun uşbu katakçani "
+"belgilang."
 
 #. i18n: ectx: label, entry (Holidays), group (Time &amp; Date)
 #: kcalprefs.kcfg:118
 #, kde-format
 msgid "Use holiday regions:"
-msgstr ""
+msgstr "Bayram mintaqalaridan foydalaniş:"
 
 #. i18n: ectx: whatsthis, entry (Holidays), group (Time &amp; Date)
 #: kcalprefs.kcfg:119
@@ -1050,19 +1065,21 @@ msgid ""
 "Select which regions you want to use the holidays here. Defined holidays are "
 "shown as non-working days in the date navigator, the agenda view, etc."
 msgstr ""
+"Bu yerda qaysi mintaqalarning bayramlaridan foydalanmoqçi ekanligingizni "
+"tanlang. Belgilangan bayramlar sana navigatorida, kun tartibi körinişida va "
+"hokazolarda iş kuni emas sifatida körsatiladi."
 
 #. i18n: ectx: label, entry (HolidayCategories), group (Time &amp; Date)
 #: kcalprefs.kcfg:122
-#, fuzzy, kde-format
-#| msgid "Select Cate&gories..."
+#, kde-format
 msgid "Select holiday categories:"
-msgstr "Turkumlarni &tanlash"
+msgstr "Bayram toifalarini tanlang:"
 
 #. i18n: ectx: tooltip, entry (HolidayCategories), group (Time &amp; Date)
 #: kcalprefs.kcfg:123
 #, kde-format
 msgid "Select which holiday categories to display"
-msgstr ""
+msgstr "Körsatiladigan bayram toifalarini tanlang"
 
 #. i18n: ectx: whatsthis, entry (HolidayCategories), group (Time &amp; Date)
 #: kcalprefs.kcfg:124
@@ -1071,12 +1088,14 @@ msgid ""
 "Select which holiday categories to display (public, cultural, religious, "
 "financial)."
 msgstr ""
+"Körsatiladigan bayram toifalarini tanlang (davlat, madaniy, diniy, "
+"moliyaviy)."
 
 #. i18n: ectx: label, entry, group (Group Scheduling)
 #: kcalprefs.kcfg:130
 #, kde-format
 msgid "Use Groupware communication"
-msgstr ""
+msgstr "Guruhli iş aloqasidan foydalaniş"
 
 #. i18n: ectx: whatsthis, entry, group (Group Scheduling)
 #: kcalprefs.kcfg:131
@@ -1087,24 +1106,29 @@ msgid ""
 "should check this box if you want to use the groupware functionality (e.g. "
 "Configuring Kontact as a KDE Kolab client)."
 msgstr ""
+"Boşqa qatnaşuvçilarni öz içiga olgan tadbirlarni (yoki vazifalarni) "
+"yaratişda, yangilaşda yoki öçirişda avtomatik ravişda xatlar yaratilişini "
+"yoqiş uçun uşbu katakçani belgilang. Agar guruhli iş funksiyasidan "
+"foydalanmoqçi bölsangiz (masalan, Kontact ni KDE Kolab mijozi sifatida "
+"sozlaşda), uşbu katakçani belgilaşingiz kerak."
 
 #. i18n: ectx: label, entry (SendPolicy), group (Group Scheduling)
 #: kcalprefs.kcfg:135
 #, kde-format
 msgid "Default policy for invitations to other users:"
-msgstr ""
+msgstr "Boşqa foydalanuvçilarga taklifnomalar uçun andoza siyosat:"
 
 #. i18n: ectx: label, entry (SendPolicy), group (Group Scheduling)
 #: kcalprefs.kcfg:138
 #, kde-format
 msgid "Send mails without asking."
-msgstr ""
+msgstr "Söramasdan xatlarni yuboriş."
 
 #. i18n: ectx: label, entry (SendPolicy), group (Group Scheduling)
 #: kcalprefs.kcfg:141
 #, kde-format
 msgid "Ask for every individual attendee what to do."
-msgstr ""
+msgstr "Har bir alohida qatnaşuvçi uçun nima qilişni söraş."
 
 #. i18n: ectx: label, entry (SendPolicy), group (Group Scheduling)
 #: kcalprefs.kcfg:144
@@ -1113,19 +1137,22 @@ msgid ""
 "Do not send invitation emails at all (this can break group scheduling for "
 "iTip compliant clients)."
 msgstr ""
+"Taklifnoma xatlarini umuman yubormaslik (bu iTip ga mos mijozlar uçun "
+"guruhli rejalaştirişni buzişi mumkin)."
 
 #. i18n: ectx: label, entry (ShowTimeZoneSelectorInIncidenceEditor), group (Hidden Options)
 #: kcalprefs.kcfg:155
 #, kde-format
 msgid "Show timezone selectors in the event and todo editor dialog."
 msgstr ""
+"Tadbir va vazifa tahrirlagiçi muloqot oynasida vaqt mintaqasini "
+"tanlagiçlarni körsatiş."
 
 #. i18n: ectx: label, entry, group (Archive Dialog)
 #: kcalprefs.kcfg:162
-#, fuzzy, kde-format
-#| msgid "Archive events"
+#, kde-format
 msgid "Regularly archive events"
-msgstr "Hodisalarni arxivlash"
+msgstr "Tadbirlarni muntazam arxivlaş"
 
 #. i18n: ectx: label, entry, group (Archive Dialog)
 #: kcalprefs.kcfg:166
@@ -1134,12 +1161,14 @@ msgid ""
 "If auto-archiving is enabled, events older than this amount will be "
 "archived. The unit of this value is specified in another field."
 msgstr ""
+"Agar avtomatik arxivlaş yoqilgan bölsa, uşbu miqdordan eskiroq tadbirlar "
+"arxivlanadi. Uşbu qiymatning birligi boşqa maydonda belgilanadi."
 
 #. i18n: ectx: label, entry (ExpiryUnit), group (Archive Dialog)
 #: kcalprefs.kcfg:170
 #, kde-format
 msgid "The unit in which the expiry time is expressed."
-msgstr ""
+msgstr "Amal qiliş muddati ifodalanadigan birlik."
 
 #. i18n: ectx: label, entry (ExpiryUnit), group (Archive Dialog)
 #: kcalprefs.kcfg:173
@@ -1163,44 +1192,43 @@ msgstr "Oylarda"
 #: kcalprefs.kcfg:185
 #, kde-format
 msgid "URL of the file where old events should be archived"
-msgstr ""
+msgstr "Eski tadbirlar arxivlanişi kerak bölgan faylning URL manzili"
 
 #. i18n: ectx: label, entry, group (Archive Dialog)
 #: kcalprefs.kcfg:188
 #, kde-format
 msgid "Archive events"
-msgstr "Hodisalarni arxivlash"
+msgstr "Hodisalarni arxivlaş"
 
 #. i18n: ectx: label, entry, group (Archive Dialog)
 #: kcalprefs.kcfg:192
 #, kde-format
 msgid "Archive to-dos"
-msgstr "Vazifalarni arxivlash"
+msgstr "Vazifalarni arxivlaş"
 
 #. i18n: ectx: label, entry, group (Archive Dialog)
 #: kcalprefs.kcfg:196
 #, kde-format
 msgid "What to do when archiving"
-msgstr ""
+msgstr "Arxivlaşda nima qiliş kerak"
 
 #. i18n: ectx: label, entry, group (Archive Dialog)
 #: kcalprefs.kcfg:199
-#, fuzzy, kde-format
-#| msgid "&Delete Event"
+#, kde-format
 msgid "Delete old events"
-msgstr "Hodisani &oʻchirish"
+msgstr "Eski tadbirlarni öçiriş"
 
 #. i18n: ectx: label, entry, group (Archive Dialog)
 #: kcalprefs.kcfg:202
 #, kde-format
 msgid "Archive old events to a separate file"
-msgstr ""
+msgstr "Eski tadbirlarni alohida faylga arxivlaş"
 
 #. i18n: ectx: label, entry (UserName), group (Internal Settings)
 #: kcalprefs.kcfg:214
 #, kde-format
 msgid "Full &name"
-msgstr "Toʻliq &ismi"
+msgstr "Töliq &ismi"
 
 #. i18n: ectx: whatsthis, entry (UserName), group (Internal Settings)
 #: kcalprefs.kcfg:215
@@ -1209,12 +1237,14 @@ msgid ""
 "Enter your full name here. This name will be displayed as \"Organizer\" in "
 "to-dos and events you create."
 msgstr ""
+"Töliq ismingizni şu yerga kiriting. Bu ism siz yaratgan vazifalar va "
+"tadbirlarda «Taşkilotçi» sifatida körsatiladi."
 
 #. i18n: ectx: label, entry (UserEmail), group (Internal Settings)
 #: kcalprefs.kcfg:219
 #, kde-format
 msgid "E&mail address"
-msgstr "Elektron p&ochta"
+msgstr "Elektron p&oçta"
 
 #. i18n: ectx: whatsthis, entry (UserEmail), group (Internal Settings)
 #: kcalprefs.kcfg:220
@@ -1223,12 +1253,15 @@ msgid ""
 "Enter here your e-mail address. This e-mail address will be used to identify "
 "the owner of the calendar, and displayed in events and to-dos you create."
 msgstr ""
+"Elektron poçta manzilingizni şu yerga kiriting. Uşbu elektron poçta manzili "
+"taqvim egasini aniqlaş uçun işlatiladi va siz yaratgan tadbirlar hamda "
+"vazifalarda körsatiladi."
 
 #. i18n: ectx: label, entry, group (Colors)
 #: kcalprefs.kcfg:232
 #, kde-format
 msgid "\"No tag\" color (for \"Only tag\" drawing schemes)"
-msgstr ""
+msgstr "«Teg yöq» rangi («Faqat teg» çiziş sxemalari uçun)"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #: kcalprefs.kcfg:233
@@ -1238,12 +1271,15 @@ msgid ""
 "item does not have any tags.  This color is used when drawing items in the "
 "agenda or month views using the \"Only tag\" scheme."
 msgstr ""
+"Elementda heç qanday teg bölmaganida «teg yöq» yoki «belgilanmagan teg» "
+"holati uçun işlatiladigan rangni tanlang. Bu rang «Faqat teg» sxemasidan "
+"foydalanib kun tartibi yoki oy körinişlarida elementlarni çizişda işlatiladi."
 
 #. i18n: ectx: tooltip, entry, group (Colors)
 #: kcalprefs.kcfg:234
 #, kde-format
 msgid "Use this color when drawing items without any tags"
-msgstr ""
+msgstr "Heç qanday tegsiz elementlarni çizişda uşbu rangdan foydalaniş"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: printing/calprintdayconfig_base.ui:17
@@ -1258,6 +1294,14 @@ msgid ""
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
 "weight:600;\">Print day options:</span></p></body></html>"
 msgstr ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Kunni çop etiş parametrlari:</span></p></body></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mDateRangeGroup)
 #: printing/calprintdayconfig_base.ui:24
@@ -1266,7 +1310,7 @@ msgstr ""
 #: printing/calprintweekconfig_base.ui:24
 #, kde-format
 msgid "Date && Time Range"
-msgstr "Sana va vaqt oraligʻi"
+msgstr "Sana va vaqt oraliği"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mFromDateLabel)
 #. i18n: ectx: property (toolTip), widget (KDateComboBox, mFromDate)
@@ -1277,10 +1321,9 @@ msgstr "Sana va vaqt oraligʻi"
 #: printing/calprinttodoconfig_base.ui:127
 #: printing/calprintweekconfig_base.ui:30
 #: printing/calprintweekconfig_base.ui:49
-#, fuzzy, kde-format
-#| msgid "Sets the Title of this event or to-do."
+#, kde-format
 msgid "Starting date for the print"
-msgstr "Ushbu hodisa yoki vazifa sarlavhasini moslash."
+msgstr "Çop etiş uçun boşlaniş sanasi"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mFromDateLabel)
 #. i18n: ectx: property (whatsThis), widget (KDateComboBox, mFromDate)
@@ -1297,6 +1340,9 @@ msgid ""
 "this option and the <i>End date</i> option. This option is used to define "
 "the start date."
 msgstr ""
+"Agar bir vaqtning özida köproq kunlarni çop etmoqçi bölsangiz, uşbu parametr "
+"va <i>Tugaş sanasi</i> parametri yordamida sanalar oraliğini belgilaşingiz "
+"mumkin. Bu parametr boşlaniş sanasini belgilaş uçun işlatiladi."
 
 #. i18n: ectx: property (text), widget (QLabel, mFromDateLabel)
 #: printing/calprintdayconfig_base.ui:36
@@ -1305,7 +1351,7 @@ msgstr ""
 #: printing/calprintweekconfig_base.ui:36
 #, kde-format
 msgid "&Start date:"
-msgstr "&Boshlash kuni:"
+msgstr "&Boşlaş kuni:"
 
 #. i18n: ectx: property (text), item, widget (KDateComboBox, mFromDate)
 #. i18n: ectx: property (text), item, widget (KDateComboBox, mToDate)
@@ -1316,17 +1362,16 @@ msgstr "&Boshlash kuni:"
 #: printing/calprintweekconfig_base.ui:136
 #, kde-format
 msgid "2009-01-19"
-msgstr ""
+msgstr "2009-01-19"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mFromTimeLabel)
 #. i18n: ectx: property (toolTip), widget (QTimeEdit, mFromTime)
 #: printing/calprintdayconfig_base.ui:64 printing/calprintdayconfig_base.ui:80
 #: printing/calprintweekconfig_base.ui:64
 #: printing/calprintweekconfig_base.ui:80
-#, fuzzy, kde-format
-#| msgid "Sets the Title of this event or to-do."
+#, kde-format
 msgid "Starting time for the print"
-msgstr "Ushbu hodisa yoki vazifa sarlavhasini moslash."
+msgstr "Çop etiş uçun boşlaniş vaqti"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mFromTimeLabel)
 #. i18n: ectx: property (whatsThis), widget (QTimeEdit, mFromTime)
@@ -1341,12 +1386,18 @@ msgid ""
 "you can automatically modify these settings if you check <i>Extend time "
 "range to include all events</i>."
 msgstr ""
+"Faqat berilgan vaqt oraliği içidagi tadbirlarni çop etiş mumkin. Uşbu vaqt "
+"tanlaş qutisi yordamida siz uşbu vaqt oraliğining boşlanişini belgilaşingiz "
+"mumkin. Tugaş vaqti <i>Tugaş vaqti</i> parametri bilan belgilanişi kerak. "
+"Agar <i>Barça tadbirlarni qamrab oliş uçun vaqt oraliğini kengaytiriş</i> ni "
+"belgilasangiz, uşbu sozlamalarni avtomatik ravişda özgartirişingiz "
+"mumkinligini unutmang."
 
 #. i18n: ectx: property (text), widget (QLabel, mFromTimeLabel)
 #: printing/calprintdayconfig_base.ui:70 printing/calprintweekconfig_base.ui:70
 #, kde-format
 msgid "Start &time:"
-msgstr "Boshlash &vaqti:"
+msgstr "Boşlaş &vaqti:"
 
 #. i18n: ectx: property (displayFormat), widget (QTimeEdit, mFromTime)
 #. i18n: ectx: property (displayFormat), widget (QTimeEdit, mToTime)
@@ -1355,7 +1406,7 @@ msgstr "Boshlash &vaqti:"
 #: printing/calprintweekconfig_base.ui:166
 #, kde-format
 msgid "hh:mm"
-msgstr ""
+msgstr "ss:dd"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mToDateLabel)
 #. i18n: ectx: property (toolTip), widget (KDateComboBox, mToDate)
@@ -1367,10 +1418,9 @@ msgstr ""
 #: printing/calprinttodoconfig_base.ui:164
 #: printing/calprintweekconfig_base.ui:110
 #: printing/calprintweekconfig_base.ui:129
-#, fuzzy, kde-format
-#| msgid "Sets the Title of this event or to-do."
+#, kde-format
 msgid "Ending date for the print"
-msgstr "Ushbu hodisa yoki vazifa sarlavhasini moslash."
+msgstr "Çop etiş uçun tugaş sanasi"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mToDateLabel)
 #. i18n: ectx: property (whatsThis), widget (KDateComboBox, mToDate)
@@ -1388,6 +1438,9 @@ msgid ""
 "this option and the <i>Start date</i> option. This option is used to define "
 "the end date."
 msgstr ""
+"Agar bir vaqtning özida köproq kunlarni çop etmoqçi bölsangiz, uşbu parametr "
+"va <i>Boşlaniş sanasi</i> parametri yordamida sanalar oraliğini "
+"belgilaşingiz mumkin. Bu parametr tugaş sanasini belgilaş uçun işlatiladi."
 
 #. i18n: ectx: property (text), widget (QLabel, mToDateLabel)
 #: printing/calprintdayconfig_base.ui:116
@@ -1396,7 +1449,7 @@ msgstr ""
 #: printing/calprintweekconfig_base.ui:116
 #, kde-format
 msgid "&End date:"
-msgstr "&Tugash kuni:"
+msgstr "&Tugaş kuni:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mToTimeLabel)
 #. i18n: ectx: property (toolTip), widget (QTimeEdit, mToTime)
@@ -1404,10 +1457,9 @@ msgstr "&Tugash kuni:"
 #: printing/calprintdayconfig_base.ui:160
 #: printing/calprintweekconfig_base.ui:144
 #: printing/calprintweekconfig_base.ui:160
-#, fuzzy, kde-format
-#| msgid "Sets the Title of this event or to-do."
+#, kde-format
 msgid "Ending time for the print"
-msgstr "Ushbu hodisa yoki vazifa sarlavhasini moslash."
+msgstr "Çop etiş uçun tugaş vaqti"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mToTimeLabel)
 #. i18n: ectx: property (whatsThis), widget (QTimeEdit, mToTime)
@@ -1423,13 +1475,19 @@ msgid ""
 "Note you can automatically modify these settings if you check <i>Extend time "
 "range to include all events</i>."
 msgstr ""
+"Faqat berilgan vaqt oraliği içidagi tadbirlarni çop etiş mumkin. Uşbu vaqt "
+"tanlaş qutisi yordamida siz uşbu vaqt oraliğining tugaşini belgilaşingiz "
+"mumkin. Boşlaniş vaqti <i>Boşlaniş vaqti</i> parametri bilan belgilanişi "
+"kerak. Agar <i>Barça tadbirlarni qamrab oliş uçun vaqt oraliğini "
+"kengaytiriş</i> ni belgilasangiz, uşbu sozlamalarni avtomatik ravişda "
+"özgartirişingiz mumkinligini unutmang."
 
 #. i18n: ectx: property (text), widget (QLabel, mToTimeLabel)
 #: printing/calprintdayconfig_base.ui:150
 #: printing/calprintweekconfig_base.ui:150
 #, kde-format
 msgid "End ti&me:"
-msgstr "Tu&gash vaqti:"
+msgstr "Tu&gaş vaqti:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeAllEvents)
 #: printing/calprintdayconfig_base.ui:190
@@ -1439,20 +1497,22 @@ msgid ""
 "Check this option to automatically determine the required time range, so all "
 "events will be shown."
 msgstr ""
+"Barça tadbirlar körsatilişi uçun zarur vaqt oraliğini avtomatik aniqlaş uçun "
+"uşbu parametrni belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeAllEvents)
 #: printing/calprintdayconfig_base.ui:193
 #: printing/calprintweekconfig_base.ui:193
 #, kde-format
 msgid "E&xtend time range to include all events"
-msgstr ""
+msgstr "Barça tadbirlarni qamrab oliş uçun vaqt oraliğini &kengaytiriş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mPrintType)
 #: printing/calprintdayconfig_base.ui:203
 #: printing/calprintweekconfig_base.ui:203
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print Layout"
-msgstr "Oldingi oy"
+msgstr "Çop etiş maketi"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeFilofax)
 #: printing/calprintdayconfig_base.ui:209
@@ -1462,12 +1522,14 @@ msgid ""
 "The Filofax format prints the information for the days selected without a "
 "timeline."
 msgstr ""
+"Filofax formati tanlangan kunlar uçun maʼlumotlarni vaqt şkalasisiz çop "
+"etadi."
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeFilofax)
 #: printing/calprintdayconfig_base.ui:212
 #, kde-format
 msgid "Print date &range as Filofax format, all on one page"
-msgstr ""
+msgstr "Sanalar &oraliğini Filofax formatida, hammasini bir sahifada çop etiş"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeTimetable)
 #: printing/calprintdayconfig_base.ui:219
@@ -1475,12 +1537,13 @@ msgstr ""
 #, kde-format
 msgid "The timetable print view has the times to the left of the page."
 msgstr ""
+"Dars jadvali çop etiş körinişida vaqtlar sahifaning çap tomonida joylaşadi."
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeTimetable)
 #: printing/calprintdayconfig_base.ui:222
 #, kde-format
 msgid "Print as timeta&ble view, one page per day"
-msgstr ""
+msgstr "Dars &jadvali körinişida çop etiş, har bir kun uçun bir sahifa"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeSingleTimetable)
 #: printing/calprintdayconfig_base.ui:229
@@ -1489,12 +1552,14 @@ msgid ""
 "The timetable print view has the times to the left of the page. All days are "
 "printed as columns in one big timetable."
 msgstr ""
+"Dars jadvali çop etiş körinişida vaqtlar sahifaning çap tomonida joylaşadi. "
+"Barça kunlar bitta katta jadvalda ustunlar sifatida çop etiladi."
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeSingleTimetable)
 #: printing/calprintdayconfig_base.ui:232
 #, kde-format
 msgid "Print as timetable view, all da&ys on a single page"
-msgstr ""
+msgstr "Dars jadvali körinişida çop etiş, barça &kunlar bir sahifada"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mSecurity)
 #: printing/calprintdayconfig_base.ui:242
@@ -1505,7 +1570,7 @@ msgstr ""
 #: printing/calprintyearconfig_base.ui:70
 #, kde-format
 msgid "Security Exclusions"
-msgstr ""
+msgstr "Xavfsizlik istisnolari"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mExcludeConfidential)
 #: printing/calprintdayconfig_base.ui:248
@@ -1519,6 +1584,8 @@ msgid ""
 "Check this option to exclude items that have their Access level set to "
 "&#8220;Confidential&#8221;"
 msgstr ""
+"Kiriş darajasi &#8220;Maxfiy&#8221; deb belgilangan elementlarni çiqarib "
+"taşlaş uçun uşbu parametrni belgilang"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExcludeConfidential)
 #: printing/calprintdayconfig_base.ui:251
@@ -1529,7 +1596,7 @@ msgstr ""
 #: printing/calprintyearconfig_base.ui:79
 #, kde-format
 msgid "Exclude c&onfidential"
-msgstr ""
+msgstr "&Maxfiylarni çiqarib taşlaş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mExcludePrivate)
 #: printing/calprintdayconfig_base.ui:258
@@ -1543,6 +1610,8 @@ msgid ""
 "Check this option to exclude items that have their Access level set to "
 "&#8220;Private&#8221;"
 msgstr ""
+"Kiriş darajasi &#8220;Şaxsiy&#8221; deb belgilangan elementlarni çiqarib "
+"taşlaş uçun uşbu parametrni belgilang"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExcludePrivate)
 #: printing/calprintdayconfig_base.ui:261
@@ -1553,7 +1622,7 @@ msgstr ""
 #: printing/calprintyearconfig_base.ui:89
 #, kde-format
 msgid "Exclude pri&vate"
-msgstr ""
+msgstr "&Şaxsiylarni çiqarib taşlaş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mIncludeInfoGroup)
 #. i18n: ectx: property (title), widget (QGroupBox, includeInfoBox)
@@ -1562,10 +1631,9 @@ msgstr ""
 #: printing/calprintmonthconfig_base.ui:147
 #: printing/calprinttodoconfig_base.ui:223
 #: printing/calprintweekconfig_base.ui:271
-#, fuzzy, kde-format
-#| msgid "Server Information"
+#, kde-format
 msgid "Include Information"
-msgstr "Server haqida maʼlumot"
+msgstr "Maʼlumotlarni kiritiş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeDescription)
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mDescription)
@@ -1573,10 +1641,9 @@ msgstr "Server haqida maʼlumot"
 #: printing/calprintmonthconfig_base.ui:153
 #: printing/calprinttodoconfig_base.ui:232
 #: printing/calprintweekconfig_base.ui:277
-#, fuzzy, kde-format
-#| msgid "&Description"
+#, kde-format
 msgid "Print item descriptions"
-msgstr "&Taʼrifi"
+msgstr "Element tavsiflarini çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mIncludeDescription)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mDescription)
@@ -1584,9 +1651,11 @@ msgstr "&Taʼrifi"
 #: printing/calprintmonthconfig_base.ui:156
 #: printing/calprinttodoconfig_base.ui:235
 #: printing/calprintweekconfig_base.ui:280
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check this option if you want to see the item descriptions printed."
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr ""
+"Element tavsiflari çop etilişini körişni istasangiz, uşbu parametrni "
+"belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeDescription)
 #. i18n: ectx: property (text), widget (QCheckBox, mDescription)
@@ -1594,10 +1663,9 @@ msgstr "Faqat tanlanganni koʻrsatish"
 #: printing/calprintmonthconfig_base.ui:159
 #: printing/calprinttodoconfig_base.ui:238
 #: printing/calprintweekconfig_base.ui:283
-#, fuzzy, kde-format
-#| msgid "&Description"
+#, kde-format
 msgid "&Descriptions"
-msgstr "&Taʼrifi"
+msgstr "&Tavsiflar"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeCategories)
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mCategories)
@@ -1605,10 +1673,9 @@ msgstr "&Taʼrifi"
 #: printing/calprintmonthconfig_base.ui:166
 #: printing/calprinttodoconfig_base.ui:245
 #: printing/calprintweekconfig_base.ui:290
-#, fuzzy, kde-format
-#| msgid "Print to-&dos"
+#, kde-format
 msgid "Print item tags"
-msgstr "Vazifalarni &bosib chiqarish"
+msgstr "Element teglarini çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mIncludeCategories)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mCategories)
@@ -1616,9 +1683,10 @@ msgstr "Vazifalarni &bosib chiqarish"
 #: printing/calprintmonthconfig_base.ui:169
 #: printing/calprinttodoconfig_base.ui:248
 #: printing/calprintweekconfig_base.ui:293
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check this option if you want to see the item tags printed."
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr ""
+"Element teglari çop etilişini körişni istasangiz, uşbu parametrni belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeCategories)
 #. i18n: ectx: property (text), widget (QCheckBox, mCategories)
@@ -1628,7 +1696,7 @@ msgstr "Faqat tanlanganni koʻrsatish"
 #: printing/calprintweekconfig_base.ui:296
 #, kde-format
 msgid "Ta&gs"
-msgstr ""
+msgstr "&Teglar"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mIncludeTodos)
 #: printing/calprintdayconfig_base.ui:306
@@ -1636,7 +1704,7 @@ msgstr ""
 #: printing/calprintweekconfig_base.ui:306
 #, kde-format
 msgid "Print to-dos due within the specified date range"
-msgstr ""
+msgstr "Belgilangan sanalar oraliğida muddati tugaydigan vazifalarni çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mIncludeTodos)
 #: printing/calprintdayconfig_base.ui:309
@@ -1647,6 +1715,8 @@ msgid ""
 "You should check this option if you want to print to-dos which are due on "
 "one of the dates which are in the supplied date range."
 msgstr ""
+"Berilgan sanalar oraliğidagi sanalardan birida muddati tugaydigan "
+"vazifalarni çop etmoqçi bölsangiz, uşbu parametrni belgilaşingiz kerak."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mIncludeTodos)
 #: printing/calprintdayconfig_base.ui:312
@@ -1654,21 +1724,21 @@ msgstr ""
 #: printing/calprintweekconfig_base.ui:312
 #, kde-format
 msgid "Include to-&dos that are due on the printed day(s)"
-msgstr ""
+msgstr "Çop etilayotgan kun(lar)da muddati tugaydigan &vazifalarni kiritiş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mExcludeTime)
 #: printing/calprintdayconfig_base.ui:319
 #: printing/calprintweekconfig_base.ui:319
 #, kde-format
 msgid "Check this option to exclude the time in description box"
-msgstr ""
+msgstr "Tavsif qutisidan vaqtni çiqarib taşlaş uçun uşbu parametrni belgilang"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExcludeTime)
 #: printing/calprintdayconfig_base.ui:322
 #: printing/calprintweekconfig_base.ui:322
 #, kde-format
 msgid "Exclude t&ime from timetable detail display items"
-msgstr ""
+msgstr "Jadval tafsilotlarini körsatiş elementlaridan &vaqtni çiqarib taşlaş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mGeneralGroup)
 #: printing/calprintdayconfig_base.ui:332
@@ -1677,8 +1747,7 @@ msgstr ""
 #: printing/calprintmonthconfig_base.ui:224
 #: printing/calprinttodoconfig_base.ui:391
 #: printing/calprintweekconfig_base.ui:332
-#, fuzzy, kde-format
-#| msgid "General"
+#, kde-format
 msgctxt "@title general print settings"
 msgid "General"
 msgstr "Umumiy"
@@ -1687,10 +1756,9 @@ msgstr "Umumiy"
 #: printing/calprintdayconfig_base.ui:338
 #: printing/calprintmonthconfig_base.ui:243
 #: printing/calprintweekconfig_base.ui:338
-#, fuzzy, kde-format
-#| msgid "Print to-&dos"
+#, kde-format
 msgid "Print items on one line"
-msgstr "Vazifalarni &bosib chiqarish"
+msgstr "Elementlarni bir satrda çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mSingleLineLimit)
 #: printing/calprintdayconfig_base.ui:341
@@ -1701,6 +1769,8 @@ msgid ""
 "Check this option to limit events to a single line, truncating as necessary "
 "to save space."
 msgstr ""
+"Joyni tejaş uçun zarur bölganda qisqartirib, tadbirlarni bir satr bilan "
+"çeklaş uçun uşbu parametrni belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mSingleLineLimit)
 #: printing/calprintdayconfig_base.ui:344
@@ -1708,33 +1778,32 @@ msgstr ""
 #: printing/calprintweekconfig_base.ui:344
 #, kde-format
 msgid "Limit events in each day to a &single line"
-msgstr ""
+msgstr "Har bir kundagi tadbirlarni &bitta satr bilan çeklaş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowNoteLines)
 #: printing/calprintdayconfig_base.ui:351
 #: printing/calprintincidenceconfig_base.ui:94
 #: printing/calprintmonthconfig_base.ui:256
 #: printing/calprintweekconfig_base.ui:351
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check this option to draw note lines in empty areas."
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr "Böş joylarda qayd çiziqlarini çiziş uçun uşbu parametrni belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowNoteLines)
 #: printing/calprintdayconfig_base.ui:354
 #: printing/calprintweekconfig_base.ui:354
-#, fuzzy, kde-format
-#| msgid "Other Options"
+#, kde-format
 msgid "Show note &lines in Filofax layout"
-msgstr "Boshqa parametrlar"
+msgstr "Filofax maketida qayd &çiziqlarini körsatiş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mColors)
 #: printing/calprintdayconfig_base.ui:361
 #: printing/calprintincidenceconfig_base.ui:107
 #: printing/calprintmonthconfig_base.ui:266
 #: printing/calprintweekconfig_base.ui:361
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print in color"
-msgstr "Bosib chiqarish uslubi"
+msgstr "Rangli çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mColors)
 #: printing/calprintdayconfig_base.ui:364
@@ -1746,6 +1815,8 @@ msgid ""
 "If you want to use colors to distinguish certain tags in the printed output, "
 "check this option."
 msgstr ""
+"Çop etilgan natijada ayrim teglarni ajratib körsatiş uçun ranglardan "
+"foydalanmoqçi bölsangiz, uşbu parametrni belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mColors)
 #: printing/calprintdayconfig_base.ui:367
@@ -1754,7 +1825,7 @@ msgstr ""
 #: printing/calprintweekconfig_base.ui:367
 #, kde-format
 msgid "&Use colors"
-msgstr "&Ranglardan foydalanish"
+msgstr "&Ranglardan foydalaniş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mPrintFooter)
 #: printing/calprintdayconfig_base.ui:374
@@ -1766,7 +1837,7 @@ msgstr "&Ranglardan foydalanish"
 #: printing/calprintyearconfig_base.ui:178
 #, kde-format
 msgid "Print a datetime footer on each page"
-msgstr ""
+msgstr "Har bir sahifada sana va vaqtli pastki sarlavhani çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mPrintFooter)
 #: printing/calprintdayconfig_base.ui:377
@@ -1781,6 +1852,8 @@ msgid ""
 "Check this box if you want to print a small footer on each page that "
 "contains the date of the print."
 msgstr ""
+"Har bir sahifada çop etiş sanasini öz içiga olgan kiçik pastki sarlavhani "
+"çop etişni istasangiz, uşbu katakçani belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mPrintFooter)
 #: printing/calprintdayconfig_base.ui:380
@@ -1790,314 +1863,303 @@ msgstr ""
 #: printing/calprinttodoconfig_base.ui:423
 #: printing/calprintweekconfig_base.ui:380
 #: printing/calprintyearconfig_base.ui:184
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print &Footer"
-msgstr "Bosib chiqarish uslubi"
+msgstr "&Pastki sarlavhani çop etiş"
 
 #: printing/calprintdefaultplugins.cpp:131
 #: printing/calprintdefaultplugins.cpp:160
 #: printing/calprintdefaultplugins.cpp:179
-#, fuzzy, kde-format
+#, kde-format
 msgid "Start date: "
-msgstr "Boshlash kuni:"
+msgstr "Boşlaniş sanasi: "
 
 #: printing/calprintdefaultplugins.cpp:134
 #: printing/calprintdefaultplugins.cpp:163
-#, fuzzy, kde-format
+#, kde-format
 msgid "No start date"
-msgstr "Boshlash kuni:"
+msgstr "Boşlaniş sanasi yöq"
 
 #: printing/calprintdefaultplugins.cpp:139
-#, fuzzy, kde-format
+#, kde-format
 msgid "End date: "
-msgstr "Tugash kuni:"
+msgstr "Tugaş sanasi: "
 
 #: printing/calprintdefaultplugins.cpp:142
 #, kde-format
 msgid "Duration: "
-msgstr "Davom etishi: "
+msgstr "Davom etişi: "
 
 #: printing/calprintdefaultplugins.cpp:145
-#, fuzzy, kde-format
+#, kde-format
 msgid "1 hour "
 msgid_plural "%1 hours "
-msgstr[0] "1 soat"
+msgstr[0] "1 soat "
+msgstr[1] "%1 soat "
 
 #: printing/calprintdefaultplugins.cpp:148
-#, fuzzy, kde-format
+#, kde-format
 msgid "1 minute "
 msgid_plural "%1 minutes "
-msgstr[0] "1 daqiqa"
+msgstr[0] "1 daqiqa "
+msgstr[1] "%1 daqiqa "
 
 #: printing/calprintdefaultplugins.cpp:151
-#, fuzzy, kde-format
+#, kde-format
 msgid "No end date"
-msgstr "Tugash kuni:"
+msgstr "Tugaş sanasi yöq"
 
 #: printing/calprintdefaultplugins.cpp:168
-#, fuzzy, kde-format
+#, kde-format
 msgid "Due date: "
-msgstr "Sana va vaqt"
+msgstr "Muddati: "
 
 #: printing/calprintdefaultplugins.cpp:171
-#, fuzzy, kde-format
+#, kde-format
 msgid "No due date"
-msgstr "Sana va vaqt"
+msgstr "Muddati yöq"
 
 #: printing/calprintdefaultplugins.cpp:297
-#, fuzzy, kde-format
-#| msgid "Accept"
+#, kde-format
 msgctxt "except for listed dates"
 msgid " except"
-msgstr "Qabul qilish"
+msgstr " bundan taşqari"
 
 #: printing/calprintdefaultplugins.cpp:304
-#, fuzzy, kde-format
+#, kde-format
 msgid "Repeats: "
-msgstr "Qaytarish"
+msgstr "Takrorlanişi: "
 
 #: printing/calprintdefaultplugins.cpp:312
-#, fuzzy, kde-format
+#, kde-format
 msgid "No reminders"
-msgstr "Esga solish"
+msgstr "Eslatmalar yöq"
 
 #: printing/calprintdefaultplugins.cpp:315
-#, fuzzy, kde-format
+#, kde-format
 msgid "Reminder: "
 msgid_plural "%1 reminders: "
-msgstr[0] "1 daqiqa"
+msgstr[0] "Eslatma: "
+msgstr[1] "%1 ta eslatma: "
 
 #: printing/calprintdefaultplugins.cpp:329
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "N days/hours/minutes before/after the start/end"
 msgid "%1 before the start"
-msgstr "Ishga tushirilmasin"
+msgstr "boşlanişidan %1 oldin"
 
 #: printing/calprintdefaultplugins.cpp:332
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "N days/hours/minutes before/after the start/end"
 msgid "%1 after the start"
-msgstr "Ishga tushirilmasin"
+msgstr "boşlanişidan %1 keyin"
 
 #: printing/calprintdefaultplugins.cpp:337
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "N days/hours/minutes before/after the start/end"
 msgid "%1 before the end"
-msgstr "Ishga tushirilmasin"
+msgstr "tugaşidan %1 oldin"
 
 #: printing/calprintdefaultplugins.cpp:340
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "N days/hours/minutes before/after the start/end"
 msgid "%1 after the end"
-msgstr "Ishga tushirilmasin"
+msgstr "tugaşidan %1 keyin"
 
 #: printing/calprintdefaultplugins.cpp:359
 #: printing/calprintdefaultplugins.cpp:636
-#, fuzzy, kde-format
-#| msgid ", "
+#, kde-format
 msgctxt "Spacer for the joined list of categories/tags"
 msgid ", "
 msgstr ", "
 
 #: printing/calprintdefaultplugins.cpp:364
-#, fuzzy, kde-format
+#, kde-format
 msgid "Organizer: "
-msgstr "Tashkil etuvchi: %1"
+msgstr "Taşkilotçi: "
 
 #: printing/calprintdefaultplugins.cpp:377
-#, fuzzy, kde-format
+#, kde-format
 msgid "Location: "
-msgstr "&Manzil:"
+msgstr "Joylaşuvi: "
 
 #: printing/calprintdefaultplugins.cpp:467
 #, kde-format
 msgid "Notes:"
-msgstr ""
+msgstr "Qaydlar:"
 
 #: printing/calprintdefaultplugins.cpp:477
-#, fuzzy, kde-format
-#| msgid "No filter"
+#, kde-format
 msgid "1 Subitem:"
 msgid_plural "%1 Subitems:"
-msgstr[0] "Filter yoʻq"
+msgstr[0] "1 ta quyi element:"
+msgstr[1] "%1 ta quyi element:"
 
 #: printing/calprintdefaultplugins.cpp:492
-#, fuzzy, kde-format
-#| msgid "(None)"
+#, kde-format
 msgctxt "no status"
 msgid "none"
-msgstr "(Yoʻq)"
+msgstr "yöq"
 
 #: printing/calprintdefaultplugins.cpp:494
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "unknown status"
 msgid "unknown"
-msgstr "Nomaʼlum"
+msgstr "nomaʼlum"
 
 #: printing/calprintdefaultplugins.cpp:501
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "subitem start date"
 msgid "Start Date: %1\n"
-msgstr "Boshlash kuni:"
+msgstr "Boşlaniş sanasi: %1\n"
 
 #: printing/calprintdefaultplugins.cpp:504
-#, fuzzy, kde-format
-#| msgid "Start Time"
+#, kde-format
 msgctxt "subitem start time"
 msgid "Start Time: %1\n"
-msgstr "Boshlash vaqti"
+msgstr "Boşlaniş vaqti: %1\n"
 
 #: printing/calprintdefaultplugins.cpp:510
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "subitem due date"
 msgid "Due Date: %1\n"
-msgstr "Sana va vaqt"
+msgstr "Muddat sanasi: %1\n"
 
 #: printing/calprintdefaultplugins.cpp:516
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "subitem due time"
 msgid "Due Time: %1\n"
-msgstr "Vaqt zonasi:"
+msgstr "Muddat vaqti: %1\n"
 
 #: printing/calprintdefaultplugins.cpp:520
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "subitem counter"
 msgid "%1: "
-msgstr "%1 %2"
+msgstr "%1: "
 
 #: printing/calprintdefaultplugins.cpp:527
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "subitem Status: statusString"
 msgid "Status: %1\n"
-msgstr "Boshi: %1"
+msgstr "Holati: %1\n"
 
 #: printing/calprintdefaultplugins.cpp:529
-#, fuzzy, kde-format
-#| msgid "&Priority:"
+#, kde-format
 msgctxt "subitem Priority: N"
 msgid "Priority: %1\n"
-msgstr "&Muhimlik darajasi:"
+msgstr "Muhimligi: %1\n"
 
 #: printing/calprintdefaultplugins.cpp:530
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "subitem Secrecy: secrecyString"
 msgid "Secrecy: %1\n"
-msgstr "Boshi: %1"
+msgstr "Maxfiyligi: %1\n"
 
 #: printing/calprintdefaultplugins.cpp:548
-#, fuzzy, kde-format
-#| msgid "Attach&ments"
+#, kde-format
 msgid "No Attachments"
-msgstr "&Ilovalar"
+msgstr "Biriktirmalar yöq"
 
 #: printing/calprintdefaultplugins.cpp:551
-#, fuzzy, kde-format
+#, kde-format
 msgid "1 Attachment:"
 msgid_plural "%1 Attachments:"
-msgstr[0] "&Ilovalar"
+msgstr[0] "1 ta biriktirma:"
+msgstr[1] "%1 ta biriktirma:"
 
 #: printing/calprintdefaultplugins.cpp:557
 #, kde-format
 msgctxt "Spacer for list of attachments"
 msgid "  "
-msgstr ""
+msgstr "  "
 
 #: printing/calprintdefaultplugins.cpp:574
-#, fuzzy, kde-format
+#, kde-format
 msgid "No Attendees"
-msgstr "&Qatnashuvchilar"
+msgstr "Qatnaşuvçilar yöq"
 
 #: printing/calprintdefaultplugins.cpp:576
-#, fuzzy, kde-format
+#, kde-format
 msgid "1 Attendee:"
 msgid_plural "%1 Attendees:"
-msgstr[0] "1 daqiqa"
+msgstr[0] "1 ta qatnaşuvçi:"
+msgstr[1] "%1 ta qatnaşuvçi:"
 
 #: printing/calprintdefaultplugins.cpp:588
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt ""
 "Formatting of an attendee: 'Name (Role): Status', e.g. 'Reinhold Kainhofer "
 "<reinhold@kainhofer.com> (Participant): Awaiting Response'"
 msgid "%1 (%2): %3"
-msgstr "%1 %2"
+msgstr "%1 (%2): %3"
 
 #: printing/calprintdefaultplugins.cpp:606
-#, fuzzy, kde-format
+#, kde-format
 msgid "Status: %1"
-msgstr "Boshi: %1"
+msgstr "Holat: %1"
 
 #: printing/calprintdefaultplugins.cpp:610
-#, fuzzy, kde-format
+#, kde-format
 msgid "Secrecy: %1"
-msgstr "Boshi: %1"
+msgstr "Maxfiylik: %1"
 
 #: printing/calprintdefaultplugins.cpp:616
 #, kde-format
 msgid "Show as: Busy"
-msgstr ""
+msgstr "Band sifatida körsatiş"
 
 #: printing/calprintdefaultplugins.cpp:618
 #, kde-format
 msgid "Show as: Free"
-msgstr ""
+msgstr "Böş sifatida körsatiş"
 
 #: printing/calprintdefaultplugins.cpp:624
 #, kde-format
 msgid "This task is overdue!"
-msgstr ""
+msgstr "Bu vazifaning muddati ötib ketgan!"
 
 #: printing/calprintdefaultplugins.cpp:630
-#, fuzzy, kde-format
+#, kde-format
 msgid "Settings: "
-msgstr "Uchrashuv"
+msgstr "Sozlamalar: "
 
 #: printing/calprintdefaultplugins.cpp:635
 #, kde-format
 msgid "Tags: "
-msgstr ""
+msgstr "Teglar: "
 
 #: printing/calprintdefaultplugins.cpp:728 printing/calprintpluginbase.cpp:924
 #: printing/calprintpluginbase.cpp:1064 printing/calprintpluginbase.cpp:1121
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "summary, location"
 msgid "%1, %2"
-msgstr "%1 %2"
+msgstr "%1, %2"
 
 #: printing/calprintdefaultplugins.cpp:731 printing/calprintpluginbase.cpp:943
 #: printing/calprintpluginbase.cpp:1067
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "summary, categories"
 msgid "%1, %2"
-msgstr "%1 %2"
+msgstr "%1, %2"
 
 #: printing/calprintdefaultplugins.cpp:786
-#, fuzzy, kde-format
-#| msgid "All Day"
+#, kde-format
 msgctxt "label for timetable all-day boxes"
 msgid "All day"
-msgstr "Kun boʻyi"
+msgstr "Kun böyi"
 
 #: printing/calprintdefaultplugins.cpp:991
 #: printing/calprintdefaultplugins.cpp:1217 printing/yearprint.cpp:146
 #, kde-format
 msgctxt "date from-to"
 msgid "%1–%2"
-msgstr ""
+msgstr "%1–%2"
 
 #: printing/calprintdefaultplugins.cpp:1239
 #, kde-format
 msgctxt "date from - to (week number)"
 msgid "%1–%2 (Week %3)"
-msgstr ""
+msgstr "%1–%2 (%3-hafta)"
 
 #: printing/calprintdefaultplugins.cpp:1241
 #, kde-format
@@ -2106,80 +2168,73 @@ msgid ""
 "%1–%2\n"
 "(Week %3)"
 msgstr ""
+"%1–%2\n"
+"(%3-hafta)"
 
 #: printing/calprintdefaultplugins.cpp:1426
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "monthname year"
 msgid "%1 %2"
 msgstr "%1 %2"
 
 #: printing/calprintdefaultplugins.cpp:1539
-#, fuzzy, kde-format
-#| msgid "Summary"
+#, kde-format
 msgctxt "@option sort by summary"
 msgid "Summary"
-msgstr "Hisobot"
+msgstr "Qisqaça mazmun"
 
 #: printing/calprintdefaultplugins.cpp:1540
-#, fuzzy, kde-format
-#| msgid "Start Date"
+#, kde-format
 msgctxt "@option sort by start date/time"
 msgid "Start Date"
-msgstr "Boshlash kuni"
+msgstr "Boşlaniş sanasi"
 
 #: printing/calprintdefaultplugins.cpp:1541
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option sort by due date/time"
 msgid "Due Date"
-msgstr "Sana va vaqt"
+msgstr "Muddat"
 
 #: printing/calprintdefaultplugins.cpp:1542
-#, fuzzy, kde-format
-#| msgid "Priority"
+#, kde-format
 msgctxt "@option sort by priority"
 msgid "Priority"
-msgstr "Muhimlik darajasi"
+msgstr "Ustuvorlik"
 
 #: printing/calprintdefaultplugins.cpp:1543
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option sort by percent completed"
 msgid "Percent Complete"
-msgstr "Bajarilgan"
+msgstr "Bajarilgan foiz"
 
 #: printing/calprintdefaultplugins.cpp:1544
 #, kde-format
 msgctxt "@option sort by tags"
 msgid "Tags"
-msgstr ""
+msgstr "Teglar"
 
 #: printing/calprintdefaultplugins.cpp:1550
-#, fuzzy, kde-format
-#| msgid "Ascending"
+#, kde-format
 msgctxt "@option sort in increasing order"
 msgid "Ascending"
-msgstr "Koʻpayish boʻyicha"
+msgstr "Ösiş tartibida"
 
 #: printing/calprintdefaultplugins.cpp:1551
-#, fuzzy, kde-format
-#| msgid "Descending"
+#, kde-format
 msgctxt "@option sort in decreasing order"
 msgid "Descending"
-msgstr "Kamayish boʻyicha"
+msgstr "Kamayiş tartibida"
 
 #: printing/calprintdefaultplugins.cpp:1564
 #, kde-format
 msgid "To-do list"
-msgstr "Vazifalar roʻyxati"
+msgstr "Vazifalar röyxati"
 
 #: printing/calprintdefaultplugins.cpp:1616
 #: printing/calprintpluginbase.cpp:1724 templates/todo.html:191
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgid "%1%"
-msgstr "%1 %2"
+msgstr "%1%"
 
 #: printing/calprintdefaultplugins.cpp:1627
 #, kde-format
@@ -2187,120 +2242,114 @@ msgid "Priority"
 msgstr "Muhimlik darajasi"
 
 #: printing/calprintdefaultplugins.cpp:1637
-#, fuzzy, kde-format
-#| msgid "&Date:"
+#, kde-format
 msgctxt "@label to-do due date"
 msgid "Due"
-msgstr "Sa&na:"
+msgstr "Muddati"
 
 #: printing/calprintdefaultplugins.cpp:1647
-#, fuzzy, kde-format
-#| msgid "Start"
+#, kde-format
 msgctxt "@label to-do start date"
 msgid "Start"
-msgstr "Ishga tushirish"
+msgstr "Boşlanişi"
 
 #: printing/calprintdefaultplugins.cpp:1657
-#, fuzzy, kde-format
-#| msgid "Complete"
+#, kde-format
 msgctxt "@label to-do percentage complete"
 msgid "Complete"
-msgstr "Bajarilgan"
+msgstr "Bajarildi"
 
 #: printing/calprintdefaultplugins.cpp:1667
 #, kde-format
 msgctxt "@label to-do categories"
 msgid "Tags"
-msgstr ""
+msgstr "Teglar"
 
 #: printing/calprintdefaultplugins.h:52
 #, kde-format
 msgid "Print &incidence"
-msgstr ""
+msgstr "&Hodisani çop etiş"
 
 #: printing/calprintdefaultplugins.h:59
 #, kde-format
 msgid "Prints an incidence on one page"
-msgstr ""
+msgstr "Hodisani bir sahifada çop etadi"
 
 #: printing/calprintdefaultplugins.h:175
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print da&y"
-msgstr "Bosib chiqarish uslubi"
+msgstr "&Kunni çop etiş"
 
 #: printing/calprintdefaultplugins.h:180
 #, kde-format
 msgid "Prints all events of a single day on one page"
-msgstr ""
+msgstr "Bir kunning barça tadbirlarini bir sahifada çop etadi"
 
 #: printing/calprintdefaultplugins.h:234
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print &week"
-msgstr "Bosib chiqarish uslubi"
+msgstr "&Haftani çop etiş"
 
 #: printing/calprintdefaultplugins.h:239
 #, kde-format
 msgid "Prints all events of one week on one page"
-msgstr ""
+msgstr "Bir haftaning barça tadbirlarini bir sahifada çop etadi"
 
 #: printing/calprintdefaultplugins.h:300
 #, kde-format
 msgid "Print mont&h"
-msgstr "&Oyni bosib chiqarish"
+msgstr "&Oyni bosib çiqariş"
 
 #: printing/calprintdefaultplugins.h:305
 #, kde-format
 msgid "Prints all events of one month on one page"
-msgstr ""
+msgstr "Bir oyning barça tadbirlarini bir sahifada çop etadi"
 
 #: printing/calprintdefaultplugins.h:355
 #, kde-format
 msgid "Print to-&dos"
-msgstr "Vazifalarni &bosib chiqarish"
+msgstr "Vazifalarni &bosib çiqariş"
 
 #: printing/calprintdefaultplugins.h:360
-#, fuzzy, kde-format
+#, kde-format
 msgid "Prints all to-dos in a (tree-like) list"
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr "Barça vazifalarni (daraxtsimon) röyxatda çop etadi"
 
 #: printing/calprinter.cpp:119
 #, kde-format
 msgctxt "@info"
 msgid "Unable to print, an invalid print style was specified."
-msgstr ""
+msgstr "Çop etib bölmadi, notöğri çop etiş uslubi belgilangan."
 
 #: printing/calprinter.cpp:119
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "Printing error"
-msgstr "Bosib chiqarish uslubi"
+msgstr "Çop etiş xatosi"
 
 #: printing/calprinter.cpp:162
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "Print"
-msgstr "Bosib chiqarish uslubi"
+msgstr "Bosib çiqariş"
 
 #: printing/calprinter.cpp:181
-#, fuzzy, kde-format
-#| msgid "Print Style"
+#, kde-format
 msgctxt "@title:group"
 msgid "Print Style"
-msgstr "Bosib chiqarish uslubi"
+msgstr "Çop etiş uslubi"
 
 #: printing/calprinter.cpp:193
-#, fuzzy, kde-format
-#| msgid "Start &time:"
+#, kde-format
 msgctxt "@label"
 msgid "Page &orientation:"
-msgstr "Boshlash &vaqti:"
+msgstr "Sahifa &yönalişi:"
 
 #: printing/calprinter.cpp:198
-#, fuzzy, kde-format
-#| msgid "Start &time:"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the print orientation"
-msgstr "Boshlash &vaqti:"
+msgstr "Çop etiş yönalişini belgilang"
 
 #: printing/calprinter.cpp:200
 #, kde-format
@@ -2310,37 +2359,39 @@ msgid ""
 "\". You can also default to the orientation best suited to the selected "
 "style or to your printer's default setting."
 msgstr ""
+"Çiqiş «kitob» yoki «albom» yönalişida çop etilişini tanlang. Şuningdek, "
+"tanlangan uslubga eng mos keladigan yönalişni yoki printeringizning andoza "
+"sozlamasini ham tanlaşingiz mumkin."
 
 #: printing/calprinter.cpp:203
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Use Default Orientation of Selected Style"
-msgstr ""
+msgstr "Tanlangan uslubning andoza yönalişidan foydalaniş"
 
 #: printing/calprinter.cpp:204
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Use Printer Default"
-msgstr ""
+msgstr "Printer andozasidan foydalaniş"
 
 #: printing/calprinter.cpp:205
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Portrait"
-msgstr "Muhimlik darajasi"
+msgstr "Tik (Portret)"
 
 #: printing/calprinter.cpp:206
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Landscape"
-msgstr ""
+msgstr "Yotiq (Albom)"
 
 #: printing/calprinter.cpp:228
-#, fuzzy, kde-format
-#| msgid "Select Cate&gories..."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the type of print"
-msgstr "Turkumlarni &tanlash"
+msgstr "Çop etiş turini tanlang"
 
 #: printing/calprinter.cpp:230
 #, kde-format
@@ -2350,13 +2401,16 @@ msgid ""
 "to print an individual item, or all the items for a specific time range "
 "(like a day, week or month), or you may want to print your to-do list."
 msgstr ""
+"Qilmoqçi bölgan çop etiş turlaridan birini tanlang. Siz alohida elementni "
+"yoki maʼlum bir vaqt oraliğidagi (masalan, kun, hafta yoki oy) barça "
+"elementlarni çop etişingiz yoxud vazifalar röyxatingizni çop etişingiz "
+"mumkin."
 
 #: printing/calprinter.cpp:258
-#, fuzzy, kde-format
-#| msgid "&Preview"
+#, kde-format
 msgctxt "@action:button"
 msgid "&Preview"
-msgstr "Koʻrib &chiqish"
+msgstr "&Oldindan köriş"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: printing/calprintincidenceconfig_base.ui:17
@@ -2371,13 +2425,20 @@ msgid ""
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
 "weight:600;\">Print incidence options:</span></p></body></html>"
 msgstr ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Hodisani çop etiş parametrlari:</span></p></body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowDetails)
 #: printing/calprintincidenceconfig_base.ui:33
-#, fuzzy, kde-format
-#| msgid "&Description"
+#, kde-format
 msgid "Print incidence details"
-msgstr "&Taʼrifi"
+msgstr "Hodisa tafsilotlarini çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowDetails)
 #: printing/calprintincidenceconfig_base.ui:36
@@ -2386,58 +2447,62 @@ msgid ""
 "Check this box if you want to print more details for the incidence, "
 "including the visibility and secrecy properties."
 msgstr ""
+"Hodisaning körinişi va maxfiylik xossalarini ham öz içiga olgan köproq "
+"tafsilotlarini çop etmoqçi bölsangiz, uşbu katakçani belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowDetails)
 #: printing/calprintincidenceconfig_base.ui:39
 #, kde-format
 msgid "Detai&ls (visiblility, secrecy, etc.)"
-msgstr ""
+msgstr "&Tafsilotlar (köriniş, maxfiylik va h.k.)"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowAttendees)
 #: printing/calprintincidenceconfig_base.ui:46
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print the attendees"
-msgstr "1 daqiqa"
+msgstr "Qatnaşuvçilarni çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowAttendees)
 #: printing/calprintincidenceconfig_base.ui:49
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "Check this box if you want the attendees list included on the print-out."
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr ""
+"Çop etilgan nusxaga qatnaşuvçilar röyxati kiritilişini istasangiz, uşbu "
+"katakçani belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowAttendees)
 #: printing/calprintincidenceconfig_base.ui:52
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Attendees"
-msgstr "&Qatnashuvchilar"
+msgstr "&Qatnaşuvçilar"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowSubitemsNotes)
 #: printing/calprintincidenceconfig_base.ui:59
-#, fuzzy, kde-format
-#| msgid "Print to-&dos"
+#, kde-format
 msgid "Print the notes"
-msgstr "Vazifalarni &bosib chiqarish"
+msgstr "Qaydlarni çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowSubitemsNotes)
 #: printing/calprintincidenceconfig_base.ui:62
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "Check this box if you want the incidence notes included on the print-out."
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr ""
+"Çop etilgan nusxaga hodisa qaydlari kiritilişini istasangiz, uşbu katakçani "
+"belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowSubitemsNotes)
 #: printing/calprintincidenceconfig_base.ui:65
-#, fuzzy, kde-format
-#| msgid "No filter"
+#, kde-format
 msgid "&Notes, subitems"
-msgstr "Filter yoʻq"
+msgstr "&Qaydlar, ostki elementlar"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowAttachments)
 #: printing/calprintincidenceconfig_base.ui:72
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print the attachments"
-msgstr "Ilovani qoʻshish"
+msgstr "Biriktirmalarni çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mShowAttachments)
 #: printing/calprintincidenceconfig_base.ui:75
@@ -2446,6 +2511,8 @@ msgid ""
 "Check this box if you want the attachment information included on the print-"
 "out. The attachments themselves are not printed."
 msgstr ""
+"Çop etilgan nusxaga biriktirmalar haqidagi maʼlumotlar kiritilişini "
+"istasangiz, uşbu katakçani belgilang. Biriktirmalarning özi çop etilmaydi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowAttachments)
 #: printing/calprintincidenceconfig_base.ui:78
@@ -2460,14 +2527,16 @@ msgid ""
 "Check this box if you want to draw note lines in the empty area of the "
 "print. This is useful if you want to hand-write notes on this print-out."
 msgstr ""
+"Çop etişning böş joyida qayd çiziqlarini çizişni istasangiz, uşbu katakçani "
+"belgilang. Bu çop etilgan nusxaga qölda qaydlar yozişni istasangiz "
+"foydalidir."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowNoteLines)
 #: printing/calprintincidenceconfig_base.ui:100
 #: printing/calprintmonthconfig_base.ui:259
-#, fuzzy, kde-format
-#| msgid "Other Options"
+#, kde-format
 msgid "Show note &lines"
-msgstr "Boshqa parametrlar"
+msgstr "Qayd &çiziqlarini körsatiş"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: printing/calprintjournalconfig_base.ui:17
@@ -2482,20 +2551,26 @@ msgid ""
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
 "weight:600;\">Print journal options:</span></p></body></html>"
 msgstr ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Jurnalni çop etiş parametrlari:</span></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mAllJournals)
 #: printing/calprintjournalconfig_base.ui:30
-#, fuzzy, kde-format
-#| msgid "Edit this journal entry"
+#, kde-format
 msgid "&All journal entries"
-msgstr "Ushbu kundalik yozuvini tahrirlash"
+msgstr "&Barça jurnal yozuvlari"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mRangeJournals)
 #: printing/calprintjournalconfig_base.ui:43
-#, fuzzy, kde-format
-#| msgid "Date && Time Range"
+#, kde-format
 msgid "Date &range:"
-msgstr "Sana va vaqt oraligʻi"
+msgstr "Sanalar &oraliği:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: printing/calprintmonthconfig_base.ui:17
@@ -2510,6 +2585,14 @@ msgid ""
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
 "weight:600;\">Print month options:</span></p></body></html>"
 msgstr ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Oyni çop etiş parametrlari:</span></p></body></html>"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mFromDateLabel)
 #. i18n: ectx: property (whatsThis), widget (QComboBox, mFromMonth)
@@ -2521,27 +2604,28 @@ msgid ""
 "This option defines the first month to be printed. Use the option <i>End "
 "month</i> to define the last month in this range."
 msgstr ""
+"Bir vaqtning özida bir neçta oyni çop etmoqçi bölganingizda, oylar oraliğini "
+"belgilaşingiz mumkin. Bu parametr çop etiladigan birinçi oyni belgilaydi. "
+"Uşbu oraliqdagi oxirgi oyni belgilaş uçun <i>Tugaş oyi</i> parametridan "
+"foydalaning."
 
 #. i18n: ectx: property (text), widget (QLabel, mFromDateLabel)
 #: printing/calprintmonthconfig_base.ui:33
-#, fuzzy, kde-format
-#| msgid "&Start month:"
+#, kde-format
 msgid "Sta&rt month:"
-msgstr "&Boshlash oyi:"
+msgstr "&Boşlaniş oyi:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, mFromMonth)
 #: printing/calprintmonthconfig_base.ui:43
-#, fuzzy, kde-format
-#| msgid "Sets the Title of this event or to-do."
+#, kde-format
 msgid "Starting month for printing"
-msgstr "Ushbu hodisa yoki vazifa sarlavhasini moslash."
+msgstr "Çop etiş uçun boşlaniş oyi"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, mFromYear)
 #: printing/calprintmonthconfig_base.ui:53
-#, fuzzy, kde-format
-#| msgid "Sets the Title of this event or to-do."
+#, kde-format
 msgid "Starting year for printing"
-msgstr "Ushbu hodisa yoki vazifa sarlavhasini moslash."
+msgstr "Çop etiş uçun boşlaniş yili"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, mFromYear)
 #: printing/calprintmonthconfig_base.ui:56
@@ -2551,6 +2635,10 @@ msgid ""
 "option defines the first year to be printed. Use the option <i>End year</i> "
 "to define the last year in this range."
 msgstr ""
+"Bir vaqtning özida bir neçta yilni çop etmoqçi bölganingizda, yillar "
+"oraliğini belgilaşingiz mumkin. Bu parametr çop etiladigan birinçi yilni "
+"belgilaydi. Uşbu oraliqdagi oxirgi yilni belgilaş uçun <i>Tugaş yili</i> "
+"parametridan foydalaning."
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mToDateLabel)
 #. i18n: ectx: property (whatsThis), widget (QComboBox, mToMonth)
@@ -2562,26 +2650,28 @@ msgid ""
 "This option defines the last month to be printed. Use the option <i>Start "
 "month</i> to define the first month in this range."
 msgstr ""
+"Bir vaqtning özida bir neçta oyni çop etmoqçi bölganingizda, oylar oraliğini "
+"belgilaşingiz mumkin. Bu parametr çop etiladigan oxirgi oyni belgilaydi. "
+"Uşbu oraliqdagi birinçi oyni belgilaş uçun <i>Boşlaniş oyi</i> parametridan "
+"foydalaning."
 
 #. i18n: ectx: property (text), widget (QLabel, mToDateLabel)
 #: printing/calprintmonthconfig_base.ui:72
 #, kde-format
 msgid "&End month:"
-msgstr "Tugash &oyi:"
+msgstr "Tugaş &oyi:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, mToMonth)
 #: printing/calprintmonthconfig_base.ui:82
-#, fuzzy, kde-format
-#| msgid "Sets the Title of this event or to-do."
+#, kde-format
 msgid "Ending month for the print"
-msgstr "Ushbu hodisa yoki vazifa sarlavhasini moslash."
+msgstr "Çop etiş uçun tugaş oyi"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, mToYear)
 #: printing/calprintmonthconfig_base.ui:92
-#, fuzzy, kde-format
-#| msgid "Sets the Title of this event or to-do."
+#, kde-format
 msgid "Ending year for the print"
-msgstr "Ushbu hodisa yoki vazifa sarlavhasini moslash."
+msgstr "Çop etiş uçun tugaş yili"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, mToYear)
 #: printing/calprintmonthconfig_base.ui:95
@@ -2591,12 +2681,16 @@ msgid ""
 "option defines the last year to be printed. Use the option <i>Start year</i> "
 "to define the first year in this range."
 msgstr ""
+"Bir vaqtning özida bir neçta yilni çop etmoqçi bölganingizda, yillar "
+"oraliğini belgilaşingiz mumkin. Bu parametr çop etiladigan oxirgi yilni "
+"belgilaydi. Uşbu oraliqdagi birinçi yilni belgilaş uçun <i>Boşlaniş yili</i> "
+"parametridan foydalaning."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mRecurDaily)
 #: printing/calprintmonthconfig_base.ui:195
 #, kde-format
 msgid "Print daily recurring items"
-msgstr ""
+msgstr "Har kuni takrorlanadigan elementlarni çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mRecurDaily)
 #: printing/calprintmonthconfig_base.ui:198
@@ -2606,20 +2700,21 @@ msgid ""
 "events in the print. They take a lot of space and make the month view "
 "needlessly complicated."
 msgstr ""
+"Uşbu parametr yordamida çop etişda har kuni takrorlanadigan vazifalar va "
+"tadbirlarni çiqarib taşlaş mumkin. Ular köp joy egallaydi va oy körinişini "
+"keraksiz darajada murakkablaştiradi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mRecurDaily)
 #: printing/calprintmonthconfig_base.ui:201
-#, fuzzy, kde-format
-#| msgid "Hide &recurring events and to-dos"
+#, kde-format
 msgid "Include daily re&curring to-dos and events"
-msgstr "Qay&tariladigan hodisa va vazifalarni bekitish"
+msgstr "Har kuni takrorlanadigan &vazifalar va tadbirlarni kiritiş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mRecurWeekly)
 #: printing/calprintmonthconfig_base.ui:208
-#, fuzzy, kde-format
-#| msgid "Hide &recurring events and to-dos"
+#, kde-format
 msgid "Print weekly recurring items"
-msgstr "Qay&tariladigan hodisa va vazifalarni bekitish"
+msgstr "Har hafta takrorlanadigan elementlarni çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mRecurWeekly)
 #: printing/calprintmonthconfig_base.ui:211
@@ -2628,87 +2723,87 @@ msgid ""
 "Similar to \"Print daily recurring to-dos and events\". Weekly to-dos and "
 "events will be omitted when making a print of the selected month."
 msgstr ""
+"«Har kuni takrorlanadigan vazifalar va tadbirlarni çop etiş» ga öxşaş. "
+"Tanlangan oyni çop etişda haftalik vazifalar va tadbirlar tuşirib "
+"qoldiriladi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mRecurWeekly)
 #: printing/calprintmonthconfig_base.ui:214
-#, fuzzy, kde-format
-#| msgid "Hide &recurring events and to-dos"
+#, kde-format
 msgid "Include weekl&y recurring to-dos and events"
-msgstr "Qay&tariladigan hodisa va vazifalarni bekitish"
+msgstr "Har hafta &takrorlanadigan vazifalar va tadbirlarni kiritiş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mWeekNumbers)
 #: printing/calprintmonthconfig_base.ui:230
-#, fuzzy, kde-format
-#| msgid "Print to-&dos"
+#, kde-format
 msgid "Print week numbers"
-msgstr "Vazifalarni &bosib chiqarish"
+msgstr "Hafta raqamlarini çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mWeekNumbers)
 #: printing/calprintmonthconfig_base.ui:233
 #, kde-format
 msgid "Enable this to print week numbers at the left of each row."
 msgstr ""
+"Har bir qatorning çap tomonida hafta raqamlarini çop etiş uçun buni yoqing."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mWeekNumbers)
 #: printing/calprintmonthconfig_base.ui:236
-#, fuzzy, kde-format
-#| msgid "Print to-&dos"
+#, kde-format
 msgid "Print week &numbers"
-msgstr "Vazifalarni &bosib chiqarish"
+msgstr "Hafta &raqamlarini çop etiş"
 
 #: printing/calprintpluginbase.cpp:148
 #, kde-format
 msgctxt "@label:textbox"
 msgid "This printing style does not have any configuration options."
-msgstr ""
+msgstr "Uşbu çop etiş uslubida heç qanday moslaştiriş parametrlari yöq."
 
 #: printing/calprintpluginbase.cpp:304
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@item:intext delimiter for joining holiday names"
 msgid ","
-msgstr ", "
+msgstr ","
 
 #: printing/calprintpluginbase.cpp:316
 #, kde-format
 msgid "Holiday"
-msgstr "Dam olish"
+msgstr "Dam oliş"
 
 #: printing/calprintpluginbase.cpp:614
-#, fuzzy, kde-format
-#| msgid "Undo (%1)"
+#, kde-format
 msgctxt "print date: formatted-datetime"
 msgid "printed: %1"
-msgstr "Bekor qilish (%1)"
+msgstr "çop etildi: %1"
 
 #: printing/calprintpluginbase.cpp:929
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "starttime - endtime summary"
 msgid "%1-%2 %3"
-msgstr "%1 %2"
+msgstr "%1-%2 %3"
 
 #: printing/calprintpluginbase.cpp:935
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "starttime - endtime summary, location"
 msgid "%1-%2 %3, %4"
-msgstr "%1 %2"
+msgstr "%1-%2 %3, %4"
 
 #: printing/calprintpluginbase.cpp:1002
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "weekday, shortmonthname daynumber"
 msgid "%1, %2 %3"
-msgstr "%1 %2"
+msgstr "%1, %2 %3"
 
 #: printing/calprintpluginbase.cpp:1128
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "to-do summary (Due: datetime)"
 msgid "%1 (Due: %2)"
-msgstr "Tugash kuni: %1"
+msgstr "%1 (Muddati: %2)"
 
 #: printing/calprintpluginbase.cpp:1133
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "to-do summary (Due: date)"
 msgid "%1 (Due: %2)"
-msgstr "Tugash kuni: %1"
+msgstr "%1 (Muddati: %2)"
 
 #: printing/calprintpluginbase.cpp:1140
 #, kde-format
@@ -2716,16 +2811,16 @@ msgid "To-do: %1"
 msgstr "Vazifa: %1"
 
 #: printing/calprintpluginbase.cpp:1874
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Date range: Month dayStart - dayEnd"
 msgid "%1 %2–%3"
-msgstr "%1 %2"
+msgstr "%1 %2–%3"
 
 #: printing/calprintpluginbase.cpp:1880
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Date range: monthStart dayStart - monthEnd dayEnd"
 msgid "%1 %2–%3 %4"
-msgstr "%1 %2"
+msgstr "%1 %2–%3 %4"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: printing/calprinttodoconfig_base.ui:17
@@ -2740,14 +2835,22 @@ msgid ""
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
 "weight:600;\">Print to-dos options:</span></p></body></html>"
 msgstr ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Vazifalarni çop etiş parametrlari:</span></p></body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, mTitleLabel)
 #. i18n: ectx: property (toolTip), widget (QLineEdit, mTitle)
 #: printing/calprinttodoconfig_base.ui:26
 #: printing/calprinttodoconfig_base.ui:42
-#, fuzzy, kde-format
+#, kde-format
 msgid "Name for this to-do list"
-msgstr "Ishga tushirilmasin"
+msgstr "Uşbu vazifalar röyxati uçun nom"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, mTitleLabel)
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, mTitle)
@@ -2757,6 +2860,8 @@ msgstr "Ishga tushirilmasin"
 msgid ""
 "Enter a name for this to-do list that will be put at the top of the print-out"
 msgstr ""
+"Çop etilgan nusxaning yuqorisiga qöyiladigan uşbu vazifalar röyxati uçun nom "
+"kiriting"
 
 #. i18n: ectx: property (text), widget (QLabel, mTitleLabel)
 #: printing/calprinttodoconfig_base.ui:32
@@ -2768,46 +2873,45 @@ msgstr "Sa&rlavha:"
 #: printing/calprinttodoconfig_base.ui:48
 #, kde-format
 msgid "To-do List"
-msgstr "Vazifalar roʻyxati"
+msgstr "Vazifalar röyxati"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mPrintType)
 #: printing/calprinttodoconfig_base.ui:57
 #, kde-format
 msgid "To-dos to Print"
-msgstr "Bosib chiqarish uchun vazifalar"
+msgstr "Bosib çiqariş uçun vazifalar"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintAll)
 #: printing/calprinttodoconfig_base.ui:63
-#, fuzzy, kde-format
-#| msgid "Print to-&dos"
+#, kde-format
 msgid "Print &all to-dos"
-msgstr "Vazifalarni &bosib chiqarish"
+msgstr "&Barça vazifalarni çop etiş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintUnfinished)
 #: printing/calprinttodoconfig_base.ui:73
-#, fuzzy, kde-format
-#| msgid "Print to-&dos"
+#, kde-format
 msgid "Print &uncompleted to-dos only"
-msgstr "Vazifalarni &bosib chiqarish"
+msgstr "Faqat &yakunlanmagan vazifalarni çop etiş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintDueRange)
 #: printing/calprinttodoconfig_base.ui:80
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print only to-dos due in the &range:"
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr "Faqat şu &oraliqda muddati tugaydigan vazifalarni çop etiş:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mPriority)
 #: printing/calprinttodoconfig_base.ui:258
-#, fuzzy, kde-format
-#| msgid "&Description"
+#, kde-format
 msgid "Print item priorities"
-msgstr "&Taʼrifi"
+msgstr "Element muhimligini çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mPriority)
 #: printing/calprinttodoconfig_base.ui:261
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check this option if you want to see the item priorities printed."
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr ""
+"Element muhimliklari çop etilişini körişni istasangiz, uşbu parametrni "
+"belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mPriority)
 #: printing/calprinttodoconfig_base.ui:264
@@ -2817,95 +2921,97 @@ msgstr "&Muhimlik darajasi"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mStartDate)
 #: printing/calprinttodoconfig_base.ui:274
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print item start dates"
-msgstr "Boshlash kuni:"
+msgstr "Element boşlaniş sanalarini çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mStartDate)
 #: printing/calprinttodoconfig_base.ui:277
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "Check this option if you want to see the item start dates (when work can "
 "begin) printed."
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr ""
+"Element boşlaniş sanalari (iş qaçon boşlanişi mumkinligi) çop etilişini "
+"körişni istasangiz, uşbu parametrni belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mStartDate)
 #: printing/calprinttodoconfig_base.ui:280
-#, fuzzy, kde-format
-#| msgid "&Start date:"
+#, kde-format
 msgid "&Start date"
-msgstr "&Boshlash kuni:"
+msgstr "&Boşlaniş sanasi"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mDueDate)
 #: printing/calprinttodoconfig_base.ui:287
-#, fuzzy, kde-format
-#| msgid "&Description"
+#, kde-format
 msgid "Print item due dates"
-msgstr "&Taʼrifi"
+msgstr "Element muddat sanalarini çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mDueDate)
 #: printing/calprinttodoconfig_base.ui:290
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check this option if you want to see the item due dates printed."
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr ""
+"Element muddat sanalari çop etilişini körişni istasangiz, uşbu parametrni "
+"belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mDueDate)
 #: printing/calprinttodoconfig_base.ui:293
-#, fuzzy, kde-format
+#, kde-format
 msgid "Du&e date"
-msgstr "Sana va vaqt"
+msgstr "&Muddat sanasi"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mPercentComplete)
 #: printing/calprinttodoconfig_base.ui:303
-#, fuzzy, kde-format
-#| msgid "&Description"
+#, kde-format
 msgid "Print item completion percentage"
-msgstr "&Taʼrifi"
+msgstr "Element bajariliş foizini çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mPercentComplete)
 #: printing/calprinttodoconfig_base.ui:306
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "Check this option if you want to see the item completion percentage printed "
 "as a number and bar graph."
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr ""
+"Element bajariliş foizi raqam va ustunli grafik sifatida çop etilişini "
+"körişni istasangiz, uşbu parametrni belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mPercentComplete)
 #: printing/calprinttodoconfig_base.ui:309
-#, fuzzy, kde-format
+#, kde-format
 msgid "Percentage co&mpleted"
-msgstr "Bajarilgan"
+msgstr "Bajarilgan &foiz"
 
 #. i18n: ectx: property (title), widget (QGroupBox, sortingOptionsBox)
 #: printing/calprinttodoconfig_base.ui:328
-#, fuzzy, kde-format
-#| msgid "Other Options"
+#, kde-format
 msgid "Sorting Options"
-msgstr "Boshqa parametrlar"
+msgstr "Saralaş parametrlari"
 
 #. i18n: ectx: property (text), widget (QLabel, sortFieldLabel)
 #: printing/calprinttodoconfig_base.ui:339
 #, kde-format
 msgid "Sort field:"
-msgstr "Saralash maydoni:"
+msgstr "Saralaş maydoni:"
 
 #. i18n: ectx: property (text), widget (QLabel, sortDirectionLabel)
 #: printing/calprinttodoconfig_base.ui:366
 #, kde-format
 msgid "Sort direction:"
-msgstr "Saralash yoʻnalishi:"
+msgstr "Saralaş yönalişi:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mConnectSubTodos)
 #: printing/calprinttodoconfig_base.ui:397
 #, kde-format
 msgid "Co&nnect sub-to-dos with its parent"
-msgstr ""
+msgstr "Ostki vazifalarni ota-onasi bilan &boğlaş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mStrikeOutCompleted)
 #: printing/calprinttodoconfig_base.ui:407
-#, fuzzy, kde-format
+#, kde-format
 msgid "Stri&ke out completed to-do summaries"
-msgstr "%1 da ba&jarilgan"
+msgstr "Yakunlangan vazifa xulosalarining &ustidan çiziş"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: printing/calprintweekconfig_base.ui:17
@@ -2920,18 +3026,27 @@ msgid ""
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
 "weight:600;\">Print week options:</span></p></body></html>"
 msgstr ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Haftani çop etiş parametrlari:</span></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeFilofax)
 #: printing/calprintweekconfig_base.ui:212
 #, kde-format
 msgid "Print date &range as Filofax format, one week per page"
 msgstr ""
+"Sanalar &oraliğini Filofax formatida, har bir sahifada bir hafta çop etiş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeTimetable)
 #: printing/calprintweekconfig_base.ui:222
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print as timeta&ble view, one week per page"
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr "Dars &jadvali körinişida, har bir sahifada bir hafta çop etiş"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mPrintTypeSplitWeek)
 #: printing/calprintweekconfig_base.ui:229
@@ -2940,12 +3055,14 @@ msgid ""
 "The split week view has the times to the left of the page, with two pages "
 "per week."
 msgstr ""
+"Bölingan hafta körinişida vaqtlar sahifaning çap tomonida joylaşadi, har bir "
+"hafta uçun ikkita sahifa ajratiladi."
 
 #. i18n: ectx: property (text), widget (QRadioButton, mPrintTypeSplitWeek)
 #: printing/calprintweekconfig_base.ui:232
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print as split wee&k view"
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr "Bölingan &hafta körinişida çop etiş"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: printing/calprintyearconfig_base.ui:14
@@ -2954,25 +3071,24 @@ msgid ""
 "<html><head/><body><p><span style=\" font-size:9pt; font-weight:600;\">Print "
 "year options:</span></p></body></html>"
 msgstr ""
+"<html><head/><body><p><span style=\" font-size:9pt; font-weight:600;\">Yilni "
+"çop etiş parametrlari:</span></p></body></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mDateRangeGroup)
 #: printing/calprintyearconfig_base.ui:21
-#, fuzzy, kde-format
-#| msgid "Date && Time Range"
+#, kde-format
 msgid "Date Range"
-msgstr "Sana va vaqt oraligʻi"
+msgstr "Sanalar oraliği"
 
 #. i18n: ectx: property (text), widget (QLabel, mYearLabel)
 #: printing/calprintyearconfig_base.ui:32
-#, fuzzy, kde-format
-#| msgid "&Yearly"
+#, kde-format
 msgid "&Year:"
-msgstr "Har &yil"
+msgstr "&Yil:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mGeneralGroup)
 #: printing/calprintyearconfig_base.ui:99
-#, fuzzy, kde-format
-#| msgid "General"
+#, kde-format
 msgid "General"
 msgstr "Umumiy"
 
@@ -2980,14 +3096,13 @@ msgstr "Umumiy"
 #: printing/calprintyearconfig_base.ui:105
 #, kde-format
 msgid "Num&ber of pages:"
-msgstr ""
+msgstr "Sahifalar &soni:"
 
 #. i18n: ectx: property (text), widget (QLabel, mSubDaysLabel)
 #: printing/calprintyearconfig_base.ui:121
-#, fuzzy, kde-format
-#| msgid "Other Options"
+#, kde-format
 msgid "Show &sub-day events as:"
-msgstr "Boshqa parametrlar"
+msgstr "&Kunlikdan qisqa tadbirlarni körsatiş:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, mSubDays)
 #. i18n: ectx: property (text), item, widget (QComboBox, mHolidays)
@@ -2995,418 +3110,357 @@ msgstr "Boshqa parametrlar"
 #: printing/calprintyearconfig_base.ui:165
 #, kde-format
 msgid "Text"
-msgstr ""
+msgstr "Matn"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, mSubDays)
 #. i18n: ectx: property (text), item, widget (QComboBox, mHolidays)
 #: printing/calprintyearconfig_base.ui:143
 #: printing/calprintyearconfig_base.ui:170
-#, fuzzy, kde-format
+#, kde-format
 msgid "Time Boxes"
-msgstr "Vaqt zonasi:"
+msgstr "Vaqt qutilari"
 
 #. i18n: ectx: property (text), widget (QLabel, mHolidaysLabel)
 #: printing/calprintyearconfig_base.ui:151
-#, fuzzy, kde-format
-#| msgid "Other Options"
+#, kde-format
 msgid "Show &holidays as:"
-msgstr "Boshqa parametrlar"
+msgstr "&Bayramlarni körsatiş:"
 
 #: printing/journalprint.cpp:108
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Description - date"
 msgid "%1 - %2"
-msgstr "%1 %2"
+msgstr "%1 - %2"
 
 #: printing/journalprint.cpp:130
 #, kde-format
 msgid "Person: %1"
-msgstr "Kishi: %1"
+msgstr "Kişi: %1"
 
 #: printing/journalprint.cpp:160
-#, fuzzy, kde-format
-#| msgid "Edit this journal entry"
+#, kde-format
 msgid "Journal entries"
-msgstr "Ushbu kundalik yozuvini tahrirlash"
+msgstr "Jurnal yozuvlari"
 
 #: printing/journalprint.h:33
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print &journal"
-msgstr "Kundalikni bosib chiqarish"
+msgstr "&Jurnalni çop etiş"
 
 #: printing/journalprint.h:38
 #, kde-format
 msgid "Prints all journals for a given date range"
-msgstr ""
+msgstr "Berilgan sanalar oraliği uçun barça jurnallarni çop etadi"
 
 #: printing/yearprint.h:31
-#, fuzzy, kde-format
+#, kde-format
 msgid "Print &year"
-msgstr "Bosib chiqarish uslubi"
+msgstr "&Yilni çop etiş"
 
 #: printing/yearprint.h:36
 #, kde-format
 msgid "Prints a calendar for an entire year"
-msgstr ""
+msgstr "Butun yil uçun taqvimni çop etadi"
 
 #: templates/attendee_row.html:17
-#, fuzzy
-#| msgid "KOrganizer"
 msgid "organizer"
-msgstr "KOrganizer"
+msgstr "taşkilotçi"
 
 #: templates/attendee_row.html:21
 msgid "myself"
-msgstr ""
+msgstr "men özim"
 
 #: templates/attendee_row.html:25
-#, fuzzy, kde-format
+#, kde-format
 msgid "delegated by %1)"
-msgstr "%1'ni oʻchirish"
+msgstr "%1 tomonidan vakolat berilgan)"
 
 #: templates/attendee_row.html:29
-#, fuzzy, kde-format
+#, kde-format
 msgid "delegated to %1)"
-msgstr "%1'ni oʻchirish"
+msgstr "%1 ga vakolat berilgan)"
 
 #: templates/attendee_row.html:36
-#, fuzzy
-#| msgid "Send Email"
 msgid "Send email"
-msgstr "Xat joʻnatish"
+msgstr "Elektron poçta yuboriş"
 
 #: templates/event.html:5
-#, fuzzy
-#| msgid "Events"
 msgid "Event"
-msgstr "Hodisalar"
+msgstr "Hodisa"
 
 #: templates/event.html:37 templates/event.html:40 templates/event.html:47
 #: templates/event.html:50 templates/journal.html:22
-#, fuzzy
-#| msgid "&Date:"
 msgid "Date:"
-msgstr "Sa&na:"
+msgstr "Sana:"
 
 #: templates/event.html:38
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "<beginDate> - <endDate>"
 msgid "%1 - %2"
-msgstr "%1 %2"
+msgstr "%1 - %2"
 
 #: templates/event.html:41 templates/event.html:51
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "Date as string"
 msgid "%1"
-msgstr "%1 %2"
+msgstr "%1"
 
 #: templates/event.html:48
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "<beginDateTime> - <endDateTime>"
 msgid "%1 - %2"
-msgstr "%1 %2"
+msgstr "%1 - %2"
 
 #: templates/event.html:54
-#, fuzzy
 msgid "Time:"
-msgstr "V&aqt:"
+msgstr "Vaqt:"
 
 #: templates/event.html:56
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "<beginTime> - <endTime>"
 msgid "%1 - %2"
-msgstr "%1 %2"
+msgstr "%1 - %2"
 
 #: templates/event.html:58
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "Time as string"
 msgid "%1"
-msgstr "%1 %2"
+msgstr "%1"
 
 #: templates/event.html:77
-#, fuzzy
-#| msgid "E&xceptions"
 msgctxt "Exception in event recurrence"
 msgid "Exception"
-msgstr "Qoidadan t&ashqari holatlar"
+msgstr "Istisno"
 
 #: templates/event.html:87
-#, fuzzy
-#| msgid "Birthday"
 msgid "Birthday:"
-msgstr "Tugʻilgan kun"
+msgstr "Tuğilgan kun:"
 
 #: templates/event.html:95
 msgid "Anniversary:"
-msgstr ""
+msgstr "Yubiley:"
 
 #: templates/event.html:165 templates/todo.html:143
 msgid "Optional participants:"
-msgstr ""
+msgstr "Ixtiyoriy qatnaşuvçilar:"
 
 #: templates/event.html:199 templates/todo.html:198
-#, fuzzy
 msgid "Attachment:"
 msgid_plural "Attachments:"
-msgstr[0] "&Ilovalar"
+msgstr[0] "Biriktirma:"
+msgstr[1] "Biriktirmalar:"
 
 #: templates/event.html:212 templates/journal.html:55 templates/todo.html:212
-#, fuzzy, kde-format
-#| msgid "Undo (%1)"
+#, kde-format
 msgid "Created: %1"
-msgstr "Bekor qilish (%1)"
+msgstr "Yaratilgan: %1"
 
 #: templates/event.html:213 templates/journal.html:56 templates/todo.html:213
-#, fuzzy, kde-format
-#| msgid "Undo (%1)"
+#, kde-format
 msgid "Modified: %1"
-msgstr "Bekor qilish (%1)"
+msgstr "Özgartirildi: %1"
 
 #: templates/event.html:214 templates/journal.html:57 templates/todo.html:214
-#, fuzzy, kde-format
-#| msgid "Person: %1"
+#, kde-format
 msgid "Revision: %1"
-msgstr "Kishi: %1"
+msgstr "Tahrir: %1"
 
 #: templates/freebusy.html:6
 #, kde-format
 msgid "Busy times in date range %1 - %2:"
-msgstr ""
+msgstr "%1 - %2 sanalar oraliğidagi band vaqtlar:"
 
 #: templates/freebusy.html:9
-#, fuzzy
-#| msgid "Busy"
 msgctxt "tag for busy period list"
 msgid "Busy:"
-msgstr "Band"
+msgstr "Band:"
 
 #: templates/freebusy.html:13
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "startDate for duration"
 msgid "%1 for %2"
-msgstr "%1 %2"
+msgstr "%1 (%2 davomida)"
 
 #: templates/freebusy.html:16
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "date, fromTime - toTime"
 msgid "%1, %2 - %3"
-msgstr "%1 %2"
+msgstr "%1, %2 - %3"
 
 #: templates/freebusy.html:18
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "fromDateTime - endDateTime"
 msgid "%1 - %2"
-msgstr "%1 %2"
+msgstr "%1 - %2"
 
 #: templates/incidence_header.html:10
-#, fuzzy
-#| msgid "Resources"
 msgid "Recurring incidence"
-msgstr "Manbalar"
+msgstr "Takrorlanadigan hodisa"
 
 #: templates/incidence_header.html:14
-#, fuzzy
 msgid "Incidence with a reminder"
-msgstr "Esga solish"
+msgstr "Eslatmali hodisa"
 
 #: templates/incidence_header.html:18
 msgid "Incidence is read only"
-msgstr ""
+msgstr "Hodisa faqat öqiş uçun"
 
 #: templates/journal.html:5
-#, fuzzy
-#| msgid "New &Journal..."
 msgid "Journal"
-msgstr "Yangi &kundalik"
+msgstr "Jurnal"
 
 #: templates/todo.html:5
-#, fuzzy
-#| msgid "To-do View"
 msgid "Todo"
-msgstr "Vazifalar koʻrinishi"
+msgstr "Vazifalar"
 
 #: templates/todo.html:37
-#, fuzzy
-#| msgid "&Start:"
 msgctxt "to-do start date/time"
 msgid "Start:"
-msgstr "&Boshi:"
+msgstr "Boşlanişi:"
 
 #: templates/todo.html:49
-#, fuzzy
-#| msgid "&Date:"
 msgctxt "to-do due date/time"
 msgid "Due:"
-msgstr "Sa&na:"
+msgstr "Muddati:"
 
 #: templates/todo.html:177
-#, fuzzy
-#| msgid "Priority"
 msgid "Priority:"
-msgstr "Muhimlik darajasi"
+msgstr "Ustuvorlik:"
 
 #: templates/todo.html:185
-#, fuzzy
-#| msgid "Complete"
 msgctxt "Completed: date"
 msgid "Completed:"
-msgstr "Bajarilgan"
+msgstr "Bajarildi:"
 
 #: templates/todo.html:190
-#, fuzzy
 msgid "Percent done:"
-msgstr "Bajarilgan"
+msgstr "Bajarilgan foiz:"
 
 #: utils.cpp:247
-#, fuzzy, kde-format
-#| msgid "New Calendar"
+#, kde-format
 msgctxt "@title:window"
 msgid "Select Calendar"
-msgstr "Yangi kalendar"
+msgstr "Taqvimni tanlaş"
 
 #: utils.cpp:248
-#, fuzzy, kde-format
-#| msgid "Sets the Title of this event or to-do."
+#, kde-format
 msgid "Select the calendar where this item will be stored."
-msgstr "Ushbu hodisa yoki vazifa sarlavhasini moslash."
+msgstr "Uşbu element saqlanadigan taqvimni tanlang."
 
 #: utils.cpp:352
-#, fuzzy, kde-format
-#| msgid "Use as &Default Calendar"
+#, kde-format
 msgctxt "this is the default event calendar"
 msgid "%1 (Default Event Calendar)"
-msgstr "Andoza &kalendar sifatida foydalanish"
+msgstr "%1 (Andoza tadbirlar taqvimi)"
 
 #: utils.cpp:354
-#, fuzzy, kde-format
-#| msgid "Use as &Default Calendar"
+#, kde-format
 msgctxt "this is the default todo calendar"
 msgid "%1 (Default Todo Calendar)"
-msgstr "Andoza &kalendar sifatida foydalanish"
+msgstr "%1 (Andoza vazifalar taqvimi)"
 
 #: utils.cpp:365
 #, kde-format
 msgctxt "a virtual folder type"
 msgid "Virtual"
-msgstr ""
+msgstr "Virtual"
 
 #: utils.cpp:367
-#, fuzzy, kde-format
-#| msgid "Calendar"
+#, kde-format
 msgid "Folder type:"
-msgstr "Kalendar"
+msgstr "Jild turi:"
 
 #: utils.cpp:377
-#, fuzzy, kde-format
-#| msgid "(None)"
+#, kde-format
 msgctxt "collection has no mimetypes to show the user"
 msgid "none"
-msgstr "(Yoʻq)"
+msgstr "yöq"
 
 #: utils.cpp:380
-#, fuzzy, kde-format
-#| msgid "Calendar"
+#, kde-format
 msgid "Content type:"
-msgstr "Kalendar"
+msgstr "Tarkib turi:"
 
 #: utils.cpp:386
 #, kde-format
 msgid "Rights:"
-msgstr ""
+msgstr "Huquqlar:"
 
 #: utils.cpp:389
-#, fuzzy, kde-format
-#| msgid "read-only"
+#, kde-format
 msgctxt "the calendar is read-only"
 msgid "read-only"
-msgstr "faqat oʻqishga"
+msgstr "faqat öqiş"
 
 #: utils.cpp:391
-#, fuzzy, kde-format
-#| msgid "Overwrite"
+#, kde-format
 msgctxt "the calendar is read and write"
 msgid "read+write"
-msgstr "Almashtirish"
+msgstr "öqiş+yoziş"
 
 #: utils.cpp:398
 #, kde-format
 msgctxt "blocking all reminders for this calendar"
 msgid "all"
-msgstr ""
+msgstr "barçasi"
 
 #: utils.cpp:401
-#, fuzzy, kde-format
-#| msgid "Audio"
+#, kde-format
 msgctxt "blocking audio reminders for this calendar"
 msgid "audio"
-msgstr "Audio"
+msgstr "audio"
 
 #: utils.cpp:403
-#, fuzzy, kde-format
-#| msgid "&Daily"
+#, kde-format
 msgctxt "blocking display pop-up dialog reminders for this calendar"
 msgid "display"
-msgstr "Har &kun"
+msgstr "ekran"
 
 #: utils.cpp:405
-#, fuzzy, kde-format
-#| msgid "Email"
+#, kde-format
 msgctxt "blocking email reminders for this calendar"
 msgid "email"
-msgstr "Elektron pochta"
+msgstr "elektron poçta"
 
 #: utils.cpp:407
-#, fuzzy, kde-format
-#| msgid "Proceed"
+#, kde-format
 msgctxt "blocking run a command reminders for this calendar"
 msgid "procedure"
-msgstr "Davom etish"
+msgstr "jarayon"
 
 #: utils.cpp:409
 #, kde-format
 msgctxt "blocking unknown type reminders for this calendar"
 msgid "other"
-msgstr ""
+msgstr "boşqa"
 
 #: utils.cpp:413
-#, fuzzy, kde-format
-#| msgid "(None)"
+#, kde-format
 msgctxt "not blocking any reminder types for this calendar"
 msgid "none"
-msgstr "(Yoʻq)"
+msgstr "yöq"
 
 #: utils.cpp:416
-#, fuzzy, kde-format
-#| msgid "Edit Reminders"
+#, kde-format
 msgid "Blocked Reminders:"
-msgstr "Esga solishni tahrirlash"
+msgstr "Bloklangan eslatmalar:"
 
 #: utils.cpp:493
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "search pattern for holidayname"
 msgid "^%1"
-msgstr "%1 %2"
+msgstr "^%1"
 
 #: utils.cpp:495
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgid "%1 (%2)"
-msgstr "%1 %2"
+msgstr "%1 (%2)"
 
 #: utils.cpp:500
 #, kde-format
 msgctxt "replace pattern for holidayname (countrycode)"
 msgid "^%1 \\(.*\\)"
-msgstr ""
+msgstr "^%1 \\(.*\\)"
 
 #, fuzzy
 #~| msgid "No filter"
