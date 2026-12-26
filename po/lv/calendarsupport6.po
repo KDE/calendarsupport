@@ -10,16 +10,16 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgid "Anonymous"
@@ -129,9 +129,9 @@ msgid ""
 "and to-dos have to be archived; this means you will not need to use this "
 "dialog box again, except to change the settings."
 msgstr ""
-"Ja šī iespēja ir ieslēgta, programma regulāri pārbaudīs, vai notikumu un "
-"uzdevumu saraksti ir jāarhivē. Tas nozīmē, ka šo lodziņu jums vairs nebūs "
-"jākonfigurē, izņemot, ja vēlēsities citus iestatījumus."
+"Ja šī iespēja ir ieslēgta, lietotne regulāri pārbaudīs, vai notikumu un "
+"uzdevumu saraksti ir jāarhivē. Tas nozīmē, ka šo dialoglodziņu jums vairs "
+"nebūs jākonfigurē, izņemot, ja vēlēsities citus iestatījumus."
 
 #: archivedialog.cpp:123
 #, kde-format
@@ -956,7 +956,7 @@ msgid ""
 msgstr ""
 "Atzīmējiet lauciņu, ja vēlaties ieslēgt atgādinājumus visiem no jauna "
 "izveidotajiem notikumiem. Jebkurā brīdī varat izslēgt atgādinājumus notikuma "
-"redaktora lodziņā."
+"redaktora dialoglodziņā."
 
 #. i18n: ectx: tooltip, entry (defaultEventReminders), group (Default Datetimes)
 #: kcalprefs.kcfg:83
@@ -979,7 +979,7 @@ msgid ""
 msgstr ""
 "Atzīmējiet lauciņu, ja vēlaties ieslēgt atgādinājumus visiem no jauna "
 "izveidotajiem uzdevumiem. Jebkurā brīdī varat izslēgt atgādinājumus uzdevumu "
-"redaktora lodziņā."
+"redaktora dialoglodziņā."
 
 #. i18n: ectx: tooltip, entry (defaultTodoReminders), group (Default Datetimes)
 #: kcalprefs.kcfg:89
@@ -3477,26 +3477,20 @@ msgstr "^%1 \\(.*\\)"
 #~ msgid "Calendar where the new note will be stored."
 #~ msgstr "Kalendārs, kurā saglabāt jauno piezīmi."
 
-#~| msgid "&Title:"
 #~ msgctxt "@label specify the title for this note"
 #~ msgid "Title:"
 #~ msgstr "Virsraksts:"
 
-#~| msgid "Text"
 #~ msgctxt "@label specify the text for this note"
 #~ msgid "Text:"
 #~ msgstr "Teksts:"
 
 #, fuzzy
-#~| msgctxt "@title:column reminder title"
-#~| msgid "Title"
 #~ msgctxt "@option sort by title"
 #~ msgid "Title"
 #~ msgstr "Virsraksts"
 
 #, fuzzy
-#~| msgctxt "@title:column, calendar event end date and time"
-#~| msgid "End date and time"
 #~ msgctxt "@option do not specify a date"
 #~ msgid "No Date"
 #~ msgstr "Beigu datums un laiks"
@@ -3558,7 +3552,6 @@ msgstr "^%1 \\(.*\\)"
 #~ msgstr "Drukāt šos ierakstus"
 
 #, fuzzy
-#~| msgid "Print list"
 #~ msgid "Print Item list"
 #~ msgstr "Izdrukāt sarakstu"
 
@@ -3619,12 +3612,10 @@ msgstr "^%1 \\(.*\\)"
 #~ msgstr "Zīmēt piezīmju līnijas tukšajās vietās"
 
 #, fuzzy
-#~| msgid "Exclude c&onfidential"
 #~ msgid "Exclude confidential items"
 #~ msgstr "Nedrukāt &konfidenciālos"
 
 #, fuzzy
-#~| msgid "Exclude pri&vate"
 #~ msgid "Exclude private items"
 #~ msgstr "Nedrukāt pri&vātos"
 
@@ -3637,12 +3628,10 @@ msgstr "^%1 \\(.*\\)"
 #~ msgstr "Atzīmējiet šo, lai rādītu piezīmju līnijas."
 
 #, fuzzy
-#~| msgid "Exclude c&onfidential"
 #~ msgid "Exclude &confidential"
 #~ msgstr "Nedrukāt &konfidenciālos"
 
 #, fuzzy
-#~| msgid "Description:"
 #~ msgid "&Description"
 #~ msgstr "Apraksts:"
 
@@ -3680,12 +3669,10 @@ msgstr "^%1 \\(.*\\)"
 #~ "vietas."
 
 #, fuzzy
-#~| msgid "Print as &Filofax page"
 #~ msgid "P&rint as Filofax page"
 #~ msgstr "Drukāt kā &Foliax lapu"
 
 #, fuzzy
-#~| msgid "Print as &timetable view"
 #~ msgid "Print as timeta&ble view"
 #~ msgstr "Drukāt laika &tabulas skatu"
 
@@ -3693,7 +3680,6 @@ msgstr "^%1 \\(.*\\)"
 #~ msgstr "Atzīmējiet šo, lai zīmētu piezīmju līnijas."
 
 #, fuzzy
-#~| msgid "Find Events"
 #~ msgid "Today's Events"
 #~ msgstr "Meklēt notikumus"
 
@@ -3701,8 +3687,6 @@ msgstr "^%1 \\(.*\\)"
 #~ msgstr "Iekļaut &aprakstus"
 
 #, fuzzy
-#~| msgctxt "@title:column reminder title"
-#~| msgid "Title"
 #~ msgctxt "@label to-do summary"
 #~ msgid "Title"
 #~ msgstr "Virsraksts"
@@ -3711,9 +3695,6 @@ msgstr "^%1 \\(.*\\)"
 #~ msgstr "Kategorijas:"
 
 #, fuzzy
-#~| msgid ""
-#~| "The timetable view supports colors. If you want to make use of colors "
-#~| "you should check this option. The category colors will be used."
 #~ msgid ""
 #~ "If you want to make use of colors you should check this option. The "
 #~ "category colors will be used."
@@ -3729,9 +3710,6 @@ msgstr "^%1 \\(.*\\)"
 #~ "krāsas. Tiks rādītas kategoriju krāsas."
 
 #, fuzzy
-#~| msgid ""
-#~| "This model can only handle event, task, journal or free-busy list "
-#~| "folders. The current collection holds mimetypes: %1"
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "This model can only handle event, task, journal or free-busy list "
@@ -3753,8 +3731,6 @@ msgstr "^%1 \\(.*\\)"
 #~ msgstr "Tips"
 
 #, fuzzy
-#~| msgctxt "unknown status"
-#~| msgid "unknown"
 #~ msgctxt "unknown calendar type"
 #~ msgid "unknown"
 #~ msgstr "nezināms"
@@ -3763,15 +3739,11 @@ msgstr "^%1 \\(.*\\)"
 #~ msgstr "Nekas nav izvēlēts."
 
 #, fuzzy
-#~| msgctxt "@title:tab general to-do settings"
-#~| msgid "General"
 #~ msgctxt "@title:tab General settings for a folder."
 #~ msgid "General"
 #~ msgstr "Pamata"
 
 #, fuzzy
-#~| msgctxt "filter name"
-#~| msgid "Name:"
 #~ msgctxt "@label:textbox Name of the folder."
 #~ msgid "&Name:"
 #~ msgstr "Nosaukums:"
@@ -3798,22 +3770,16 @@ msgstr "^%1 \\(.*\\)"
 #~ msgstr "Attēlošanas iestatījumi"
 
 #, fuzzy
-#~| msgctxt "@title:column, calendar event summary"
-#~| msgid "Summary"
 #~ msgctxt "@title:column calendar event summary"
 #~ msgid "Summary"
 #~ msgstr "Kopsavilkums"
 
 #, fuzzy
-#~| msgctxt "@title:column, calendar event end date and time"
-#~| msgid "End date and time"
 #~ msgctxt "@title:column calendar event end date and time"
 #~ msgid "End Date and Time"
 #~ msgstr "Beigu datums un laiks"
 
 #, fuzzy
-#~| msgctxt "@title:column, calendar event type"
-#~| msgid "Type"
 #~ msgctxt "@title:column calendar event type"
 #~ msgid "Type"
 #~ msgstr "Tips"
