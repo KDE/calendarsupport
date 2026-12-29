@@ -538,7 +538,7 @@ static QString cleanHtml(const QString &html)
     incidence[QStringLiteral("categories")] = todo->categories();
     incidence[QStringLiteral("priority")] = todo->priority();
     if (todo->isCompleted()) {
-        incidence[QStringLiteral("completedDate")] = todo->completed();
+        incidence[QStringLiteral("completedDate")] = todo->completed().toLocalTime();
     } else {
         incidence[QStringLiteral("percent")] = todo->percentComplete();
     }
