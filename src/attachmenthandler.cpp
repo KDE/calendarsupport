@@ -137,8 +137,6 @@ static QTemporaryFile *s_tempFile = nullptr;
 
 static QUrl tempFileForAttachment(const Attachment &attachment)
 {
-    QUrl url;
-
     QMimeDatabase const db;
     QStringList patterns = db.mimeTypeForName(attachment.mimeType()).globPatterns();
     if (!patterns.empty()) {
@@ -159,13 +157,13 @@ static QUrl tempFileForAttachment(const Attachment &attachment)
     QFile const tf(s_tempFile->fileName());
     if (tf.size() != attachment.size()) {
         // whoops. failed to write the entire attachment. return an invalid URL.
+        s_tempFile->setAutoRemove(true);
         delete s_tempFile;
         s_tempFile = nullptr;
-        return url;
+        return {};
     }
 
-    url.setPath(s_tempFile->fileName());
-    return url;
+    return QUrl::fromLocalFile(s_tempFile->fileName());
 }
 
 bool AttachmentHandler::view(const Attachment &attachment)
@@ -227,13 +225,16 @@ bool AttachmentHandler::saveAs(const Attachment &attachment)
     bool stat = false;
     if (attachment.isUri()) {
         // save the attachment url
-        auto job = KIO::file_copy(QUrl(attachment.uri()), QUrl::fromLocalFile(saveAsFile));
+        auto job = KIO::file_copy(QUrl(attachment.uri()), QUrl::fromLocalFile(saveAsFile), -1, KIO::Overwrite);
         stat = job->exec();
+        if (!stat && job->error()) {
+            KMessageBox::error(d->mParent, job->errorString());
+        }
     } else {
         // put the attachment in a temporary file and save it
         QUrl const tempUrl = tempFileForAttachment(attachment);
         if (tempUrl.isValid()) {
-            auto job = KIO::file_copy(tempUrl, QUrl::fromLocalFile(saveAsFile));
+            auto job = KIO::file_copy(tempUrl, QUrl::fromLocalFile(saveAsFile), -1, KIO::Overwrite);
             stat = job->exec();
             if (!stat && job->error()) {
                 KMessageBox::error(d->mParent, job->errorString());
