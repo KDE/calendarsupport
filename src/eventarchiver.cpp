@@ -236,7 +236,12 @@ void EventArchiver::archiveIncidences(const Akonadi::ETMCalendar::Ptr &calendar,
     // Get or create the archive file
     const QUrl archiveURL(KCalPrefs::instance()->mArchiveFile);
     QString archiveFile;
-    QTemporaryFile const downloadTempFile;
+    QTemporaryFile downloadTempFile;
+    if (!downloadTempFile.open()) {
+        qCWarning(CALENDARSUPPORT_LOG) << "Can't open temp file";
+        QFile::remove(tmpFileName);
+        return;
+    }
 
     bool fileExists = false;
     if (archiveURL.isLocalFile()) {
@@ -250,7 +255,7 @@ void EventArchiver::archiveIncidences(const Akonadi::ETMCalendar::Ptr &calendar,
 
     if (fileExists) {
         archiveFile = downloadTempFile.fileName();
-        auto job = KIO::file_copy(archiveURL, QUrl::fromLocalFile(archiveFile));
+        auto job = KIO::file_copy(archiveURL, QUrl::fromLocalFile(archiveFile), -1, KIO::Overwrite);
         KJobWidgets::setWindow(job, widget);
         if (!job->exec()) {
             qCDebug(CALENDARSUPPORT_LOG) << "Can't download archive file";
@@ -284,7 +289,7 @@ void EventArchiver::archiveIncidences(const Akonadi::ETMCalendar::Ptr &calendar,
     // Upload if necessary
     const QUrl srcUrl = QUrl::fromLocalFile(archiveFile);
     if (srcUrl != archiveURL) {
-        auto job = KIO::file_copy(QUrl::fromLocalFile(archiveFile), archiveURL);
+        auto job = KIO::file_copy(QUrl::fromLocalFile(archiveFile), archiveURL, -1, KIO::Overwrite);
         KJobWidgets::setWindow(job, widget);
         if (!job->exec()) {
             KMessageBox::error(widget, i18nc("@info", "Cannot write archive. %1", job->errorString()));
