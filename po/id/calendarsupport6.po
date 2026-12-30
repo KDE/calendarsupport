@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calendarsupport\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
 "PO-Revision-Date: 2022-07-07 08:05+0700\n"
 "Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
 "Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
@@ -325,12 +325,12 @@ msgstr ""
 "Undangan kalender yang disimpan dalam pesan email ini rusak dalam beberapa "
 "hal. Tidak bisa melanjutkan."
 
-#: attachmenthandler.cpp:189 attachmenthandler.cpp:244
+#: attachmenthandler.cpp:187 attachmenthandler.cpp:245
 #, kde-format
 msgid "Unable to create a temporary file for the attachment."
 msgstr "Tidak bisa membuat sebuah file temporer untuk pelampiran."
 
-#: attachmenthandler.cpp:222
+#: attachmenthandler.cpp:220
 #, fuzzy, kde-format
 #| msgid "Save Attachment"
 msgctxt "@title:window"
@@ -377,7 +377,7 @@ msgctxt "@title:window"
 msgid "Delete Old Items"
 msgstr "Hapus Item-item Lama"
 
-#: eventarchiver.cpp:277
+#: eventarchiver.cpp:282
 #, fuzzy, kde-format
 #| msgctxt "save failure cause unknown"
 #| msgid "Reason unknown"
@@ -385,21 +385,21 @@ msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "Alasan tak diketahui"
 
-#: eventarchiver.cpp:279
+#: eventarchiver.cpp:284
 #, fuzzy, kde-format
 #| msgid "Cannot write archive file %1. %2"
 msgctxt "@info"
 msgid "Cannot write archive file %1. %2"
 msgstr "Tidak bisa menulis file arsip %1. %2"
 
-#: eventarchiver.cpp:290
+#: eventarchiver.cpp:295
 #, fuzzy, kde-format
 #| msgid "Cannot write archive. %1"
 msgctxt "@info"
 msgid "Cannot write archive. %1"
 msgstr "Tidak bisa menulis arsip. %1"
 
-#: eventarchiver.cpp:299
+#: eventarchiver.cpp:304
 #, fuzzy, kde-format
 #| msgid "Archiving events"
 msgctxt "@info/plain"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calendarsupport\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <opensuse-translation@opensuse.org>\n"
@@ -320,12 +320,12 @@ msgstr ""
 "Kalendár pozvánky uložený v tejto e-mailovej správe je nejako poškodený. "
 "Nemôžem pokračovať."
 
-#: attachmenthandler.cpp:189 attachmenthandler.cpp:244
+#: attachmenthandler.cpp:187 attachmenthandler.cpp:245
 #, kde-format
 msgid "Unable to create a temporary file for the attachment."
 msgstr "Nemožno vytvoriť dočasný súbor pre prílohu."
 
-#: attachmenthandler.cpp:222
+#: attachmenthandler.cpp:220
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Attachment"
@@ -364,25 +364,25 @@ msgctxt "@title:window"
 msgid "Delete Old Items"
 msgstr "Vymazať staré položky"
 
-#: eventarchiver.cpp:277
+#: eventarchiver.cpp:282
 #, kde-format
 msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "Neznámy dôvod"
 
-#: eventarchiver.cpp:279
+#: eventarchiver.cpp:284
 #, kde-format
 msgctxt "@info"
 msgid "Cannot write archive file %1. %2"
 msgstr "Nemožno zapísať archívny súbor %1. %2 "
 
-#: eventarchiver.cpp:290
+#: eventarchiver.cpp:295
 #, kde-format
 msgctxt "@info"
 msgid "Cannot write archive. %1"
 msgstr "Nemožno zapísať archív. %1"
 
-#: eventarchiver.cpp:299
+#: eventarchiver.cpp:304
 #, kde-format
 msgctxt "@info/plain"
 msgid "Archiving events"

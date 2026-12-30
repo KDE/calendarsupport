@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
 "PO-Revision-Date: 2004-04-16 17:59+0200\n"
 "Last-Translator: Prof. Dr. Eduard Werner <e.werner@rz.uni-leipzig.de>\n"
 "Language-Team: Upper Sorbian\n"
@@ -284,12 +284,12 @@ msgid ""
 "Unable to continue."
 msgstr ""
 
-#: attachmenthandler.cpp:189 attachmenthandler.cpp:244
+#: attachmenthandler.cpp:187 attachmenthandler.cpp:245
 #, kde-format
 msgid "Unable to create a temporary file for the attachment."
 msgstr ""
 
-#: attachmenthandler.cpp:222
+#: attachmenthandler.cpp:220
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Save Attachment"
@@ -326,25 +326,25 @@ msgctxt "@title:window"
 msgid "Delete Old Items"
 msgstr "Konfiguracija resursow"
 
-#: eventarchiver.cpp:277
+#: eventarchiver.cpp:282
 #, fuzzy, kde-format
 msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "Njeznaty zmylk"
 
-#: eventarchiver.cpp:279
+#: eventarchiver.cpp:284
 #, kde-format
 msgctxt "@info"
 msgid "Cannot write archive file %1. %2"
 msgstr ""
 
-#: eventarchiver.cpp:290
+#: eventarchiver.cpp:295
 #, kde-format
 msgctxt "@info"
 msgid "Cannot write archive. %1"
 msgstr ""
 
-#: eventarchiver.cpp:299
+#: eventarchiver.cpp:304
 #, fuzzy, kde-format
 msgctxt "@info/plain"
 msgid "Archiving events"

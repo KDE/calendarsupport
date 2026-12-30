@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calendarsupport\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
 "PO-Revision-Date: 2026-10-26 13:51+0200\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -322,12 +322,12 @@ msgstr ""
 "Календарната покана, съхранена в това имейл съобщение, е нарушена по някакъв "
 "начин. Операцията не може да продължи."
 
-#: attachmenthandler.cpp:189 attachmenthandler.cpp:244
+#: attachmenthandler.cpp:187 attachmenthandler.cpp:245
 #, kde-format
 msgid "Unable to create a temporary file for the attachment."
 msgstr "Не може да се създаде временен файл за прикачения файл."
 
-#: attachmenthandler.cpp:222
+#: attachmenthandler.cpp:220
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Attachment"
@@ -366,25 +366,25 @@ msgctxt "@title:window"
 msgid "Delete Old Items"
 msgstr "Изтриване на старите елементи"
 
-#: eventarchiver.cpp:277
+#: eventarchiver.cpp:282
 #, kde-format
 msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "Неизвестна причина"
 
-#: eventarchiver.cpp:279
+#: eventarchiver.cpp:284
 #, kde-format
 msgctxt "@info"
 msgid "Cannot write archive file %1. %2"
 msgstr "Грешка при запис на архивния файл %1. %2"
 
-#: eventarchiver.cpp:290
+#: eventarchiver.cpp:295
 #, kde-format
 msgctxt "@info"
 msgid "Cannot write archive. %1"
 msgstr "Грешка при запис на архива. %1"
 
-#: eventarchiver.cpp:299
+#: eventarchiver.cpp:304
 #, kde-format
 msgctxt "@info/plain"
 msgid "Archiving events"

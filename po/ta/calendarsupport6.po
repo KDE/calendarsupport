@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
 "PO-Revision-Date: 2026-05-10 16:17+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -322,12 +322,12 @@ msgid ""
 "Unable to continue."
 msgstr ""
 
-#: attachmenthandler.cpp:189 attachmenthandler.cpp:244
+#: attachmenthandler.cpp:187 attachmenthandler.cpp:245
 #, kde-format
 msgid "Unable to create a temporary file for the attachment."
 msgstr "உடனிணைப்பிற்கான தற்காலிக கோப்பை உருவாக்க முடியவில்லை."
 
-#: attachmenthandler.cpp:222
+#: attachmenthandler.cpp:220
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Attachment"
@@ -367,7 +367,7 @@ msgctxt "@title:window"
 msgid "Delete Old Items"
 msgstr "பழைய நிகழ்வுகளை நீக்குவது"
 
-#: eventarchiver.cpp:277
+#: eventarchiver.cpp:282
 #, fuzzy, kde-format
 #| msgctxt "save failure cause unknown"
 #| msgid "Reason unknown"
@@ -375,21 +375,21 @@ msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "தெரியாத காரணம்"
 
-#: eventarchiver.cpp:279
+#: eventarchiver.cpp:284
 #, fuzzy, kde-format
 #| msgid "Cannot write archive file %1."
 msgctxt "@info"
 msgid "Cannot write archive file %1. %2"
 msgstr "காப்பகக் கோப்பினை எழுத இயலாது%1."
 
-#: eventarchiver.cpp:290
+#: eventarchiver.cpp:295
 #, fuzzy, kde-format
 #| msgid "Cannot write archive file %1."
 msgctxt "@info"
 msgid "Cannot write archive. %1"
 msgstr "காப்பகக் கோப்பினை எழுத இயலாது%1."
 
-#: eventarchiver.cpp:299
+#: eventarchiver.cpp:304
 #, fuzzy, kde-format
 #| msgid "Archive events"
 msgctxt "@info/plain"

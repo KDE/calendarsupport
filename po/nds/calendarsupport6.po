@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-kcal\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
 "PO-Revision-Date: 2014-08-13 22:18+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -325,12 +325,12 @@ msgid ""
 msgstr ""
 "Disse Nettbreef bargt en schaadhaftig Inladen. Wiedermaken nich mööglich."
 
-#: attachmenthandler.cpp:189 attachmenthandler.cpp:244
+#: attachmenthandler.cpp:187 attachmenthandler.cpp:245
 #, kde-format
 msgid "Unable to create a temporary file for the attachment."
 msgstr "För de Bilaag lett sik keen Temporeerdatei opstellen."
 
-#: attachmenthandler.cpp:222
+#: attachmenthandler.cpp:220
 #, fuzzy, kde-format
 #| msgid "Save Attachment"
 msgctxt "@title:window"
@@ -377,7 +377,7 @@ msgctxt "@title:window"
 msgid "Delete Old Items"
 msgstr "Ole Indrääg wegdoon"
 
-#: eventarchiver.cpp:277
+#: eventarchiver.cpp:282
 #, fuzzy, kde-format
 #| msgctxt "save failure cause unknown"
 #| msgid "Reason unknown"
@@ -385,21 +385,21 @@ msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "Grund nich begäng"
 
-#: eventarchiver.cpp:279
+#: eventarchiver.cpp:284
 #, fuzzy, kde-format
 #| msgid "Cannot write archive file %1. %2"
 msgctxt "@info"
 msgid "Cannot write archive file %1. %2"
 msgstr "Archievdatei \"%1\" lett sik nich schrieven. %2"
 
-#: eventarchiver.cpp:290
+#: eventarchiver.cpp:295
 #, fuzzy, kde-format
 #| msgid "Cannot write archive. %1"
 msgctxt "@info"
 msgid "Cannot write archive. %1"
 msgstr "Archiev \"%1\" lett sik nich schrieven."
 
-#: eventarchiver.cpp:299
+#: eventarchiver.cpp:304
 #, fuzzy, kde-format
 #| msgid "Archiving events"
 msgctxt "@info/plain"

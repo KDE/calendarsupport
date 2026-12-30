@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calendarsupport6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
 "PO-Revision-Date: 2026-11-21 13:24+0100\n"
 "Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -335,13 +335,13 @@ msgstr ""
 "Die Kalendereinladung aus dieser E-Mail scheint defekt zu sein. Es kann "
 "nicht fortgefahren werden."
 
-#: attachmenthandler.cpp:189 attachmenthandler.cpp:244
+#: attachmenthandler.cpp:187 attachmenthandler.cpp:245
 #, kde-format
 msgid "Unable to create a temporary file for the attachment."
 msgstr ""
 "Es war nicht möglich eine temporäre Datei für diesen Anhang zu erstellen."
 
-#: attachmenthandler.cpp:222
+#: attachmenthandler.cpp:220
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Attachment"
@@ -381,25 +381,25 @@ msgctxt "@title:window"
 msgid "Delete Old Items"
 msgstr "Alte Einträge löschen"
 
-#: eventarchiver.cpp:277
+#: eventarchiver.cpp:282
 #, kde-format
 msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "Ursache unbekannt"
 
-#: eventarchiver.cpp:279
+#: eventarchiver.cpp:284
 #, kde-format
 msgctxt "@info"
 msgid "Cannot write archive file %1. %2"
 msgstr "Die Archivdatei „%1“ kann nicht geschrieben werden. %2"
 
-#: eventarchiver.cpp:290
+#: eventarchiver.cpp:295
 #, kde-format
 msgctxt "@info"
 msgid "Cannot write archive. %1"
 msgstr "Das Archiv kann nicht geschrieben werden. %1"
 
-#: eventarchiver.cpp:299
+#: eventarchiver.cpp:304
 #, kde-format
 msgctxt "@info/plain"
 msgid "Archiving events"

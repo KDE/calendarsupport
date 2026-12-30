@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
 "PO-Revision-Date: 2008-07-21 16:18+0700\n"
 "Last-Translator: Thanomsub Noppaburana <donga.nb@gmail.com>\n"
 "Language-Team: Thai <thai-l10n@googlegroups.com>\n"
@@ -349,12 +349,12 @@ msgid ""
 "Unable to continue."
 msgstr ""
 
-#: attachmenthandler.cpp:189 attachmenthandler.cpp:244
+#: attachmenthandler.cpp:187 attachmenthandler.cpp:245
 #, kde-format
 msgid "Unable to create a temporary file for the attachment."
 msgstr ""
 
-#: attachmenthandler.cpp:222
+#: attachmenthandler.cpp:220
 #, fuzzy, kde-format
 #| msgid "Remove Attachments"
 msgctxt "@title:window"
@@ -401,7 +401,7 @@ msgctxt "@title:window"
 msgid "Delete Old Items"
 msgstr "ลบรายการเก่า"
 
-#: eventarchiver.cpp:277
+#: eventarchiver.cpp:282
 #, fuzzy, kde-format
 #| msgctxt "@option unknown alarm type"
 #| msgid "Unknown"
@@ -409,21 +409,21 @@ msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "ไม่ทราบ"
 
-#: eventarchiver.cpp:279
+#: eventarchiver.cpp:284
 #, fuzzy, kde-format
 #| msgid "Cannot write archive file %1."
 msgctxt "@info"
 msgid "Cannot write archive file %1. %2"
 msgstr "ไม่สามารถเขียนแฟ้มจัดเก็บ %1 ได้"
 
-#: eventarchiver.cpp:290
+#: eventarchiver.cpp:295
 #, fuzzy, kde-format
 #| msgid "Cannot write archive file %1."
 msgctxt "@info"
 msgid "Cannot write archive. %1"
 msgstr "ไม่สามารถเขียนแฟ้มจัดเก็บ %1 ได้"
 
-#: eventarchiver.cpp:299
+#: eventarchiver.cpp:304
 #, fuzzy, kde-format
 #| msgid "Archive events"
 msgctxt "@info/plain"

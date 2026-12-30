@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calendarsupport\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
 "PO-Revision-Date: 2026-10-26 05:13+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -322,12 +322,12 @@ msgstr ""
 "კალენდრის მოსაწვევი, რომელიც ამ ელფოსტის შეტყობინებაშია, რაღაცნაირად "
 "გაფუჭდა. გაგრძელება შეუძლებელია."
 
-#: attachmenthandler.cpp:189 attachmenthandler.cpp:244
+#: attachmenthandler.cpp:187 attachmenthandler.cpp:245
 #, kde-format
 msgid "Unable to create a temporary file for the attachment."
 msgstr "მიმაგრებული ფაილისთვის დროებით ფაილის შექმნის შეცდომა."
 
-#: attachmenthandler.cpp:222
+#: attachmenthandler.cpp:220
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Attachment"
@@ -366,25 +366,25 @@ msgctxt "@title:window"
 msgid "Delete Old Items"
 msgstr "ძველი ჩანაწერების წაშლა"
 
-#: eventarchiver.cpp:277
+#: eventarchiver.cpp:282
 #, kde-format
 msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "უცნობი მიზეზი"
 
-#: eventarchiver.cpp:279
+#: eventarchiver.cpp:284
 #, kde-format
 msgctxt "@info"
 msgid "Cannot write archive file %1. %2"
 msgstr "აქტივის ფაილის (%1) ჩაწერის შეცდომა: %2"
 
-#: eventarchiver.cpp:290
+#: eventarchiver.cpp:295
 #, kde-format
 msgctxt "@info"
 msgid "Cannot write archive. %1"
 msgstr "არქივის ჩაწერის შეცდომა. %1"
 
-#: eventarchiver.cpp:299
+#: eventarchiver.cpp:304
 #, kde-format
 msgctxt "@info/plain"
 msgid "Archiving events"

@@ -12,8 +12,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-07 17:31+0300\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
+"PO-Revision-Date: 2026-12-29 22:41+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 "(http: //www.transifex.com/projects/p/kdepim-k-tr/language/tr/)\n"
 "X-POOTLE-MTIME: 1413102218.000000\n"
 
@@ -326,12 +326,12 @@ msgstr ""
 "Bu e-posta iletisinde depolanmış takvim daveti bir şekilde bozulmuş. "
 "Sürdürülemiyor."
 
-#: attachmenthandler.cpp:189 attachmenthandler.cpp:244
+#: attachmenthandler.cpp:187 attachmenthandler.cpp:245
 #, kde-format
 msgid "Unable to create a temporary file for the attachment."
 msgstr "Ek için geçici dosya oluşturulamıyor."
 
-#: attachmenthandler.cpp:222
+#: attachmenthandler.cpp:220
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Attachment"
@@ -370,25 +370,25 @@ msgctxt "@title:window"
 msgid "Delete Old Items"
 msgstr "Eski Ögeleri Sil"
 
-#: eventarchiver.cpp:277
+#: eventarchiver.cpp:282
 #, kde-format
 msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "Nedeni bilinmiyor"
 
-#: eventarchiver.cpp:279
+#: eventarchiver.cpp:284
 #, kde-format
 msgctxt "@info"
 msgid "Cannot write archive file %1. %2"
 msgstr "%1 arşiv dosyasına yazılamıyor. %2"
 
-#: eventarchiver.cpp:290
+#: eventarchiver.cpp:295
 #, kde-format
 msgctxt "@info"
 msgid "Cannot write archive. %1"
 msgstr "Arşive yazılamıyor. %1"
 
-#: eventarchiver.cpp:299
+#: eventarchiver.cpp:304
 #, kde-format
 msgctxt "@info/plain"
 msgid "Archiving events"
@@ -2452,7 +2452,7 @@ msgid ""
 "Check this box if you want to print more details for the incidence, "
 "including the visibility and secrecy properties."
 msgstr ""
-"Görünürlük ve gizlilik özellikleri de dahil olay hakkında daha fazla ayrıntı "
+"Görünürlük ve gizlilik özellikleri de dâhil olay hakkında daha fazla ayrıntı "
 "yazdırmak isterseniz bu kutuyu işaretleyin."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowDetails)
@@ -2473,7 +2473,7 @@ msgstr "Katılımcıları yazdır"
 msgid ""
 "Check this box if you want the attendees list included on the print-out."
 msgstr ""
-"Çıktıda katılımcı listesinin dahil edilmesini istiyorsanız bu kutuyu "
+"Çıktıda katılımcı listesinin dâhil edilmesini istiyorsanız bu kutuyu "
 "işaretleyin."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowAttendees)
@@ -2494,7 +2494,7 @@ msgstr "Notları yazdır"
 msgid ""
 "Check this box if you want the incidence notes included on the print-out."
 msgstr ""
-"Çıktıda olay notlarının dahil edilmesini istiyorsanız bu kutuyu işaretleyin."
+"Çıktıda olay notlarının dâhil edilmesini istiyorsanız bu kutuyu işaretleyin."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowSubitemsNotes)
 #: printing/calprintincidenceconfig_base.ui:68
@@ -2515,7 +2515,7 @@ msgid ""
 "Check this box if you want the attachment information included on the print-"
 "out. The attachments themselves are not printed."
 msgstr ""
-"Çıktıda eklerin bilgisinin dahil edilmesini istiyorsanız bu kutuyu "
+"Çıktıda eklerin bilgisinin dâhil edilmesini istiyorsanız bu kutuyu "
 "işaretleyin. Eklerin kendileri yazdırılmaz."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mShowAttachments)

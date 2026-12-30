@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-kcal\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
 "PO-Revision-Date: 2012-12-25 15:13+0700\n"
 "Last-Translator: sutha <sutha@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros>\n"
@@ -341,12 +341,12 @@ msgid ""
 msgstr ""
 "ការ​អញ្ជើញ​ប្រតិទិន​ដែល​រក្សាទុក​ក្នុង​សារ​អ៊ីមែល​​ត្រូវ​បានខូច​ក្នុង​មធ្យោបាយ​មួយ​ចំនួន​ ។​ មិន​​អាច​បន្ត​បាន​ឡើយ​ ។"
 
-#: attachmenthandler.cpp:189 attachmenthandler.cpp:244
+#: attachmenthandler.cpp:187 attachmenthandler.cpp:245
 #, kde-format
 msgid "Unable to create a temporary file for the attachment."
 msgstr "មិន​អាច​បង្កើត​ឯកសារ​បណ្ដោះអាសន្ន​ សម្រាប់​ឯកសារ​ភ្ជាប់​បាន​ឡើយ​ ។"
 
-#: attachmenthandler.cpp:222
+#: attachmenthandler.cpp:220
 #, fuzzy, kde-format
 #| msgid "Save Attachment"
 msgctxt "@title:window"
@@ -394,7 +394,7 @@ msgctxt "@title:window"
 msgid "Delete Old Items"
 msgstr "លុប​ធាតុ​ចាស់​​​ៗ"
 
-#: eventarchiver.cpp:277
+#: eventarchiver.cpp:282
 #, fuzzy, kde-format
 #| msgctxt "save failure cause unknown"
 #| msgid "Reason unknown"
@@ -402,21 +402,21 @@ msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "មិន​ស្គាល់​មូលហេតុ"
 
-#: eventarchiver.cpp:279
+#: eventarchiver.cpp:284
 #, fuzzy, kde-format
 #| msgid "Cannot write archive file %1. %2"
 msgctxt "@info"
 msgid "Cannot write archive file %1. %2"
 msgstr "មិន​អាច​សរសេរ​ឯកសារ​ប័ណ្ណសារ​ %1. %2"
 
-#: eventarchiver.cpp:290
+#: eventarchiver.cpp:295
 #, fuzzy, kde-format
 #| msgid "Cannot write archive. %1"
 msgctxt "@info"
 msgid "Cannot write archive. %1"
 msgstr "មិន​អាច​សរសេរ​ប័ណ្ណសារ​ ។​ %1"
 
-#: eventarchiver.cpp:299
+#: eventarchiver.cpp:304
 #, fuzzy, kde-format
 #| msgid "Archive events"
 msgctxt "@info/plain"

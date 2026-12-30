@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calendarsupport6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -36,7 +36,7 @@ msgstr "Ötgan tadbirlar va vazifalarni arxivlaş/öçiriş"
 #, kde-format
 msgctxt "@action:button"
 msgid "&Archive"
-msgstr "&Arxiv"
+msgstr "&Arxivlaş"
 
 #: archivedialog.cpp:62
 #, kde-kuit-format
@@ -320,12 +320,12 @@ msgstr ""
 "Uşbu elektron poçta xabarida saqlangan taqvim taklifnomasi qandaydir tarzda "
 "buzilgan. Davom etiş imkonsiz."
 
-#: attachmenthandler.cpp:189 attachmenthandler.cpp:244
+#: attachmenthandler.cpp:187 attachmenthandler.cpp:245
 #, kde-format
 msgid "Unable to create a temporary file for the attachment."
 msgstr "Biriktirma uçun vaqtinça fayl yaratib bölmadi."
 
-#: attachmenthandler.cpp:222
+#: attachmenthandler.cpp:220
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Attachment"
@@ -364,25 +364,25 @@ msgctxt "@title:window"
 msgid "Delete Old Items"
 msgstr "Eski elementlarni öçiriş"
 
-#: eventarchiver.cpp:277
+#: eventarchiver.cpp:282
 #, kde-format
 msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "Sababi nomaʼlum"
 
-#: eventarchiver.cpp:279
+#: eventarchiver.cpp:284
 #, kde-format
 msgctxt "@info"
 msgid "Cannot write archive file %1. %2"
 msgstr "%1 arxiv faylini yozib bölmadi. %2"
 
-#: eventarchiver.cpp:290
+#: eventarchiver.cpp:295
 #, kde-format
 msgctxt "@info"
 msgid "Cannot write archive. %1"
 msgstr "Arxivni yozib bölmadi. %1"
 
-#: eventarchiver.cpp:299
+#: eventarchiver.cpp:304
 #, kde-format
 msgctxt "@info/plain"
 msgid "Archiving events"
@@ -3004,7 +3004,7 @@ msgstr "Saralaş yönalişi:"
 #: printing/calprinttodoconfig_base.ui:400
 #, kde-format
 msgid "Co&nnect sub-to-dos with its parent"
-msgstr "Ostki vazifalarni ota-onasi bilan &boğlaş"
+msgstr "Ostki vazifalarni asosiy vazifasi bilan &boğlaş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mStrikeOutCompleted)
 #: printing/calprinttodoconfig_base.ui:410
