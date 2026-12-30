@@ -355,7 +355,7 @@ QString CalendarSupport::toolTipString(const Akonadi::Collection &coll)
     } else if (coll.id() == CalendarSupport::KCalPrefs::instance()->defaultTodoCalendarId()) {
         displayName = i18nc("this is the default todo calendar", "%1 (Default Todo Calendar)", displayName);
     }
-    str += QLatin1StringView("<b>") + displayName + QLatin1StringView("</b>");
+    str += QLatin1StringView("<b>") + displayName.toHtmlEscaped() + QLatin1StringView("</b>");
     str += QLatin1StringView("<hr>");
 
     // Calendar Type
