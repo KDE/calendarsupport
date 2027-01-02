@@ -180,6 +180,8 @@ if(WARNINGS_AS_ERRORS)
     endif()
 endif()
 
+option(ENABLE_PCH "Enable Precompiled Headers support" ON)
+
 add_subdirectory(src)
 if(BUILD_TESTING)
     add_subdirectory(autotests)

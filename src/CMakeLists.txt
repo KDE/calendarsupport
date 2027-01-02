@@ -126,6 +126,17 @@ target_link_libraries(
         KPim6::GrantleeTheme
 )
 
+if(ENABLE_PCH)
+    target_precompile_headers(
+        KPim6CalendarSupport
+        PRIVATE
+            <QObject>
+            <KCalendarCore/Incidence>
+            <QIcon>
+            <KConfigSkeleton>
+    )
+endif()
+
 set_target_properties(
     KPim6CalendarSupport
     PROPERTIES
